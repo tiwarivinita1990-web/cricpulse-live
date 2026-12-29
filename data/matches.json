@@ -113,8 +113,8 @@
       "statusNoteHi": "Target 205 runs",
       "innings": 2,
       "target": 205,
-      "crr": 9.05,
-      "rrr": 10.96,
+      "crr": 8.9,
+      "rrr": 11.31,
       "team1": {
         "code": "MLS",
         "name": "Melbourne Stars",
@@ -128,22 +128,99 @@
         "code": "HH",
         "name": "Hobart Hurricanes",
         "nameHi": "Hobart Hurricanes",
-        "runs": 57,
-        "wickets": 1,
-        "overs": 6.3,
+        "runs": 73,
+        "wickets": 2,
+        "overs": 8.2,
         "color": "#10B981"
       },
       "recentBalls": [
-        "1",
-        "1",
-        "1",
         "4",
-        "0",
         "1",
-        "0",
-        "0"
+        "1",
+        "2",
+        "1",
+        "2",
+        "1",
+        "W"
       ],
       "commentary": [
+        {
+          "over": "8.2",
+          "runs": 0,
+          "event": "W",
+          "textEn": "8.2: Matthew Spoors to Beau Webster — LBW OUT",
+          "textHi": "8.2: Matthew Spoors से Beau Webster — LBW OUT"
+        },
+        {
+          "over": "8.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "8.1: Matthew Spoors to Will Prestwidge — 1 Run",
+          "textHi": "8.1: Matthew Spoors से Will Prestwidge — 1 Run"
+        },
+        {
+          "over": "7.6",
+          "runs": 2,
+          "event": "2",
+          "textEn": "7.6: Peter Siddle to Beau Webster — 2 Runs",
+          "textHi": "7.6: Peter Siddle से Beau Webster — 2 Runs"
+        },
+        {
+          "over": "7.5",
+          "runs": 1,
+          "event": "1",
+          "textEn": "7.5: Peter Siddle to Will Prestwidge — 1 Run",
+          "textHi": "7.5: Peter Siddle से Will Prestwidge — 1 Run"
+        },
+        {
+          "over": "7.4",
+          "runs": 2,
+          "event": "2",
+          "textEn": "7.4: Peter Siddle to Will Prestwidge — 2 Runs",
+          "textHi": "7.4: Peter Siddle से Will Prestwidge — 2 Runs"
+        },
+        {
+          "over": "7.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "7.3: Peter Siddle to Beau Webster — 1 Run",
+          "textHi": "7.3: Peter Siddle से Beau Webster — 1 Run"
+        },
+        {
+          "over": "7.2",
+          "runs": 1,
+          "event": "1",
+          "textEn": "7.2: Peter Siddle to Will Prestwidge — 1 Run",
+          "textHi": "7.2: Peter Siddle से Will Prestwidge — 1 Run"
+        },
+        {
+          "over": "7.1",
+          "runs": 4,
+          "event": "4",
+          "textEn": "7.1: Peter Siddle to Will Prestwidge — FOUR",
+          "textHi": "7.1: Peter Siddle से Will Prestwidge — FOUR"
+        },
+        {
+          "over": "6.6",
+          "runs": 2,
+          "event": "2",
+          "textEn": "6.6: Jamie Overton to Beau Webster — 2 Runs",
+          "textHi": "6.6: Jamie Overton से Beau Webster — 2 Runs"
+        },
+        {
+          "over": "6.5",
+          "runs": 1,
+          "event": "1",
+          "textEn": "6.5: Jamie Overton to Will Prestwidge — 1 Run",
+          "textHi": "6.5: Jamie Overton से Will Prestwidge — 1 Run"
+        },
+        {
+          "over": "6.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "6.4: Jamie Overton to Beau Webster — 1 Run",
+          "textHi": "6.4: Jamie Overton से Beau Webster — 1 Run"
+        },
         {
           "over": "6.3",
           "runs": 0,
@@ -192,83 +269,6 @@
           "event": "1",
           "textEn": "5.3: Glenn Maxwell to Beau Webster — 1 Run",
           "textHi": "5.3: Glenn Maxwell से Beau Webster — 1 Run"
-        },
-        {
-          "over": "5.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "5.2: Glenn Maxwell to Will Prestwidge — 1 Run",
-          "textHi": "5.2: Glenn Maxwell से Will Prestwidge — 1 Run"
-        },
-        {
-          "over": "5.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "5.1: Glenn Maxwell to Beau Webster — 1 Run",
-          "textHi": "5.1: Glenn Maxwell से Beau Webster — 1 Run"
-        },
-        {
-          "over": "4.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "4.6: Craig Overton to Beau Webster — 1 Run",
-          "textHi": "4.6: Craig Overton से Beau Webster — 1 Run"
-        },
-        {
-          "over": "4.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "4.5: Craig Overton to Will Prestwidge — 1 Run",
-          "textHi": "4.5: Craig Overton से Will Prestwidge — 1 Run"
-        },
-        {
-          "over": "4.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "4.4: Craig Overton to Beau Webster — 1 Run",
-          "textHi": "4.4: Craig Overton से Beau Webster — 1 Run"
-        },
-        {
-          "over": "4.3",
-          "runs": 6,
-          "event": "6",
-          "textEn": "4.3: Craig Overton to Beau Webster — SIX",
-          "textHi": "4.3: Craig Overton से Beau Webster — SIX"
-        },
-        {
-          "over": "4.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "4.2: Craig Overton to Will Prestwidge — 1 Run",
-          "textHi": "4.2: Craig Overton से Will Prestwidge — 1 Run"
-        },
-        {
-          "over": "4.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "4.1: Craig Overton to Beau Webster — 1 Run",
-          "textHi": "4.1: Craig Overton से Beau Webster — 1 Run"
-        },
-        {
-          "over": "3.6",
-          "runs": 2,
-          "event": "2",
-          "textEn": "3.6: Liam Hatcher to Will Prestwidge — 2 Runs",
-          "textHi": "3.6: Liam Hatcher से Will Prestwidge — 2 Runs"
-        },
-        {
-          "over": "3.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "3.5: Liam Hatcher to Beau Webster — 1 Run",
-          "textHi": "3.5: Liam Hatcher से Beau Webster — 1 Run"
-        },
-        {
-          "over": "3.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "3.4: Liam Hatcher to Will Prestwidge — 1 Run",
-          "textHi": "3.4: Liam Hatcher से Will Prestwidge — 1 Run"
         }
       ],
       "poll": {
@@ -276,8 +276,8 @@
         "team2Votes": 0
       },
       "winProb": {
-        "team1": 91.8,
-        "team2": 8.2
+        "team1": 93.8,
+        "team2": 6.2
       },
       "chaseOversLimit": 20,
       "venueHi": "Bellerive Oval",
@@ -299,10 +299,10 @@
       ],
       "wormTeam2": [
         0,
-        57
+        73
       ],
       "manhattanTeam2": [
-        57
+        73
       ],
       "wagonZones": []
     },
