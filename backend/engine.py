@@ -259,4 +259,164 @@ async def fetch_external_live_scores(provider: str, api_key: str) -> list[dict]:
             for it in data[:8]
         ]
 
+    if provider == "SPORTMONKS":
+        from datetime import datetime, timedelta, timezone
+
+        def _sm_slug(text: str, fid: int) -> str:
+            s = "".join(ch.lower() if ch.isalnum() else "-" for ch in (text or "match"))
+            s = "-".join(part for part in s.split("-") if part)[:56]
+            return f"{s}-sm{fid}"
+
+        def _map_sm_fixture(it: dict, force_live: bool = False) -> dict:
+            fid = int(it.get("id") or 0)
+            lt = it.get("localteam") or {}
+            vt = it.get("visitorteam") or {}
+            runs_list = sorted(it.get("runs") or [], key=lambda x: int(x.get("inning") or 1))
+            r1 = runs_list[0] if len(runs_list) >= 1 else None
+            r2 = runs_list[1] if len(runs_list) >= 2 else None
+
+            # Assign batting-first team to team1 so chase displays cleanly
+            def _team_by_id(tid, fallback):
+                if tid and lt.get("id") == tid:
+                    return lt
+                if tid and vt.get("id") == tid:
+                    return vt
+                return fallback
+
+            t1_meta = _team_by_id(r1.get("team_id") if r1 else None, lt)
+            t2_meta = vt if t1_meta is lt else lt
+            if r2 and r2.get("team_id"):
+                t2_meta = _team_by_id(r2.get("team_id"), t2_meta)
+
+            t1_runs = int(r1.get("score") or 0) if r1 else 0
+            t1_wkts = int(r1.get("wickets") or 0) if r1 else 0
+            t1_overs = float(r1.get("overs") or 0.0) if r1 else 0.0
+            t2_runs = int(r2.get("score") or 0) if r2 else 0
+            t2_wkts = int(r2.get("wickets") or 0) if r2 else 0
+            t2_overs = float(r2.get("overs") or 0.0) if r2 else 0.0
+
+            raw_status = str(it.get("status") or "").strip()
+            is_live = force_live or bool(it.get("live")) or "Innings" in raw_status
+            if raw_status == "Finished" or it.get("winner_team_id"):
+                status = "RESULT"
+            elif is_live:
+                status = "LIVE"
+            else:
+                status = "UPCOMING"
+
+            league = it.get("league") or {}
+            league_name = league.get("name") or "Cricket"
+            league_code = league.get("code") or it.get("type") or "T20"
+            rnd = it.get("round") or ""
+            venue_name = (it.get("venue") or {}).get("name") or "Stadium"
+            title_en = f"{lt.get('name', 'Team A')} vs {vt.get('name', 'Team B')}" + (f", {rnd}" if rnd else "") + f" ({league_code})"
+            note_en = str(it.get("note") or raw_status or status)
+            target = (t1_runs + 1) if (r1 and r2) else 0
+            fmt = str(it.get("type") or league_code or "T20").upper()
+            overs_limit = 50 if "ODI" in fmt else (90 if "TEST" in fmt else 20)
+
+            recent_balls = []
+            commentary = []
+            balls = it.get("balls") or []
+            if balls:
+                # Latest balls first for live feed
+                ordered = list(reversed(balls))
+                for b in ordered[:18]:
+                    sc = b.get("score") or {}
+                    b_runs = int(sc.get("runs") or 0)
+                    is_wkt = bool(sc.get("is_wicket"))
+                    ev = "W" if is_wkt else ("6" if b_runs == 6 else ("4" if b_runs == 4 else str(b_runs)))
+                    ov = str(b.get("ball") if b.get("ball") is not None else "")
+                    bname = ((b.get("batsman") or {}).get("fullname") or "Batter")
+                    bwname = ((b.get("bowler") or {}).get("fullname") or "Bowler")
+                    sc_name = sc.get("name") or f"{b_runs} run(s)"
+                    commentary.append({
+                        "over": ov,
+                        "runs": b_runs,
+                        "event": ev,
+                        "textEn": f"{ov}: {bwname} to {bname} — {sc_name}",
+                        "textHi": f"{ov}: {bwname} से {bname} — {sc_name}",
+                    })
+                recent_balls = [c["event"] for c in commentary[:8]][::-1]
+
+            crr = round(t2_runs / max(0.166, t2_overs), 2) if t2_overs > 0 else (round(t1_runs / max(0.166, t1_overs), 2) if t1_overs > 0 else 0.0)
+            rem_balls = max(0, overs_limit * 6 - overs_to_balls(t2_overs))
+            rem_runs = max(0, target - t2_runs) if target > 0 else 0
+            rrr = round((rem_runs * 6.0) / max(1, rem_balls), 2) if (target > 0 and rem_balls > 0 and status == "LIVE") else 0.0
+
+            match_obj = {
+                "slug": _sm_slug(f"{lt.get('code', 't1')}-vs-{vt.get('code', 't2')}-{rnd}", fid),
+                "provider": "SPORTMONKS",
+                "providerId": fid,
+                "seriesSlug": league_code.lower(),
+                "seriesName": league_name,
+                "format": fmt,
+                "oversLimit": overs_limit,
+                "status": status,
+                "titleEn": title_en,
+                "titleHi": f"{title_en} — लाइव स्कोर",
+                "venue": venue_name,
+                "startingAt": it.get("starting_at") or "",
+                "tossEn": str(it.get("toss_won_team_id") and (f"Elected to {it.get('elected')}" if it.get('elected') else "") or ""),
+                "statusNoteEn": note_en,
+                "statusNoteHi": note_en,
+                "innings": 2 if r2 else (1 if r1 else 0),
+                "target": target,
+                "crr": crr,
+                "rrr": rrr,
+                "team1": {
+                    "code": str(t1_meta.get("code") or "T1")[:4].upper(),
+                    "name": t1_meta.get("name") or "Team 1",
+                    "nameHi": t1_meta.get("name") or "Team 1",
+                    "runs": t1_runs,
+                    "wickets": t1_wkts,
+                    "overs": t1_overs,
+                },
+                "team2": {
+                    "code": str(t2_meta.get("code") or "T2")[:4].upper(),
+                    "name": t2_meta.get("name") or "Team 2",
+                    "nameHi": t2_meta.get("name") or "Team 2",
+                    "runs": t2_runs,
+                    "wickets": t2_wkts,
+                    "overs": t2_overs,
+                },
+                "recentBalls": recent_balls,
+                "commentary": commentary,
+                "poll": {"team1Votes": 0, "team2Votes": 0},
+                "winProb": {"team1": 50, "team2": 50},
+            }
+            if target > 0 and status == "LIVE":
+                match_obj["winProb"] = compute_win_probability(match_obj)
+            elif status == "RESULT" and it.get("winner_team_id"):
+                if it.get("winner_team_id") == t1_meta.get("id"):
+                    match_obj["winProb"] = {"team1": 100, "team2": 0}
+                else:
+                    match_obj["winProb"] = {"team1": 0, "team2": 100}
+            return match_obj
+
+        live_url = f"https://cricket.sportmonks.com/api/v2.0/livescores?api_token={api_key}&include=localteam,visitorteam,runs,league,venue,balls"
+        live_payload = await asyncio.to_thread(_http_get_json, live_url)
+        live_items = live_payload.get("data") or []
+        results = [_map_sm_fixture(it, force_live=True) for it in live_items]
+        seen_ids = {m["providerId"] for m in results}
+
+        now = datetime.now(timezone.utc)
+        start_d = (now - timedelta(days=2)).strftime("%Y-%m-%d")
+        end_d = (now + timedelta(days=5)).strftime("%Y-%m-%d")
+        fx_url = (
+            f"https://cricket.sportmonks.com/api/v2.0/fixtures"
+            f"?api_token={api_key}&include=localteam,visitorteam,runs,league,venue"
+            f"&filter[starts_between]={start_d},{end_d}&sort=starting_at"
+        )
+        try:
+            fx_payload = await asyncio.to_thread(_http_get_json, fx_url)
+            for it in (fx_payload.get("data") or [])[:12]:
+                if int(it.get("id") or 0) not in seen_ids:
+                    results.append(_map_sm_fixture(it, force_live=False))
+                    seen_ids.add(int(it.get("id") or 0))
+        except Exception:
+            pass
+        return results
+
     return []
+

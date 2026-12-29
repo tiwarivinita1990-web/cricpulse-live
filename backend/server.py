@@ -99,12 +99,32 @@ async def api_list_matches():
     if cfg["hasKey"] and cfg["provider"] != "SIMULATOR":
         try:
             external = await engine.fetch_external_live_scores(cfg["provider"], cfg["apiKey"])
+            for em in external:
+                db.save_match(em)
         except Exception as exc:
             return {"matches": matches, "series": db.list_series(), "provider": cfg["provider"], "externalError": str(exc)}
     return {
-        "matches": external + matches if external else matches,
+        "matches": external if external else matches,
         "series": db.list_series(),
         "provider": cfg["provider"],
+        "liveCount": sum(1 for x in (external if external else matches) if x.get("status") == "LIVE"),
+    }
+
+
+@app.post("/api/sync")
+async def api_sync_live():
+    cfg = db.get_provider_config()
+    if not (cfg["hasKey"] and cfg["provider"] != "SIMULATOR"):
+        return {"ok": False, "provider": cfg["provider"], "message": "No external API key configured on server"}
+    external = await engine.fetch_external_live_scores(cfg["provider"], cfg["apiKey"])
+    for em in external:
+        db.save_match(em)
+        await ws_manager.broadcast(em["slug"], {"type": "MATCH_UPDATE", "match": em})
+    return {
+        "ok": True,
+        "provider": cfg["provider"],
+        "syncedCount": len(external),
+        "liveMatches": [m["titleEn"] for m in external if m.get("status") == "LIVE"],
     }
 
 
