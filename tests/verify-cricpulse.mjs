@@ -22,14 +22,14 @@ check('oversToBalls and ballsToOvers convert cricket overs accurately', () => {
 });
 
 check('Win Probability reacts strongly to run rate vs required rate and wickets', () => {
-  const m = seed.matches[0];
+  const m = seed.matches.find((x) => x.slug === 'ind-vs-aus-3rd-t20i-2026-wankhede') || seed.matches[0];
   const prob = eng.computeWinProbability(m);
   assert.ok(prob.team2 > 50 && prob.team2 < 99);
   assert.equal(Number((prob.team1 + prob.team2).toFixed(1)), 100.0);
 });
 
 check('simulateNextBall advances overs, runs, Hindi/English commentary, and Manhattan', () => {
-  const m = seed.matches[0];
+  const m = seed.matches.find((x) => x.slug === 'ind-vs-aus-3rd-t20i-2026-wankhede') || seed.matches[0];
   const next = eng.simulateNextBall(m, '6');
   assert.equal(next.team2.runs, m.team2.runs + 6);
   assert.equal(next.team2.overs, 15.5);
