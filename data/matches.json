@@ -1,0 +1,235 @@
+{
+  "series": [
+    {
+      "slug": "ind-vs-aus-t20i-2026",
+      "nameEn": "India vs Australia T20I & Border-Gavaskar Series 2026-27",
+      "nameHi": "भारत बनाम ऑस्ट्रेलिया टी20 व बॉर्डर-गावस्कर सीरीज 2026-27",
+      "format": "T20I / Test",
+      "pointsTable": [
+        { "team": "IND", "teamName": "India", "p": 4, "w": 3, "l": 1, "nrr": "+1.425", "pts": 6 },
+        { "team": "AUS", "teamName": "Australia", "p": 4, "w": 1, "l": 3, "nrr": "-1.425", "pts": 2 }
+      ]
+    },
+    {
+      "slug": "ipl-2027",
+      "nameEn": "Indian Premier League (IPL) 2027 Countdown & Auction Tracker",
+      "nameHi": "इंडियन प्रीमियर लीग (IPL 2027) लाइव टेबल व स्क्वाड",
+      "format": "T20",
+      "pointsTable": [
+        { "team": "MI", "teamName": "Mumbai Indians", "p": 14, "w": 9, "l": 5, "nrr": "+0.684", "pts": 18 },
+        { "team": "RCB", "teamName": "Royal Challengers Bengaluru", "p": 14, "w": 9, "l": 5, "nrr": "+0.512", "pts": 18 },
+        { "team": "CSK", "teamName": "Chennai Super Kings", "p": 14, "w": 8, "l": 6, "nrr": "+0.340", "pts": 16 },
+        { "team": "KKR", "teamName": "Kolkata Knight Riders", "p": 14, "w": 7, "l": 7, "nrr": "+0.110", "pts": 14 },
+        { "team": "SRH", "teamName": "Sunrisers Hyderabad", "p": 14, "w": 7, "l": 7, "nrr": "-0.095", "pts": 14 }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "slug": "ind-vs-aus-3rd-t20i-2026-wankhede",
+      "seriesSlug": "ind-vs-aus-t20i-2026",
+      "format": "T20I",
+      "status": "LIVE",
+      "titleEn": "India vs Australia, 3rd T20I — Live Cricket Score & Commentary",
+      "titleHi": "भारत बनाम ऑस्ट्रेलिया, तीसरा टी20 — लाइव स्कोर और हिंदी कॉमेंट्री",
+      "venue": "Wankhede Stadium, Mumbai",
+      "venueHi": "वानखेड़े स्टेडियम, मुंबई",
+      "pitchEn": "True bounce, 68m straight boundaries; avg 1st inns 194, dew factor favors chasing after Over 13.",
+      "pitchHi": "तेज़ उछाल और छोटी बाउंड्री; पहली पारी का औसत 194 रन, 13वें ओवर के बाद ओस से चेज़ आसान।",
+      "tossEn": "India won the toss and opted to bowl first",
+      "tossHi": "भारत ने टॉस जीतकर पहले गेंदबाज़ी चुनी",
+      "target": 199,
+      "chaseOversLimit": 20,
+      "team1": { "code": "AUS", "name": "Australia", "nameHi": "ऑस्ट्रेलिया", "runs": 198, "wickets": 6, "overs": 20.0, "color": "#F59E0B" },
+      "team2": { "code": "IND", "name": "India", "nameHi": "भारत", "runs": 162, "wickets": 3, "overs": 15.4, "color": "#2563EB" },
+      "winProb": { "team2": 64.5, "team1": 35.5 },
+      "crr": 10.34,
+      "rrr": 8.54,
+      "partnership": { "runs": 68, "balls": 34, "batters": "Suryakumar Yadav & Rinku Singh" },
+      "statusNoteEn": "India need 37 runs in 26 balls",
+      "statusNoteHi": "भारत को जीत के लिए 26 गेंदों में 37 रन चाहिए",
+      "recentBalls": ["1", "4", "6", "W", "1", "4", "0", "2", "6", "1", "4", "1"],
+      "batsmen": [
+        { "name": "Suryakumar Yadav (c)*", "runs": 64, "balls": 31, "fours": 6, "sixes": 4, "sr": 206.45, "onStrike": true },
+        { "name": "Rinku Singh", "runs": 28, "balls": 15, "fours": 2, "sixes": 2, "sr": 186.67, "onStrike": false }
+      ],
+      "dismissedBatters": [
+        { "name": "Abhishek Sharma", "runs": 38, "balls": 19, "fours": 5, "sixes": 2, "sr": 200.0, "howOut": "c Marsh b Starc" },
+        { "name": "Sanju Samson (wk)", "runs": 19, "balls": 13, "fours": 2, "sixes": 1, "sr": 146.15, "howOut": "b Zampa" },
+        { "name": "Tilak Varma", "runs": 11, "balls": 10, "fours": 1, "sixes": 0, "sr": 110.0, "howOut": "c Inglis b Hazlewood" }
+      ],
+      "bowlers": [
+        { "name": "Mitchell Starc*", "overs": 3.4, "maidens": 0, "runs": 36, "wickets": 1, "econ": 9.82 },
+        { "name": "Adam Zampa", "overs": 4.0, "maidens": 0, "runs": 31, "wickets": 1, "econ": 7.75 },
+        { "name": "Josh Hazlewood", "overs": 3.0, "maidens": 0, "runs": 27, "wickets": 1, "econ": 9.00 },
+        { "name": "Pat Cummins", "overs": 3.0, "maidens": 0, "runs": 34, "wickets": 0, "econ": 11.33 }
+      ],
+      "matchups": [
+        { "batter": "Suryakumar Yadav", "bowler": "Mitchell Starc", "runs": 74, "balls": 36, "dismissals": 1, "sr": 205.6, "noteEn": "Targets fine-leg & deep square scoop vs full pace", "noteHi": "फुल गेंदों पर फाइन-लेग व स्कूप शॉट में माहिर" },
+        { "batter": "Rinku Singh", "bowler": "Pat Cummins", "runs": 42, "balls": 21, "dismissals": 0, "sr": 200.0, "noteEn": "Zero dismissals in death overs T20s", "noteHi": "डेथ ओवर्स में कमिंस के खिलाफ अब तक आउट नहीं" },
+        { "batter": "Suryakumar Yadav", "bowler": "Adam Zampa", "runs": 58, "balls": 42, "dismissals": 3, "sr": 138.1, "noteEn": "Zampa keeps googly wide outside off stump", "noteHi": "ज़म्पा की गुगली ऑफ़-स्टंप के बाहर असरदार रही है" }
+      ],
+      "wormTeam1": [9, 19, 28, 39, 52, 64, 71, 80, 91, 102, 111, 121, 132, 141, 152, 163, 174, 182, 190, 198],
+      "wormTeam2": [12, 23, 38, 49, 61, 68, 76, 85, 96, 105, 114, 124, 135, 145, 156, 162],
+      "manhattanTeam2": [12, 11, 15, 11, 12, 7, 8, 9, 11, 9, 9, 10, 11, 10, 11, 6],
+      "wagonZones": [
+        { "zone": "Fine Leg", "runs": 38, "fours": 4, "sixes": 2 },
+        { "zone": "Mid-Wicket", "runs": 46, "fours": 3, "sixes": 4 },
+        { "zone": "Long-On", "runs": 24, "fours": 1, "sixes": 2 },
+        { "zone": "Covers", "runs": 32, "fours": 5, "sixes": 0 },
+        { "zone": "Point / Third", "runs": 22, "fours": 3, "sixes": 0 }
+      ],
+      "commentary": [
+        { "over": "15.4", "runs": 4, "event": "FOUR", "textEn": "Starc misses his yorker by inches and Suryakumar whips it past deep backward square leg for FOUR! Wankhede erupts.", "textHi": "15.4: स्टार्क की यॉर्कर चूकी और सूर्यकुमार यादव ने स्क्वेयर लेग के पार शानदार चौका जड़ दिया! वानखेड़े में ज़ोरदार शोर।" },
+        { "over": "15.3", "runs": 1, "event": "1", "textEn": "Driven firmly down the ground to long-on for a brisk single.", "textHi": "15.3: लॉन्ग-ऑन की दिशा में तेज़ ड्राइव और एक रन पूरा।" },
+        { "over": "15.2", "runs": 6, "event": "SIX", "textEn": "MONSTER HIT! Rinku Singh steps down and launches a 91m maximum straight over the sightscreen!", "textHi": "15.2: छक्का! रिंकू सिंह ने आगे बढ़कर 91 मीटर लंबा छक्का सीधा साइटस्क्रीन के ऊपर भेजा!" },
+        { "over": "15.1", "runs": 0, "event": "W", "textEn": "15.1: Sharp slower bouncer from Starc, Tilak skies it trying to pull; Inglis holds a calm catch.", "textHi": "15.1: स्टार्क की धीमी बाउंसर पर तिलक वर्मा ने पुल किया, ऊँचा कैच और जॉश इंग्लिस ने आसान कैच लपका।" }
+      ],
+      "poll": { "team1Votes": 342, "team2Votes": 894 }
+    },
+    {
+      "slug": "mi-vs-csk-ipl-el-clasico-2027",
+      "seriesSlug": "ipl-2027",
+      "format": "T20",
+      "status": "LIVE",
+      "titleEn": "Mumbai Indians vs Chennai Super Kings — IPL Live Score & Match Center",
+      "titleHi": "मुंबई इंडियंस बनाम चेन्नई सुपर किंग्स — IPL लाइव स्कोर व विश्लेषण",
+      "venue": "MA Chidambaram Stadium, Chennai",
+      "venueHi": "चेपॉक स्टेडियम, चेन्नई",
+      "pitchEn": "Spin-friendly grip in middle overs (Overs 7-15); par score 176.",
+      "pitchHi": "मध्यम ओवर्स (7–15) में स्पिनरों को मदद; औसत स्कोर 176 रन।",
+      "tossEn": "CSK won the toss and elected to bat",
+      "tossHi": "CSK ने टॉस जीतकर पहले बल्लेबाज़ी चुनी",
+      "target": 0,
+      "chaseOversLimit": 20,
+      "team1": { "code": "CSK", "name": "Chennai Super Kings", "nameHi": "चेन्नई सुपर किंग्स", "runs": 141, "wickets": 4, "overs": 16.2, "color": "#EAB308" },
+      "team2": { "code": "MI", "name": "Mumbai Indians", "nameHi": "मुंबई इंडियंस", "runs": 0, "wickets": 0, "overs": 0.0, "color": "#0284C7" },
+      "winProb": { "team1": 52.0, "team2": 48.0 },
+      "crr": 8.63,
+      "rrr": 0.0,
+      "partnership": { "runs": 44, "balls": 26, "batters": "Ruturaj Gaikwad & Shivam Dube" },
+      "statusNoteEn": "1st Innings in progress — projected ~181",
+      "statusNoteHi": "पहली पारी जारी — अनुमानित स्कोर लगभग 181 रन",
+      "recentBalls": ["1", "0", "4", "6", "1", "2", "0", "1", "4", "1"],
+      "batsmen": [
+        { "name": "Ruturaj Gaikwad (c)*", "runs": 59, "balls": 41, "fours": 6, "sixes": 2, "sr": 143.90, "onStrike": true },
+        { "name": "Shivam Dube", "runs": 31, "balls": 16, "fours": 1, "sixes": 3, "sr": 193.75, "onStrike": false }
+      ],
+      "dismissedBatters": [
+        { "name": "Devon Conway", "runs": 24, "balls": 18, "fours": 3, "sixes": 0, "sr": 133.33, "howOut": "b Bumrah" }
+      ],
+      "bowlers": [
+        { "name": "Jasprit Bumrah*", "overs": 3.2, "maidens": 0, "runs": 21, "wickets": 2, "econ": 6.30 },
+        { "name": "Trent Boult", "overs": 3.0, "maidens": 0, "runs": 26, "wickets": 1, "econ": 8.67 }
+      ],
+      "matchups": [
+        { "batter": "Shivam Dube", "bowler": "Jasprit Bumrah", "runs": 19, "balls": 18, "dismissals": 2, "sr": 105.5, "noteEn": "Hard lengths outside off cramp Dube's arc", "noteHi": "बुमराह की हार्ड-लेंथ गेंदें दुबे को शॉट रूम नहीं देतीं" },
+        { "batter": "Ruturaj Gaikwad", "bowler": "Trent Boult", "runs": 54, "balls": 34, "dismissals": 1, "sr": 158.8, "noteEn": "Crisp cover timing against incoming swing", "noteHi": "स्विंग के खिलाफ कवर ड्राइव पर शानदार नियंत्रण" }
+      ],
+      "wormTeam1": [7, 15, 22, 31, 41, 48, 56, 65, 73, 81, 89, 98, 108, 117, 129, 137, 141],
+      "wormTeam2": [],
+      "manhattanTeam2": [7, 8, 7, 9, 10, 7, 8, 9, 8, 8, 8, 9, 10, 9, 12, 8, 4],
+      "wagonZones": [
+        { "zone": "Long-On", "runs": 42, "fours": 2, "sixes": 4 },
+        { "zone": "Covers", "runs": 38, "fours": 5, "sixes": 0 },
+        { "zone": "Mid-Wicket", "runs": 33, "fours": 2, "sixes": 1 },
+        { "zone": "Third Man", "runs": 28, "fours": 4, "sixes": 0 }
+      ],
+      "commentary": [
+        { "over": "16.2", "runs": 4, "event": "FOUR", "textEn": "Gaikwad opens the face late and threads third man for a classy four!", "textHi": "16.2: ऋतुराज गायकवाड़ का लेट कट — थर्ड मैन से शानदार चौका!" },
+        { "over": "16.1", "runs": 1, "event": "1", "textEn": "Bumrah spears in a pinpoint yorker, jammed out to mid-on.", "textHi": "16.1: बुमराह की सटीक यॉर्कर, मिड-ऑन की ओर 1 रन।" }
+      ],
+      "poll": { "team1Votes": 612, "team2Votes": 589 }
+    },
+    {
+      "slug": "eng-vs-sa-2nd-odi-lords-preview",
+      "seriesSlug": "ind-vs-aus-t20i-2026",
+      "format": "ODI",
+      "status": "UPCOMING",
+      "titleEn": "England vs South Africa, 2nd ODI — Playing XI, Pitch & Preview",
+      "titleHi": "इंग्लैंड बनाम दक्षिण अफ्रीका, दूसरा वनडे — प्लेइंग XI व पिच रिपोर्ट",
+      "venue": "Lord's Cricket Ground, London",
+      "venueHi": "लॉर्ड्स क्रिकेट ग्राउंड, लंदन",
+      "pitchEn": "Early seam movement across the famous Lord's slope; spinners enter play after Over 25.",
+      "pitchHi": "लॉर्ड्स की ढलान पर शुरुआती सीम मूवमेंट; 25वें ओवर के बाद स्पिन प्रभावी होगी।",
+      "tossEn": "Match starts at 03:30 PM IST",
+      "tossHi": "मैच दोपहर 03:30 IST बजे शुरू होगा",
+      "target": 0,
+      "chaseOversLimit": 50,
+      "team1": { "code": "ENG", "name": "England", "nameHi": "इंग्लैंड", "runs": 0, "wickets": 0, "overs": 0.0, "color": "#1D4ED8" },
+      "team2": { "code": "RSA", "name": "South Africa", "nameHi": "दक्षिण अफ्रीका", "runs": 0, "wickets": 0, "overs": 0.0, "color": "#16A34A" },
+      "winProb": { "team1": 51.0, "team2": 49.0 },
+      "crr": 0.0,
+      "rrr": 0.0,
+      "partnership": { "runs": 0, "balls": 0, "batters": "Pre-Match Probable XI" },
+      "statusNoteEn": "Preview Live · Toss at 03:00 PM IST",
+      "statusNoteHi": "प्रीव्यू लाइव · टॉस दोपहर 03:00 IST पर",
+      "recentBalls": [],
+      "batsmen": [],
+      "dismissedBatters": [],
+      "bowlers": [],
+      "matchups": [
+        { "batter": "Joe Root", "bowler": "Kagiso Rabada", "runs": 212, "balls": 248, "dismissals": 5, "sr": 85.48, "noteEn": "Classic duel with new ball outside off", "noteHi": "नई गेंद के खिलाफ ऑफ़-स्टंप पर कड़ा मुकाबला" }
+      ],
+      "wormTeam1": [],
+      "wormTeam2": [],
+      "manhattanTeam2": [],
+      "wagonZones": [],
+      "commentary": [
+        { "over": "PRE", "runs": 0, "event": "INFO", "textEn": "Sunny forecast at Lord's (18°C). Jofra Archer expected to share the new ball.", "textHi": "लॉर्ड्स में मौसम साफ़ (18°C) — जोफ़्रा आर्चर नई गेंद संभालने को तैयार।" }
+      ],
+      "poll": { "team1Votes": 215, "team2Votes": 204 }
+    },
+    {
+      "slug": "rcb-vs-kkr-bengaluru-thriller-result",
+      "seriesSlug": "ipl-2027",
+      "format": "T20",
+      "status": "RESULT",
+      "titleEn": "RCB vs KKR Scorecard — Virat Kohli 84* Guides RCB Home",
+      "titleHi": "RCB बनाम KKR स्कोरकार्ड — विराट कोहली 84* की पारी से RCB विजयी",
+      "venue": "M. Chinnaswamy Stadium, Bengaluru",
+      "venueHi": "एम. चिन्नास्वामी स्टेडियम, बेंगलुरु",
+      "pitchEn": "215+ chasing paradise; high boundary frequency on both sides.",
+      "pitchHi": "चेज़ के लिए स्वर्ग जैसी पिच; छोटे मैदान पर चौकों-छक्कों की बरसात।",
+      "tossEn": "RCB won by 6 wickets with 4 balls to spare",
+      "tossHi": "RCB ने 4 गेंद शेष रहते 6 विकेट से मैच जीता",
+      "target": 206,
+      "chaseOversLimit": 20,
+      "team1": { "code": "KKR", "name": "Kolkata Knight Riders", "nameHi": "कोलकाता नाइट राइडर्स", "runs": 205, "wickets": 7, "overs": 20.0, "color": "#7C3AED" },
+      "team2": { "code": "RCB", "name": "Royal Challengers", "nameHi": "रॉयल चैलेंजर्स बेंगलुरु", "runs": 209, "wickets": 4, "overs": 19.2, "color": "#DC2626" },
+      "winProb": { "team2": 100.0, "team1": 0.0 },
+      "crr": 10.81,
+      "rrr": 0.0,
+      "partnership": { "runs": 72, "balls": 31, "batters": "Virat Kohli & Rajat Patidar" },
+      "statusNoteEn": "RCB won by 6 wickets · Player of Match: Virat Kohli (84* off 46)",
+      "statusNoteHi": "RCB 6 विकेट से जीती · प्लेयर ऑफ़ द मैच: विराट कोहली (84* रन, 46 गेंद)",
+      "recentBalls": ["4", "1", "6", "1", "2", "4"],
+      "batsmen": [
+        { "name": "Virat Kohli*", "runs": 84, "balls": 46, "fours": 9, "sixes": 3, "sr": 182.61, "onStrike": true },
+        { "name": "Jitesh Sharma (wk)", "runs": 22, "balls": 10, "fours": 1, "sixes": 2, "sr": 220.0, "onStrike": false }
+      ],
+      "dismissedBatters": [
+        { "name": "Phil Salt", "runs": 44, "balls": 21, "fours": 6, "sixes": 2, "sr": 209.52, "howOut": "b Narine" }
+      ],
+      "bowlers": [
+        { "name": "Sunil Narine", "overs": 4.0, "maidens": 0, "runs": 29, "wickets": 2, "econ": 7.25 },
+        { "name": "Varun Chakaravarthy", "overs": 4.0, "maidens": 0, "runs": 38, "wickets": 1, "econ": 9.50 }
+      ],
+      "matchups": [
+        { "batter": "Virat Kohli", "bowler": "Sunil Narine", "runs": 136, "balls": 115, "dismissals": 4, "sr": 118.2, "noteEn": "Rotated strike carefully in middle overs before accelerating vs pace", "noteHi": "मध्यम ओवर्स में संभलकर खेलकर डेथ ओवर्स में हमला बोला" }
+      ],
+      "wormTeam1": [10, 21, 33, 44, 56, 67, 75, 84, 93, 102, 113, 124, 136, 146, 158, 169, 179, 189, 197, 205],
+      "wormTeam2": [11, 24, 38, 49, 62, 71, 80, 91, 100, 111, 121, 133, 145, 158, 169, 181, 191, 199, 204, 209],
+      "manhattanTeam2": [11, 13, 14, 11, 13, 9, 9, 11, 9, 11, 10, 12, 12, 13, 11, 12, 10, 8, 5, 5],
+      "wagonZones": [
+        { "zone": "Covers", "runs": 54, "fours": 6, "sixes": 1 },
+        { "zone": "Mid-Wicket", "runs": 61, "fours": 5, "sixes": 4 },
+        { "zone": "Long-Off", "runs": 44, "fours": 3, "sixes": 3 }
+      ],
+      "commentary": [
+        { "over": "19.2", "runs": 4, "event": "FOUR", "textEn": "Vintage cover drive by Virat Kohli! Races to the fence and seals a 6-wicket win for RCB!", "textHi": "19.2: विराट कोहली का क्लासिक कवर ड्राइव चौका! RCB ने 6 विकेट से रोमांचक जीत दर्ज की।" }
+      ],
+      "poll": { "team1Votes": 420, "team2Votes": 1150 }
+    }
+  ]
+}

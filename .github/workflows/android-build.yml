@@ -1,0 +1,39 @@
+name: Build Android APK & Play Store AAB Bundle
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  android_build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+      - run: npm run build
+      - name: Sync built offline assets into Android APK
+        run: |
+          mkdir -p android/app/src/main/assets/www
+          cp -r dist/* android/app/src/main/assets/www/
+      - name: Setup Android SDK & Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+      - name: Build Debug APK & Release Play Store AAB
+        run: |
+          cd android
+          gradle assembleDebug bundleRelease --no-daemon
+      - name: Upload APK & Play Store AAB Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: cricpulse-android-release
+          path: |
+            android/app/build/outputs/apk/debug/*.apk
+            android/app/build/outputs/bundle/release/*.aab

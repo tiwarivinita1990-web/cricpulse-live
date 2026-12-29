@@ -1,0 +1,15 @@
+dist/
+node_modules/
+__pycache__/
+*.pyc
+backend/*.db
+backend/*.sqlite3
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/
+*.apk
+*.aab
+*.jks
+*.keystore
+build_out/

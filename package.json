@@ -1,0 +1,14 @@
+{
+  "name": "cricpulse-live",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CricPulse Live — Fast Ad-Free Cricket Live Score Web Portal (SEO EN/HI), Backend API/WebSocket Server & Play Store Android App",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "test": "node tests/verify-cricpulse.mjs",
+    "dev": "node scripts/dev-server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
