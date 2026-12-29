@@ -93,11 +93,45 @@ def main() -> int:
     out = {
         "series": list(existing_series.values()),
         "matches": normalized + keep_fallback,
+        "rssNews": fetch_public_cricket_rss(),
     }
     MATCHES_PATH.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Synced {len(normalized)} real {provider} matches (+{len(keep_fallback)} fallback) into {MATCHES_PATH}")
+    print(f"Synced {len(normalized)} real {provider} matches (+{len(keep_fallback)} fallback) and {len(out['rssNews'])} RSS items into {MATCHES_PATH}")
     return 0
+
+
+def fetch_public_cricket_rss(max_total: int = 12) -> list[dict]:
+    import urllib.request
+    import xml.etree.ElementTree as ET
+
+    sources = [
+        ("ESPNcricinfo", "https://www.espncricinfo.com/rss/content/story/feeds/6.xml"),
+        ("BBC Sport", "https://feeds.bbci.co.uk/sport/cricket/rss.xml"),
+        ("NDTV Sports", "https://feeds.feedburner.com/ndtvsports-latest"),
+    ]
+    items = []
+    seen = set()
+    for name, url in sources:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "CricPulse-Live/1.0"})
+            with urllib.request.urlopen(req, timeout=6.0) as resp:
+                raw = resp.read()
+            root = ET.fromstring(raw)
+            for node in root.findall(".//item")[:5]:
+                title = (node.findtext("title") or "").strip()
+                link = (node.findtext("link") or "").strip()
+                pub = (node.findtext("pubDate") or "").strip()
+                if not title or title.lower() in seen:
+                    continue
+                seen.add(title.lower())
+                items.append({"source": name, "title": title, "link": link, "pubDate": pub})
+                if len(items) >= max_total:
+                    return items
+        except Exception:
+            continue
+    return items
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

@@ -131,6 +131,18 @@ function buildHome({ lang = 'en', outputRelPath }) {
 
     <div id="cp-home-grid" class="match-grid"></div>
 
+    ${Array.isArray(seed.rssNews) && seed.rssNews.length ? `
+    <section id="cp-rss-wire" class="card">
+      <h2 class="card-title">${isHi ? 'सभी फ़ॉर्मैट लाइव क्रिकेट अपडेट्स (Test / ODI / T20I — Zero-Key RSS)' : 'All-Format Cricket Live Wire (Test / ODI / T20I · Free Verified RSS)'}</h2>
+      <div style="display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+        ${seed.rssNews.map((n) => `
+          <a href="${esc(n.link)}" target="_blank" rel="noopener" style="display:block;padding:12px;border-radius:10px;border:1px solid var(--border);background:var(--surface-2);color:var(--ink);text-decoration:none;">
+            <div class="mono" style="font-size:0.72rem;color:var(--brand);font-weight:700;margin-bottom:4px;">${esc(n.source)}</div>
+            <div style="font-size:0.9rem;font-weight:600;line-height:1.35;">${esc(n.title)}</div>
+          </a>`).join('')}
+      </div>
+    </section>` : ''}
+
     <section id="cp-server-panel" class="card">
       <h2 class="card-title">${isHi ? 'सीधे अपने लाइव सर्वर व Android ऐप बैकएंड से जोड़ें' : 'Sync Website &amp; Android Play Store App with Shared Backend Server'}</h2>
       <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
@@ -141,6 +153,7 @@ function buildHome({ lang = 'en', outputRelPath }) {
         <select id="cp-api-provider" style="padding:8px 10px;border-radius:8px;border:1px solid var(--border);background:var(--surface-2);color:var(--ink);">
           <option value="SIMULATOR">Built-in Live Simulator (Zero Cost)</option>
           <option value="CRICAPI">CricketData.org (CricAPI Live Key)</option>
+          <option value="SPORTMONKS">Sportmonks Cricket API v2.0</option>
           <option value="ENTITYSPORT">EntitySport Cricket API</option>
         </select>
         <input id="cp-api-key" type="password" placeholder="Cricket API Key (stored safely on backend)" style="flex:1;min-width:220px;padding:8px 12px;border-radius:8px;border:1px solid var(--border);background:var(--surface-2);color:var(--ink);">
