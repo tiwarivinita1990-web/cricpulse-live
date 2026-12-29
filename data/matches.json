@@ -113,8 +113,8 @@
       "statusNoteHi": "Target 205 runs",
       "innings": 2,
       "target": 205,
-      "crr": 8.9,
-      "rrr": 11.31,
+      "crr": 7.97,
+      "rrr": 25.5,
       "team1": {
         "code": "MLS",
         "name": "Melbourne Stars",
@@ -128,147 +128,147 @@
         "code": "HH",
         "name": "Hobart Hurricanes",
         "nameHi": "Hobart Hurricanes",
-        "runs": 73,
-        "wickets": 2,
-        "overs": 8.2,
+        "runs": 137,
+        "wickets": 9,
+        "overs": 17.2,
         "color": "#10B981"
       },
       "recentBalls": [
-        "4",
-        "1",
-        "1",
+        "W",
         "2",
         "1",
-        "2",
         "1",
+        "0",
+        "0",
+        "0",
         "W"
       ],
       "commentary": [
         {
-          "over": "8.2",
+          "over": "17.2",
           "runs": 0,
           "event": "W",
-          "textEn": "8.2: Matthew Spoors to Beau Webster — LBW OUT",
-          "textHi": "8.2: Matthew Spoors से Beau Webster — LBW OUT"
+          "textEn": "17.2: Jamie Overton to Adam Zampa — Catch Out",
+          "textHi": "17.2: Jamie Overton से Adam Zampa — Catch Out"
         },
         {
-          "over": "8.1",
+          "over": "17.1",
+          "runs": 0,
+          "event": "0",
+          "textEn": "17.1: Jamie Overton to Adam Zampa — No Run",
+          "textHi": "17.1: Jamie Overton से Adam Zampa — No Run"
+        },
+        {
+          "over": "16.6",
+          "runs": 0,
+          "event": "0",
+          "textEn": "16.6: Liam Hatcher to Nathan Ellis — No Run",
+          "textHi": "16.6: Liam Hatcher से Nathan Ellis — No Run"
+        },
+        {
+          "over": "16.5",
+          "runs": 0,
+          "event": "0",
+          "textEn": "16.5: Liam Hatcher to Nathan Ellis — No Run",
+          "textHi": "16.5: Liam Hatcher से Nathan Ellis — No Run"
+        },
+        {
+          "over": "16.5",
           "runs": 1,
           "event": "1",
-          "textEn": "8.1: Matthew Spoors to Will Prestwidge — 1 Run",
-          "textHi": "8.1: Matthew Spoors से Will Prestwidge — 1 Run"
+          "textEn": "16.5: Liam Hatcher to Nathan Ellis — 1 Wide",
+          "textHi": "16.5: Liam Hatcher से Nathan Ellis — 1 Wide"
         },
         {
-          "over": "7.6",
+          "over": "16.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "16.4: Liam Hatcher to Adam Zampa — 1 Run",
+          "textHi": "16.4: Liam Hatcher से Adam Zampa — 1 Run"
+        },
+        {
+          "over": "16.3",
           "runs": 2,
           "event": "2",
-          "textEn": "7.6: Peter Siddle to Beau Webster — 2 Runs",
-          "textHi": "7.6: Peter Siddle से Beau Webster — 2 Runs"
+          "textEn": "16.3: Liam Hatcher to Adam Zampa — 2 Runs",
+          "textHi": "16.3: Liam Hatcher से Adam Zampa — 2 Runs"
         },
         {
-          "over": "7.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "7.5: Peter Siddle to Will Prestwidge — 1 Run",
-          "textHi": "7.5: Peter Siddle से Will Prestwidge — 1 Run"
+          "over": "16.2",
+          "runs": 0,
+          "event": "W",
+          "textEn": "16.2: Liam Hatcher to Rishad Hossain — Catch Out",
+          "textHi": "16.2: Liam Hatcher से Rishad Hossain — Catch Out"
         },
         {
-          "over": "7.4",
-          "runs": 2,
-          "event": "2",
-          "textEn": "7.4: Peter Siddle to Will Prestwidge — 2 Runs",
-          "textHi": "7.4: Peter Siddle से Will Prestwidge — 2 Runs"
+          "over": "16.1",
+          "runs": 0,
+          "event": "0",
+          "textEn": "16.1: Liam Hatcher to Rishad Hossain — No Run",
+          "textHi": "16.1: Liam Hatcher से Rishad Hossain — No Run"
         },
         {
-          "over": "7.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "7.3: Peter Siddle to Beau Webster — 1 Run",
-          "textHi": "7.3: Peter Siddle से Beau Webster — 1 Run"
-        },
-        {
-          "over": "7.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "7.2: Peter Siddle to Will Prestwidge — 1 Run",
-          "textHi": "7.2: Peter Siddle से Will Prestwidge — 1 Run"
-        },
-        {
-          "over": "7.1",
+          "over": "15.6",
           "runs": 4,
           "event": "4",
-          "textEn": "7.1: Peter Siddle to Will Prestwidge — FOUR",
-          "textHi": "7.1: Peter Siddle से Will Prestwidge — FOUR"
+          "textEn": "15.6: Jamie Overton to Nathan Ellis — FOUR",
+          "textHi": "15.6: Jamie Overton से Nathan Ellis — FOUR"
         },
         {
-          "over": "6.6",
-          "runs": 2,
-          "event": "2",
-          "textEn": "6.6: Jamie Overton to Beau Webster — 2 Runs",
-          "textHi": "6.6: Jamie Overton से Beau Webster — 2 Runs"
-        },
-        {
-          "over": "6.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "6.5: Jamie Overton to Will Prestwidge — 1 Run",
-          "textHi": "6.5: Jamie Overton से Will Prestwidge — 1 Run"
-        },
-        {
-          "over": "6.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "6.4: Jamie Overton to Beau Webster — 1 Run",
-          "textHi": "6.4: Jamie Overton से Beau Webster — 1 Run"
-        },
-        {
-          "over": "6.3",
-          "runs": 0,
-          "event": "0",
-          "textEn": "6.3: Jamie Overton to Beau Webster — No Run",
-          "textHi": "6.3: Jamie Overton से Beau Webster — No Run"
-        },
-        {
-          "over": "6.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "6.2: Jamie Overton to Beau Webster — No Run",
-          "textHi": "6.2: Jamie Overton से Beau Webster — No Run"
-        },
-        {
-          "over": "6.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "6.1: Jamie Overton to Will Prestwidge — 1 Run",
-          "textHi": "6.1: Jamie Overton से Will Prestwidge — 1 Run"
-        },
-        {
-          "over": "5.6",
-          "runs": 0,
-          "event": "0",
-          "textEn": "5.6: Glenn Maxwell to Beau Webster — No Run",
-          "textHi": "5.6: Glenn Maxwell से Beau Webster — No Run"
-        },
-        {
-          "over": "5.5",
+          "over": "15.5",
           "runs": 4,
           "event": "4",
-          "textEn": "5.5: Glenn Maxwell to Beau Webster — FOUR",
-          "textHi": "5.5: Glenn Maxwell से Beau Webster — FOUR"
+          "textEn": "15.5: Jamie Overton to Nathan Ellis — FOUR",
+          "textHi": "15.5: Jamie Overton से Nathan Ellis — FOUR"
         },
         {
-          "over": "5.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "5.4: Glenn Maxwell to Will Prestwidge — 1 Run",
-          "textHi": "5.4: Glenn Maxwell से Will Prestwidge — 1 Run"
+          "over": "15.4",
+          "runs": 0,
+          "event": "0",
+          "textEn": "15.4: Jamie Overton to Nathan Ellis — No Run",
+          "textHi": "15.4: Jamie Overton से Nathan Ellis — No Run"
         },
         {
-          "over": "5.3",
+          "over": "15.3",
+          "runs": 0,
+          "event": "0",
+          "textEn": "15.3: Jamie Overton to Nathan Ellis — No Run",
+          "textHi": "15.3: Jamie Overton से Nathan Ellis — No Run"
+        },
+        {
+          "over": "15.2",
           "runs": 1,
           "event": "1",
-          "textEn": "5.3: Glenn Maxwell to Beau Webster — 1 Run",
-          "textHi": "5.3: Glenn Maxwell से Beau Webster — 1 Run"
+          "textEn": "15.2: Jamie Overton to Rishad Hossain — 1 Run",
+          "textHi": "15.2: Jamie Overton से Rishad Hossain — 1 Run"
+        },
+        {
+          "over": "15.1",
+          "runs": 0,
+          "event": "W",
+          "textEn": "15.1: Jamie Overton to Nick Hobson — Catch Out",
+          "textHi": "15.1: Jamie Overton से Nick Hobson — Catch Out"
+        },
+        {
+          "over": "14.6",
+          "runs": 0,
+          "event": "0",
+          "textEn": "14.6: Matthew Spoors to Nathan Ellis — No Run",
+          "textHi": "14.6: Matthew Spoors से Nathan Ellis — No Run"
+        },
+        {
+          "over": "14.5",
+          "runs": 1,
+          "event": "1",
+          "textEn": "14.5: Matthew Spoors to Nick Hobson — 1 Run",
+          "textHi": "14.5: Matthew Spoors से Nick Hobson — 1 Run"
+        },
+        {
+          "over": "14.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "14.4: Matthew Spoors to Nathan Ellis — 1 Run",
+          "textHi": "14.4: Matthew Spoors से Nathan Ellis — 1 Run"
         }
       ],
       "poll": {
@@ -276,8 +276,8 @@
         "team2Votes": 0
       },
       "winProb": {
-        "team1": 93.8,
-        "team2": 6.2
+        "team1": 99.0,
+        "team2": 1.0
       },
       "chaseOversLimit": 20,
       "venueHi": "Bellerive Oval",
@@ -299,10 +299,10 @@
       ],
       "wormTeam2": [
         0,
-        73
+        137
       ],
       "manhattanTeam2": [
-        73
+        137
       ],
       "wagonZones": []
     },
