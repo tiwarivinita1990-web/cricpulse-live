@@ -44,6 +44,13 @@ function renderLayout({ outputRelPath, lang = 'en', title, description, canonica
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CricPulse Live">
+  <meta property="og:title" content="${esc(title)}">
+  <meta property="og:description" content="${esc(description)}">
+  <meta property="og:url" content="${esc(canon)}">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0B1220">
   <link rel="canonical" href="${esc(canon)}">
   <link rel="alternate" hreflang="en" href="${esc(`${BASE_URL}/${enAlt}`)}">
