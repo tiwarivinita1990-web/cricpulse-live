@@ -113,8 +113,8 @@
       "statusNoteHi": "Target 196 runs",
       "innings": 2,
       "target": 196,
-      "crr": 5.35,
-      "rrr": 11.16,
+      "crr": 6.83,
+      "rrr": 25.2,
       "team1": {
         "code": "SYT",
         "name": "Sydney Thunder",
@@ -128,147 +128,147 @@
         "code": "PS",
         "name": "Perth Scorchers",
         "nameHi": "Perth Scorchers",
-        "runs": 23,
-        "wickets": 2,
-        "overs": 4.3,
+        "runs": 112,
+        "wickets": 10,
+        "overs": 16.4,
         "color": "#10B981"
       },
       "recentBalls": [
-        "1",
-        "1",
-        "0",
-        "W",
-        "1",
         "0",
         "1",
-        "1"
+        "0",
+        "4",
+        "0",
+        "0",
+        "1",
+        "W"
       ],
       "commentary": [
         {
-          "over": "4.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "4.3: Daniel Sams to Mitchell Marsh — 1 Run",
-          "textHi": "4.3: Daniel Sams से Mitchell Marsh — 1 Run"
-        },
-        {
-          "over": "4.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "4.2: Daniel Sams to Zak Crawley — 1 Run",
-          "textHi": "4.2: Daniel Sams से Zak Crawley — 1 Run"
-        },
-        {
-          "over": "4.1",
-          "runs": 0,
-          "event": "0",
-          "textEn": "4.1: Daniel Sams to Zak Crawley — No Run",
-          "textHi": "4.1: Daniel Sams से Zak Crawley — No Run"
-        },
-        {
-          "over": "3.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "3.6: Lockie Ferguson to Zak Crawley — 1 Run",
-          "textHi": "3.6: Lockie Ferguson से Zak Crawley — 1 Run"
-        },
-        {
-          "over": "3.5",
+          "over": "16.4",
           "runs": 0,
           "event": "W",
-          "textEn": "3.5: Lockie Ferguson to Cooper Connolly — Catch Out",
-          "textHi": "3.5: Lockie Ferguson से Cooper Connolly — Catch Out"
+          "textEn": "16.4: Trent Boult to Jhye Richardson — Clean Bowled",
+          "textHi": "16.4: Trent Boult से Jhye Richardson — Clean Bowled"
         },
         {
-          "over": "3.4",
+          "over": "16.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "16.3: Trent Boult to Mahli Beardman — 1 Run",
+          "textHi": "16.3: Trent Boult से Mahli Beardman — 1 Run"
+        },
+        {
+          "over": "16.2",
           "runs": 0,
           "event": "0",
-          "textEn": "3.4: Lockie Ferguson to Cooper Connolly — No Run",
-          "textHi": "3.4: Lockie Ferguson से Cooper Connolly — No Run"
+          "textEn": "16.2: Trent Boult to Mahli Beardman — No Run",
+          "textHi": "16.2: Trent Boult से Mahli Beardman — No Run"
         },
         {
-          "over": "3.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "3.3: Lockie Ferguson to Mitchell Marsh — 1 Run",
-          "textHi": "3.3: Lockie Ferguson से Mitchell Marsh — 1 Run"
-        },
-        {
-          "over": "3.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "3.2: Lockie Ferguson to Cooper Connolly — 1 Run",
-          "textHi": "3.2: Lockie Ferguson से Cooper Connolly — 1 Run"
-        },
-        {
-          "over": "3.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "3.1: Lockie Ferguson to Mitchell Marsh — 1 Run",
-          "textHi": "3.1: Lockie Ferguson से Mitchell Marsh — 1 Run"
-        },
-        {
-          "over": "2.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "2.6: Trent Boult to Mitchell Marsh — 1 Run",
-          "textHi": "2.6: Trent Boult से Mitchell Marsh — 1 Run"
-        },
-        {
-          "over": "2.5",
+          "over": "16.1",
           "runs": 0,
           "event": "0",
-          "textEn": "2.5: Trent Boult to Mitchell Marsh — No Run",
-          "textHi": "2.5: Trent Boult से Mitchell Marsh — No Run"
+          "textEn": "16.1: Trent Boult to Mahli Beardman — No Run",
+          "textHi": "16.1: Trent Boult से Mahli Beardman — No Run"
         },
         {
-          "over": "2.4",
-          "runs": 0,
-          "event": "0",
-          "textEn": "2.4: Trent Boult to Mitchell Marsh — No Run",
-          "textHi": "2.4: Trent Boult से Mitchell Marsh — No Run"
-        },
-        {
-          "over": "2.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "2.3: Trent Boult to Cooper Connolly — 1 Run",
-          "textHi": "2.3: Trent Boult से Cooper Connolly — 1 Run"
-        },
-        {
-          "over": "2.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "2.3: Trent Boult to Cooper Connolly — 1 Wide",
-          "textHi": "2.3: Trent Boult से Cooper Connolly — 1 Wide"
-        },
-        {
-          "over": "2.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "2.2: Trent Boult to Cooper Connolly — No Run",
-          "textHi": "2.2: Trent Boult से Cooper Connolly — No Run"
-        },
-        {
-          "over": "2.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "2.1: Trent Boult to Mitchell Marsh — 1 Run",
-          "textHi": "2.1: Trent Boult से Mitchell Marsh — 1 Run"
-        },
-        {
-          "over": "1.6",
-          "runs": 0,
-          "event": "W",
-          "textEn": "1.6: Lockie Ferguson to Aneurin Donald — Catch Out",
-          "textHi": "1.6: Lockie Ferguson से Aneurin Donald — Catch Out"
-        },
-        {
-          "over": "1.5",
+          "over": "15.6",
           "runs": 4,
           "event": "4",
-          "textEn": "1.5: Lockie Ferguson to Aneurin Donald — FOUR",
-          "textHi": "1.5: Lockie Ferguson से Aneurin Donald — FOUR"
+          "textEn": "15.6: Lockie Ferguson to Jhye Richardson — FOUR",
+          "textHi": "15.6: Lockie Ferguson से Jhye Richardson — FOUR"
+        },
+        {
+          "over": "15.5",
+          "runs": 0,
+          "event": "0",
+          "textEn": "15.5: Lockie Ferguson to Jhye Richardson — No Run",
+          "textHi": "15.5: Lockie Ferguson से Jhye Richardson — No Run"
+        },
+        {
+          "over": "15.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "15.4: Lockie Ferguson to Mahli Beardman — 1 Run",
+          "textHi": "15.4: Lockie Ferguson से Mahli Beardman — 1 Run"
+        },
+        {
+          "over": "15.3",
+          "runs": 0,
+          "event": "0",
+          "textEn": "15.3: Lockie Ferguson to Mahli Beardman — No Run",
+          "textHi": "15.3: Lockie Ferguson से Mahli Beardman — No Run"
+        },
+        {
+          "over": "15.2",
+          "runs": 0,
+          "event": "W",
+          "textEn": "15.2: Lockie Ferguson to Lance Morris — Clean Bowled",
+          "textHi": "15.2: Lockie Ferguson से Lance Morris — Clean Bowled"
+        },
+        {
+          "over": "15.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "15.1: Lockie Ferguson to Jhye Richardson — 1 Run",
+          "textHi": "15.1: Lockie Ferguson से Jhye Richardson — 1 Run"
+        },
+        {
+          "over": "14.6",
+          "runs": 0,
+          "event": "W",
+          "textEn": "14.6: Daniel Sams to Ashton Turner — Catch Out",
+          "textHi": "14.6: Daniel Sams से Ashton Turner — Catch Out"
+        },
+        {
+          "over": "14.5",
+          "runs": 2,
+          "event": "2",
+          "textEn": "14.5: Daniel Sams to Ashton Turner — 2 Runs",
+          "textHi": "14.5: Daniel Sams से Ashton Turner — 2 Runs"
+        },
+        {
+          "over": "14.4",
+          "runs": 4,
+          "event": "4",
+          "textEn": "14.4: Daniel Sams to Ashton Turner — FOUR",
+          "textHi": "14.4: Daniel Sams से Ashton Turner — FOUR"
+        },
+        {
+          "over": "14.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "14.3: Daniel Sams to Jhye Richardson — 1 Run",
+          "textHi": "14.3: Daniel Sams से Jhye Richardson — 1 Run"
+        },
+        {
+          "over": "14.2",
+          "runs": 0,
+          "event": "0",
+          "textEn": "14.2: Daniel Sams to Jhye Richardson — No Run",
+          "textHi": "14.2: Daniel Sams से Jhye Richardson — No Run"
+        },
+        {
+          "over": "14.1",
+          "runs": 2,
+          "event": "2",
+          "textEn": "14.1: Daniel Sams to Jhye Richardson — 2 Runs",
+          "textHi": "14.1: Daniel Sams से Jhye Richardson — 2 Runs"
+        },
+        {
+          "over": "13.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "13.6: Tanveer Sangha to Jhye Richardson — 1 Run",
+          "textHi": "13.6: Tanveer Sangha से Jhye Richardson — 1 Run"
+        },
+        {
+          "over": "13.5",
+          "runs": 0,
+          "event": "W",
+          "textEn": "13.5: Tanveer Sangha to Ashton Agar — Catch Out",
+          "textHi": "13.5: Tanveer Sangha से Ashton Agar — Catch Out"
         }
       ],
       "poll": {
@@ -276,8 +276,8 @@
         "team2Votes": 0
       },
       "winProb": {
-        "team1": 99.0,
-        "team2": 1.0
+        "team1": 100.0,
+        "team2": 0.0
       },
       "chaseOversLimit": 20,
       "venueHi": "Perth Stadium",
@@ -299,10 +299,10 @@
       ],
       "wormTeam2": [
         0,
-        23
+        112
       ],
       "manhattanTeam2": [
-        23
+        112
       ],
       "wagonZones": []
     },
@@ -1195,15 +1195,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "66 Runs In 1 Over: U-14 Batter's Sensational Feat Stuns Everyone - Video",
-      "link": "https://sports.ndtv.com/cricket/66-runs-in-1-over-u-14-batters-sensational-feat-stuns-everyone-video-12530013#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 15:20:05 +0530"
+      "title": "Lalit Modi Shares Photos With 'Love Of His Life' Rima In Maldives: \"My Partner In Mischief\"",
+      "link": "https://sports.ndtv.com/cricket/lalit-modi-shares-photos-with-love-of-his-life-rima-in-maldives-my-partner-in-mischief-12530489#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 16:18:20 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "IShowSpeed Announces New Year’s Eve IRL Stream In Dubai On December 31",
-      "link": "https://sports.ndtv.com/us/us-streamers/ishowspeed-announces-new-year-s-eve-irl-stream-in-dubai-on-december-31-12529934#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 14:55:27 +0530"
+      "title": "DeenTheGreat Claims Kai Cenat Runs Streamer Awards, Explains Why He And Adrien Broner Never Win",
+      "link": "https://sports.ndtv.com/us/us-streamers/deenthegreat-claims-kai-cenat-runs-streamer-awards-explains-why-he-and-adrien-broner-never-win-12530270#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 15:50:07 +0530"
     }
   ]
 }
