@@ -328,7 +328,7 @@
       "seriesName": "Big Bash League",
       "format": "T20",
       "oversLimit": 20,
-      "status": "UPCOMING",
+      "status": "LIVE",
       "titleEn": "Adelaide Strikers vs Melbourne Stars, 18th Match (BBL)",
       "titleHi": "Adelaide Strikers vs Melbourne Stars, 18th Match (BBL) — लाइव स्कोर",
       "venue": "Adelaide Oval",
@@ -999,6 +999,12 @@
   "rssNews": [
     {
       "source": "ESPNcricinfo",
+      "title": "Sahibzada Farhan joins Abhishek Sharma as No.1 T20I batter",
+      "link": "https://www.cricinfo.com/ci/content/story/1568874.html?ex_cid=OTC-RSS",
+      "pubDate": "Wed, 30 Dec 2026 12:57:38 GMT"
+    },
+    {
+      "source": "ESPNcricinfo",
       "title": "Umpire SK Bansal dies aged 86",
       "link": "https://www.cricinfo.com/ci/content/story/1568838.html?ex_cid=OTC-RSS",
       "pubDate": "Wed, 30 Dec 2026 04:25:34 GMT"
@@ -1020,12 +1026,6 @@
       "title": "'A rollercoaster ride' - Iyer on first year as full-time T20I captain",
       "link": "https://www.cricinfo.com/ci/content/story/1568575.html?ex_cid=OTC-RSS",
       "pubDate": "Sun, 27 Dec 2026 18:50:12 GMT"
-    },
-    {
-      "source": "ESPNcricinfo",
-      "title": "India bat and bring in Brar and Siraj; Sri Lanka also make two changes",
-      "link": "https://www.cricinfo.com/ci/content/story/1568539.html?ex_cid=OTC-RSS",
-      "pubDate": "Sun, 27 Dec 2026 13:31:58 GMT"
     },
     {
       "source": "BBC Sport",
@@ -1059,15 +1059,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "Ayush Shetty Withdraws; 2 Players Added To India's Badminton Asia Mixed Team Championships Squad",
-      "link": "https://sports.ndtv.com/badminton/ayush-shetty-withdraws-2-players-added-to-indias-badminton-asia-mixed-team-championships-squad-12530571#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 17:04:44 +0530"
+      "title": "Dominique Wilkins Seeks Return Of $170,000 As Divorce Dispute With Wife Deepens",
+      "link": "https://sports.ndtv.com/us/nba/dominique-wilkins-seeks-return-of-170-000-as-divorce-dispute-with-wife-deepens-12531044#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 18:13:05 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Gautam Gambhir's Team India Support Staff Gets New Member, BCCI Ropes In Veteran From CSK",
-      "link": "https://sports.ndtv.com/cricket/gautam-gambhirs-team-india-support-staff-gets-new-member-bcci-ropes-in-veteran-from-csk-12530698#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 16:59:45 +0530"
+      "title": "Luka Doncic Drops 40 Points After Shocking Injury Admission: 'Practically Couldn't Move For 4 Days' Before Lakers Return",
+      "link": "https://sports.ndtv.com/us/nba/luka-doncic-drops-40-points-after-shocking-injury-admission-practically-couldnt-move-for-4-days-before-lakers-return-12530955#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 18:10:39 +0530"
     }
   ]
 }
