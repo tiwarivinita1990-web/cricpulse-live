@@ -96,6 +96,217 @@
   ],
   "matches": [
     {
+      "slug": "ps-vs-syt-17th-match-sm70813",
+      "provider": "SPORTMONKS",
+      "providerId": 70813,
+      "seriesSlug": "bbl",
+      "seriesName": "Big Bash League",
+      "format": "T20",
+      "oversLimit": 20,
+      "status": "LIVE",
+      "titleEn": "Perth Scorchers vs Sydney Thunder, 17th Match (BBL)",
+      "titleHi": "Perth Scorchers vs Sydney Thunder, 17th Match (BBL) — लाइव स्कोर",
+      "venue": "Perth Stadium",
+      "startingAt": "2026-12-30T08:15:00.000000Z",
+      "tossEn": "Elected to batting",
+      "statusNoteEn": "1st Innings",
+      "statusNoteHi": "1st Innings",
+      "innings": 1,
+      "target": 0,
+      "crr": 11.88,
+      "rrr": 0.0,
+      "team1": {
+        "code": "SYT",
+        "name": "Sydney Thunder",
+        "nameHi": "Sydney Thunder",
+        "runs": 76,
+        "wickets": 1,
+        "overs": 6.4,
+        "color": "#F59E0B"
+      },
+      "team2": {
+        "code": "PS",
+        "name": "Perth Scorchers",
+        "nameHi": "Perth Scorchers",
+        "runs": 0,
+        "wickets": 0,
+        "overs": 0.0,
+        "color": "#10B981"
+      },
+      "recentBalls": [
+        "1",
+        "0",
+        "1",
+        "1",
+        "2",
+        "0",
+        "1",
+        "W"
+      ],
+      "commentary": [
+        {
+          "over": "6.4",
+          "runs": 0,
+          "event": "W",
+          "textEn": "6.4: Will Malajczuk to David Warner — Catch Out",
+          "textHi": "6.4: Will Malajczuk से David Warner — Catch Out"
+        },
+        {
+          "over": "6.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "6.4: Will Malajczuk to David Warner — 1 Wide",
+          "textHi": "6.4: Will Malajczuk से David Warner — 1 Wide"
+        },
+        {
+          "over": "6.3",
+          "runs": 0,
+          "event": "0",
+          "textEn": "6.3: Will Malajczuk to David Warner — No Run",
+          "textHi": "6.3: Will Malajczuk से David Warner — No Run"
+        },
+        {
+          "over": "6.2",
+          "runs": 2,
+          "event": "2",
+          "textEn": "6.2: Will Malajczuk to David Warner — 2 Runs",
+          "textHi": "6.2: Will Malajczuk से David Warner — 2 Runs"
+        },
+        {
+          "over": "6.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "6.1: Will Malajczuk to Matthew Gilkes — 1 Run",
+          "textHi": "6.1: Will Malajczuk से Matthew Gilkes — 1 Run"
+        },
+        {
+          "over": "5.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.6: Ashton Agar to Matthew Gilkes — 1 Run",
+          "textHi": "5.6: Ashton Agar से Matthew Gilkes — 1 Run"
+        },
+        {
+          "over": "5.5",
+          "runs": 0,
+          "event": "0",
+          "textEn": "5.5: Ashton Agar to Matthew Gilkes — No Run",
+          "textHi": "5.5: Ashton Agar से Matthew Gilkes — No Run"
+        },
+        {
+          "over": "5.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.4: Ashton Agar to David Warner — 1 Run",
+          "textHi": "5.4: Ashton Agar से David Warner — 1 Run"
+        },
+        {
+          "over": "5.3",
+          "runs": 2,
+          "event": "2",
+          "textEn": "5.3: Ashton Agar to David Warner — 2 Runs",
+          "textHi": "5.3: Ashton Agar से David Warner — 2 Runs"
+        },
+        {
+          "over": "5.2",
+          "runs": 4,
+          "event": "4",
+          "textEn": "5.2: Ashton Agar to David Warner — FOUR",
+          "textHi": "5.2: Ashton Agar से David Warner — FOUR"
+        },
+        {
+          "over": "5.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.1: Ashton Agar to Matthew Gilkes — 1 Run",
+          "textHi": "5.1: Ashton Agar से Matthew Gilkes — 1 Run"
+        },
+        {
+          "over": "4.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "4.6: Ashton Turner to Matthew Gilkes — 1 Run",
+          "textHi": "4.6: Ashton Turner से Matthew Gilkes — 1 Run"
+        },
+        {
+          "over": "4.5",
+          "runs": 1,
+          "event": "1",
+          "textEn": "4.5: Ashton Turner to David Warner — 1 Run",
+          "textHi": "4.5: Ashton Turner से David Warner — 1 Run"
+        },
+        {
+          "over": "4.4",
+          "runs": 2,
+          "event": "2",
+          "textEn": "4.4: Ashton Turner to David Warner — 2 Runs",
+          "textHi": "4.4: Ashton Turner से David Warner — 2 Runs"
+        },
+        {
+          "over": "4.3",
+          "runs": 2,
+          "event": "2",
+          "textEn": "4.3: Ashton Turner to David Warner — 2 Runs",
+          "textHi": "4.3: Ashton Turner से David Warner — 2 Runs"
+        },
+        {
+          "over": "4.2",
+          "runs": 1,
+          "event": "1",
+          "textEn": "4.2: Ashton Turner to Matthew Gilkes — 1 Run",
+          "textHi": "4.2: Ashton Turner से Matthew Gilkes — 1 Run"
+        },
+        {
+          "over": "4.1",
+          "runs": 4,
+          "event": "4",
+          "textEn": "4.1: Ashton Turner to Matthew Gilkes — FOUR",
+          "textHi": "4.1: Ashton Turner से Matthew Gilkes — FOUR"
+        },
+        {
+          "over": "3.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "3.6: Lance Morris to Matthew Gilkes — 1 Run",
+          "textHi": "3.6: Lance Morris से Matthew Gilkes — 1 Run"
+        }
+      ],
+      "poll": {
+        "team1Votes": 0,
+        "team2Votes": 0
+      },
+      "winProb": {
+        "team1": 50,
+        "team2": 50
+      },
+      "chaseOversLimit": 20,
+      "venueHi": "Perth Stadium",
+      "pitchEn": "Big Bash League match center powered by real-time API sync.",
+      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
+      "tossHi": "Elected to batting",
+      "partnership": {
+        "runs": 0,
+        "balls": 0,
+        "batters": "PS innings"
+      },
+      "batsmen": [],
+      "dismissedBatters": [],
+      "bowlers": [],
+      "matchups": [],
+      "wormTeam1": [
+        0,
+        76
+      ],
+      "wormTeam2": [
+        0,
+        0
+      ],
+      "manhattanTeam2": [
+        0
+      ],
+      "wagonZones": []
+    },
+    {
       "slug": "bh-vs-as-15th-match-sm70811",
       "provider": "SPORTMONKS",
       "providerId": 70811,
@@ -242,81 +453,6 @@
       ],
       "manhattanTeam2": [
         142
-      ],
-      "wagonZones": []
-    },
-    {
-      "slug": "ps-vs-syt-17th-match-sm70813",
-      "provider": "SPORTMONKS",
-      "providerId": 70813,
-      "seriesSlug": "bbl",
-      "seriesName": "Big Bash League",
-      "format": "T20",
-      "oversLimit": 20,
-      "status": "LIVE",
-      "titleEn": "Perth Scorchers vs Sydney Thunder, 17th Match (BBL)",
-      "titleHi": "Perth Scorchers vs Sydney Thunder, 17th Match (BBL) — लाइव स्कोर",
-      "venue": "Perth Stadium",
-      "startingAt": "2026-12-30T08:15:00.000000Z",
-      "tossEn": "Elected to batting",
-      "statusNoteEn": "NS",
-      "statusNoteHi": "NS",
-      "innings": 0,
-      "target": 0,
-      "crr": 0.0,
-      "rrr": 0.0,
-      "team1": {
-        "code": "PS",
-        "name": "Perth Scorchers",
-        "nameHi": "Perth Scorchers",
-        "runs": 0,
-        "wickets": 0,
-        "overs": 0.0,
-        "color": "#F59E0B"
-      },
-      "team2": {
-        "code": "SYT",
-        "name": "Sydney Thunder",
-        "nameHi": "Sydney Thunder",
-        "runs": 0,
-        "wickets": 0,
-        "overs": 0.0,
-        "color": "#10B981"
-      },
-      "recentBalls": [],
-      "commentary": [],
-      "poll": {
-        "team1Votes": 0,
-        "team2Votes": 0
-      },
-      "winProb": {
-        "team1": 50,
-        "team2": 50
-      },
-      "chaseOversLimit": 20,
-      "venueHi": "Perth Stadium",
-      "pitchEn": "Big Bash League match center powered by real-time API sync.",
-      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "Elected to batting",
-      "partnership": {
-        "runs": 0,
-        "balls": 0,
-        "batters": "SYT innings"
-      },
-      "batsmen": [],
-      "dismissedBatters": [],
-      "bowlers": [],
-      "matchups": [],
-      "wormTeam1": [
-        0,
-        0
-      ],
-      "wormTeam2": [
-        0,
-        0
-      ],
-      "manhattanTeam2": [
-        0
       ],
       "wagonZones": []
     },
@@ -1059,15 +1195,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "Mashrafe Mortaza, Ex Bangladesh Captain, Brought To Court In Helmet And Bulletproof Vest. Video",
-      "link": "https://sports.ndtv.com/cricket/mashrafe-mortaza-ex-bangladesh-captain-brought-to-court-in-helmet-and-bulletproof-vest-video-12529357#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 12:30:21 +0530"
+      "title": "Brazilian Goalkeeper Diogenes Vinicius Missing After Boat Accident, Neymar Jr. Reacts",
+      "link": "https://sports.ndtv.com/football/brazilian-goalkeeper-diogenes-vinicius-missing-after-boat-accident-neymar-jr-reacts-12529733#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 13:39:40 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Stephen A. Smith Predicts Draymond Green Will Land With The Philadelphia 76ers",
-      "link": "https://sports.ndtv.com/us/nba/stephen-a-smith-predicts-draymond-green-will-land-with-the-philadelphia-76ers-12529269#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 11:54:47 +0530"
+      "title": "Why Milwaukee Bucks' 13-0 Surge Failed After Shai Gilgeous-Alexander Scored 40 In Oklahoma City Thunder Win",
+      "link": "https://sports.ndtv.com/us/nba/why-milwaukee-bucks-13-0-surge-failed-after-shai-gilgeous-alexander-scored-40-in-oklahoma-city-thunder-win-12529315#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 13:13:26 +0530"
     }
   ]
 }
