@@ -96,217 +96,6 @@
   ],
   "matches": [
     {
-      "slug": "ps-vs-syt-17th-match-sm70813",
-      "provider": "SPORTMONKS",
-      "providerId": 70813,
-      "seriesSlug": "bbl",
-      "seriesName": "Big Bash League",
-      "format": "T20",
-      "oversLimit": 20,
-      "status": "LIVE",
-      "titleEn": "Perth Scorchers vs Sydney Thunder, 17th Match (BBL)",
-      "titleHi": "Perth Scorchers vs Sydney Thunder, 17th Match (BBL) — लाइव स्कोर",
-      "venue": "Perth Stadium",
-      "startingAt": "2026-12-30T08:15:00.000000Z",
-      "tossEn": "Elected to batting",
-      "statusNoteEn": "Target 196 runs",
-      "statusNoteHi": "Target 196 runs",
-      "innings": 2,
-      "target": 196,
-      "crr": 6.83,
-      "rrr": 25.2,
-      "team1": {
-        "code": "SYT",
-        "name": "Sydney Thunder",
-        "nameHi": "Sydney Thunder",
-        "runs": 195,
-        "wickets": 7,
-        "overs": 20.0,
-        "color": "#F59E0B"
-      },
-      "team2": {
-        "code": "PS",
-        "name": "Perth Scorchers",
-        "nameHi": "Perth Scorchers",
-        "runs": 112,
-        "wickets": 10,
-        "overs": 16.4,
-        "color": "#10B981"
-      },
-      "recentBalls": [
-        "0",
-        "1",
-        "0",
-        "4",
-        "0",
-        "0",
-        "1",
-        "W"
-      ],
-      "commentary": [
-        {
-          "over": "16.4",
-          "runs": 0,
-          "event": "W",
-          "textEn": "16.4: Trent Boult to Jhye Richardson — Clean Bowled",
-          "textHi": "16.4: Trent Boult से Jhye Richardson — Clean Bowled"
-        },
-        {
-          "over": "16.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "16.3: Trent Boult to Mahli Beardman — 1 Run",
-          "textHi": "16.3: Trent Boult से Mahli Beardman — 1 Run"
-        },
-        {
-          "over": "16.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "16.2: Trent Boult to Mahli Beardman — No Run",
-          "textHi": "16.2: Trent Boult से Mahli Beardman — No Run"
-        },
-        {
-          "over": "16.1",
-          "runs": 0,
-          "event": "0",
-          "textEn": "16.1: Trent Boult to Mahli Beardman — No Run",
-          "textHi": "16.1: Trent Boult से Mahli Beardman — No Run"
-        },
-        {
-          "over": "15.6",
-          "runs": 4,
-          "event": "4",
-          "textEn": "15.6: Lockie Ferguson to Jhye Richardson — FOUR",
-          "textHi": "15.6: Lockie Ferguson से Jhye Richardson — FOUR"
-        },
-        {
-          "over": "15.5",
-          "runs": 0,
-          "event": "0",
-          "textEn": "15.5: Lockie Ferguson to Jhye Richardson — No Run",
-          "textHi": "15.5: Lockie Ferguson से Jhye Richardson — No Run"
-        },
-        {
-          "over": "15.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "15.4: Lockie Ferguson to Mahli Beardman — 1 Run",
-          "textHi": "15.4: Lockie Ferguson से Mahli Beardman — 1 Run"
-        },
-        {
-          "over": "15.3",
-          "runs": 0,
-          "event": "0",
-          "textEn": "15.3: Lockie Ferguson to Mahli Beardman — No Run",
-          "textHi": "15.3: Lockie Ferguson से Mahli Beardman — No Run"
-        },
-        {
-          "over": "15.2",
-          "runs": 0,
-          "event": "W",
-          "textEn": "15.2: Lockie Ferguson to Lance Morris — Clean Bowled",
-          "textHi": "15.2: Lockie Ferguson से Lance Morris — Clean Bowled"
-        },
-        {
-          "over": "15.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "15.1: Lockie Ferguson to Jhye Richardson — 1 Run",
-          "textHi": "15.1: Lockie Ferguson से Jhye Richardson — 1 Run"
-        },
-        {
-          "over": "14.6",
-          "runs": 0,
-          "event": "W",
-          "textEn": "14.6: Daniel Sams to Ashton Turner — Catch Out",
-          "textHi": "14.6: Daniel Sams से Ashton Turner — Catch Out"
-        },
-        {
-          "over": "14.5",
-          "runs": 2,
-          "event": "2",
-          "textEn": "14.5: Daniel Sams to Ashton Turner — 2 Runs",
-          "textHi": "14.5: Daniel Sams से Ashton Turner — 2 Runs"
-        },
-        {
-          "over": "14.4",
-          "runs": 4,
-          "event": "4",
-          "textEn": "14.4: Daniel Sams to Ashton Turner — FOUR",
-          "textHi": "14.4: Daniel Sams से Ashton Turner — FOUR"
-        },
-        {
-          "over": "14.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "14.3: Daniel Sams to Jhye Richardson — 1 Run",
-          "textHi": "14.3: Daniel Sams से Jhye Richardson — 1 Run"
-        },
-        {
-          "over": "14.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "14.2: Daniel Sams to Jhye Richardson — No Run",
-          "textHi": "14.2: Daniel Sams से Jhye Richardson — No Run"
-        },
-        {
-          "over": "14.1",
-          "runs": 2,
-          "event": "2",
-          "textEn": "14.1: Daniel Sams to Jhye Richardson — 2 Runs",
-          "textHi": "14.1: Daniel Sams से Jhye Richardson — 2 Runs"
-        },
-        {
-          "over": "13.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "13.6: Tanveer Sangha to Jhye Richardson — 1 Run",
-          "textHi": "13.6: Tanveer Sangha से Jhye Richardson — 1 Run"
-        },
-        {
-          "over": "13.5",
-          "runs": 0,
-          "event": "W",
-          "textEn": "13.5: Tanveer Sangha to Ashton Agar — Catch Out",
-          "textHi": "13.5: Tanveer Sangha से Ashton Agar — Catch Out"
-        }
-      ],
-      "poll": {
-        "team1Votes": 0,
-        "team2Votes": 0
-      },
-      "winProb": {
-        "team1": 100.0,
-        "team2": 0.0
-      },
-      "chaseOversLimit": 20,
-      "venueHi": "Perth Stadium",
-      "pitchEn": "Big Bash League match center powered by real-time API sync.",
-      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "Elected to batting",
-      "partnership": {
-        "runs": 0,
-        "balls": 0,
-        "batters": "PS innings"
-      },
-      "batsmen": [],
-      "dismissedBatters": [],
-      "bowlers": [],
-      "matchups": [],
-      "wormTeam1": [
-        0,
-        195
-      ],
-      "wormTeam2": [
-        0,
-        112
-      ],
-      "manhattanTeam2": [
-        112
-      ],
-      "wagonZones": []
-    },
-    {
       "slug": "bh-vs-as-15th-match-sm70811",
       "provider": "SPORTMONKS",
       "providerId": 70811,
@@ -453,6 +242,81 @@
       ],
       "manhattanTeam2": [
         142
+      ],
+      "wagonZones": []
+    },
+    {
+      "slug": "ps-vs-syt-17th-match-sm70813",
+      "provider": "SPORTMONKS",
+      "providerId": 70813,
+      "seriesSlug": "bbl",
+      "seriesName": "Big Bash League",
+      "format": "T20",
+      "oversLimit": 20,
+      "status": "RESULT",
+      "titleEn": "Perth Scorchers vs Sydney Thunder, 17th Match (BBL)",
+      "titleHi": "Perth Scorchers vs Sydney Thunder, 17th Match (BBL) — लाइव स्कोर",
+      "venue": "Perth Stadium",
+      "startingAt": "2026-12-30T08:15:00.000000Z",
+      "tossEn": "Elected to batting",
+      "statusNoteEn": "Sydney Thunder won by 83 runs",
+      "statusNoteHi": "Sydney Thunder won by 83 runs",
+      "innings": 2,
+      "target": 196,
+      "crr": 6.83,
+      "rrr": 0.0,
+      "team1": {
+        "code": "SYT",
+        "name": "Sydney Thunder",
+        "nameHi": "Sydney Thunder",
+        "runs": 195,
+        "wickets": 7,
+        "overs": 20.0,
+        "color": "#F59E0B"
+      },
+      "team2": {
+        "code": "PS",
+        "name": "Perth Scorchers",
+        "nameHi": "Perth Scorchers",
+        "runs": 112,
+        "wickets": 10,
+        "overs": 16.4,
+        "color": "#10B981"
+      },
+      "recentBalls": [],
+      "commentary": [],
+      "poll": {
+        "team1Votes": 0,
+        "team2Votes": 0
+      },
+      "winProb": {
+        "team1": 100,
+        "team2": 0
+      },
+      "chaseOversLimit": 20,
+      "venueHi": "Perth Stadium",
+      "pitchEn": "Big Bash League match center powered by real-time API sync.",
+      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
+      "tossHi": "Elected to batting",
+      "partnership": {
+        "runs": 0,
+        "balls": 0,
+        "batters": "PS innings"
+      },
+      "batsmen": [],
+      "dismissedBatters": [],
+      "bowlers": [],
+      "matchups": [],
+      "wormTeam1": [
+        0,
+        195
+      ],
+      "wormTeam2": [
+        0,
+        112
+      ],
+      "manhattanTeam2": [
+        112
       ],
       "wagonZones": []
     },
@@ -1165,6 +1029,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "England to discuss moving Root & Brook up order",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 30 Dec 2026 12:00:07 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
       "pubDate": "Tue, 29 Dec 2026 19:13:29 GMT"
@@ -1188,22 +1058,16 @@
       "pubDate": "Tue, 29 Dec 2026 13:57:24 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "England crumble to huge defeat in second Test",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Tue, 29 Dec 2026 13:15:53 GMT"
+      "source": "NDTV Sports",
+      "title": "Ayush Shetty Withdraws; 2 Players Added To India's Badminton Asia Mixed Team Championships Squad",
+      "link": "https://sports.ndtv.com/badminton/ayush-shetty-withdraws-2-players-added-to-indias-badminton-asia-mixed-team-championships-squad-12530571#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 17:04:44 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Lalit Modi Shares Photos With 'Love Of His Life' Rima In Maldives: \"My Partner In Mischief\"",
-      "link": "https://sports.ndtv.com/cricket/lalit-modi-shares-photos-with-love-of-his-life-rima-in-maldives-my-partner-in-mischief-12530489#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 16:18:20 +0530"
-    },
-    {
-      "source": "NDTV Sports",
-      "title": "DeenTheGreat Claims Kai Cenat Runs Streamer Awards, Explains Why He And Adrien Broner Never Win",
-      "link": "https://sports.ndtv.com/us/us-streamers/deenthegreat-claims-kai-cenat-runs-streamer-awards-explains-why-he-and-adrien-broner-never-win-12530270#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 15:50:07 +0530"
+      "title": "Gautam Gambhir's Team India Support Staff Gets New Member, BCCI Ropes In Veteran From CSK",
+      "link": "https://sports.ndtv.com/cricket/gautam-gambhirs-team-india-support-staff-gets-new-member-bcci-ropes-in-veteran-from-csk-12530698#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 16:59:45 +0530"
     }
   ]
 }
