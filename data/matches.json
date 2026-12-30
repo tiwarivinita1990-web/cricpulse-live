@@ -96,156 +96,6 @@
   ],
   "matches": [
     {
-      "slug": "syt-vs-mr-14th-match-sm70810",
-      "provider": "SPORTMONKS",
-      "providerId": 70810,
-      "seriesSlug": "bbl",
-      "seriesName": "Big Bash League",
-      "format": "T20",
-      "oversLimit": 20,
-      "status": "RESULT",
-      "titleEn": "Sydney Thunder vs Melbourne Renegades, 14th Match (BBL)",
-      "titleHi": "Sydney Thunder vs Melbourne Renegades, 14th Match (BBL) — लाइव स्कोर",
-      "venue": "Sydney Showground Stadium",
-      "startingAt": "2026-12-27T08:15:00.000000Z",
-      "tossEn": "Elected to bowling",
-      "statusNoteEn": "Sydney Thunder won by 35 runs",
-      "statusNoteHi": "Sydney Thunder won by 35 runs",
-      "innings": 2,
-      "target": 177,
-      "crr": 7.38,
-      "rrr": 0.0,
-      "team1": {
-        "code": "SYT",
-        "name": "Sydney Thunder",
-        "nameHi": "Sydney Thunder",
-        "runs": 176,
-        "wickets": 7,
-        "overs": 20.0,
-        "color": "#F59E0B"
-      },
-      "team2": {
-        "code": "MR",
-        "name": "Melbourne Renegades",
-        "nameHi": "Melbourne Renegades",
-        "runs": 141,
-        "wickets": 10,
-        "overs": 19.1,
-        "color": "#10B981"
-      },
-      "recentBalls": [],
-      "commentary": [],
-      "poll": {
-        "team1Votes": 0,
-        "team2Votes": 0
-      },
-      "winProb": {
-        "team1": 100,
-        "team2": 0
-      },
-      "chaseOversLimit": 20,
-      "venueHi": "Sydney Showground Stadium",
-      "pitchEn": "Big Bash League match center powered by real-time API sync.",
-      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "Elected to bowling",
-      "partnership": {
-        "runs": 0,
-        "balls": 0,
-        "batters": "MR innings"
-      },
-      "batsmen": [],
-      "dismissedBatters": [],
-      "bowlers": [],
-      "matchups": [],
-      "wormTeam1": [
-        0,
-        176
-      ],
-      "wormTeam2": [
-        0,
-        141
-      ],
-      "manhattanTeam2": [
-        141
-      ],
-      "wagonZones": []
-    },
-    {
-      "slug": "ind-vs-sl-3rd-t20i-sm71112",
-      "provider": "SPORTMONKS",
-      "providerId": 71112,
-      "seriesSlug": "t20i",
-      "seriesName": "Twenty20 International",
-      "format": "T20I",
-      "oversLimit": 20,
-      "status": "RESULT",
-      "titleEn": "India vs Sri Lanka, 3rd T20I (T20I)",
-      "titleHi": "India vs Sri Lanka, 3rd T20I (T20I) — लाइव स्कोर",
-      "venue": "Maharashtra Cricket Association Stadium",
-      "startingAt": "2026-12-27T13:30:00.000000Z",
-      "tossEn": "Elected to batting",
-      "statusNoteEn": "India won by 17 runs",
-      "statusNoteHi": "India won by 17 runs",
-      "innings": 2,
-      "target": 260,
-      "crr": 12.47,
-      "rrr": 0.0,
-      "team1": {
-        "code": "IND",
-        "name": "India",
-        "nameHi": "India",
-        "runs": 259,
-        "wickets": 6,
-        "overs": 20.0,
-        "color": "#F59E0B"
-      },
-      "team2": {
-        "code": "SL",
-        "name": "Sri Lanka",
-        "nameHi": "Sri Lanka",
-        "runs": 242,
-        "wickets": 10,
-        "overs": 19.4,
-        "color": "#10B981"
-      },
-      "recentBalls": [],
-      "commentary": [],
-      "poll": {
-        "team1Votes": 0,
-        "team2Votes": 0
-      },
-      "winProb": {
-        "team1": 100,
-        "team2": 0
-      },
-      "chaseOversLimit": 20,
-      "venueHi": "Maharashtra Cricket Association Stadium",
-      "pitchEn": "Twenty20 International match center powered by real-time API sync.",
-      "pitchHi": "Twenty20 International — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "Elected to batting",
-      "partnership": {
-        "runs": 0,
-        "balls": 0,
-        "batters": "SL innings"
-      },
-      "batsmen": [],
-      "dismissedBatters": [],
-      "bowlers": [],
-      "matchups": [],
-      "wormTeam1": [
-        0,
-        259
-      ],
-      "wormTeam2": [
-        0,
-        242
-      ],
-      "manhattanTeam2": [
-        242
-      ],
-      "wagonZones": []
-    },
-    {
       "slug": "bh-vs-as-15th-match-sm70811",
       "provider": "SPORTMONKS",
       "providerId": 70811,
@@ -752,6 +602,81 @@
         "runs": 0,
         "balls": 0,
         "batters": "PS innings"
+      },
+      "batsmen": [],
+      "dismissedBatters": [],
+      "bowlers": [],
+      "matchups": [],
+      "wormTeam1": [
+        0,
+        0
+      ],
+      "wormTeam2": [
+        0,
+        0
+      ],
+      "manhattanTeam2": [
+        0
+      ],
+      "wagonZones": []
+    },
+    {
+      "slug": "ss-vs-as-22nd-match-sm70818",
+      "provider": "SPORTMONKS",
+      "providerId": 70818,
+      "seriesSlug": "bbl",
+      "seriesName": "Big Bash League",
+      "format": "T20",
+      "oversLimit": 20,
+      "status": "UPCOMING",
+      "titleEn": "Sydney Sixers vs Adelaide Strikers, 22nd Match (BBL)",
+      "titleHi": "Sydney Sixers vs Adelaide Strikers, 22nd Match (BBL) — लाइव स्कोर",
+      "venue": "Manuka Oval",
+      "startingAt": "2027-01-03T08:15:00.000000Z",
+      "tossEn": "",
+      "statusNoteEn": "NS",
+      "statusNoteHi": "NS",
+      "innings": 0,
+      "target": 0,
+      "crr": 0.0,
+      "rrr": 0.0,
+      "team1": {
+        "code": "SS",
+        "name": "Sydney Sixers",
+        "nameHi": "Sydney Sixers",
+        "runs": 0,
+        "wickets": 0,
+        "overs": 0.0,
+        "color": "#F59E0B"
+      },
+      "team2": {
+        "code": "AS",
+        "name": "Adelaide Strikers",
+        "nameHi": "Adelaide Strikers",
+        "runs": 0,
+        "wickets": 0,
+        "overs": 0.0,
+        "color": "#10B981"
+      },
+      "recentBalls": [],
+      "commentary": [],
+      "poll": {
+        "team1Votes": 0,
+        "team2Votes": 0
+      },
+      "winProb": {
+        "team1": 50,
+        "team2": 50
+      },
+      "chaseOversLimit": 20,
+      "venueHi": "Manuka Oval",
+      "pitchEn": "Big Bash League match center powered by real-time API sync.",
+      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
+      "tossHi": "टॉस अपडेट",
+      "partnership": {
+        "runs": 0,
+        "balls": 0,
+        "batters": "AS innings"
       },
       "batsmen": [],
       "dismissedBatters": [],
