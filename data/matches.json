@@ -113,15 +113,15 @@
       "statusNoteHi": "1st Innings",
       "innings": 1,
       "target": 0,
-      "crr": 11.88,
+      "crr": 9.94,
       "rrr": 0.0,
       "team1": {
         "code": "SYT",
         "name": "Sydney Thunder",
         "nameHi": "Sydney Thunder",
-        "runs": 76,
-        "wickets": 1,
-        "overs": 6.4,
+        "runs": 180,
+        "wickets": 6,
+        "overs": 18.1,
         "color": "#F59E0B"
       },
       "team2": {
@@ -134,141 +134,141 @@
         "color": "#10B981"
       },
       "recentBalls": [
-        "1",
-        "0",
-        "1",
-        "1",
+        "5",
+        "3",
+        "W",
         "2",
+        "4",
         "0",
-        "1",
-        "W"
+        "W",
+        "1"
       ],
       "commentary": [
         {
-          "over": "6.4",
+          "over": "18.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "18.1: Mahli Beardman to Sam Billings — 1 Run",
+          "textHi": "18.1: Mahli Beardman से Sam Billings — 1 Run"
+        },
+        {
+          "over": "17.6",
           "runs": 0,
           "event": "W",
-          "textEn": "6.4: Will Malajczuk to David Warner — Catch Out",
-          "textHi": "6.4: Will Malajczuk से David Warner — Catch Out"
+          "textEn": "17.6: Lance Morris to Daniel Sams — Catch Out",
+          "textHi": "17.6: Lance Morris से Daniel Sams — Catch Out"
         },
         {
-          "over": "6.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "6.4: Will Malajczuk to David Warner — 1 Wide",
-          "textHi": "6.4: Will Malajczuk से David Warner — 1 Wide"
-        },
-        {
-          "over": "6.3",
+          "over": "17.5",
           "runs": 0,
           "event": "0",
-          "textEn": "6.3: Will Malajczuk to David Warner — No Run",
-          "textHi": "6.3: Will Malajczuk से David Warner — No Run"
+          "textEn": "17.5: Lance Morris to Daniel Sams — No Run",
+          "textHi": "17.5: Lance Morris से Daniel Sams — No Run"
         },
         {
-          "over": "6.2",
+          "over": "17.4",
+          "runs": 4,
+          "event": "4",
+          "textEn": "17.4: Lance Morris to Daniel Sams — FOUR",
+          "textHi": "17.4: Lance Morris से Daniel Sams — FOUR"
+        },
+        {
+          "over": "17.3",
           "runs": 2,
           "event": "2",
-          "textEn": "6.2: Will Malajczuk to David Warner — 2 Runs",
-          "textHi": "6.2: Will Malajczuk से David Warner — 2 Runs"
+          "textEn": "17.3: Lance Morris to Daniel Sams — 2 Runs",
+          "textHi": "17.3: Lance Morris से Daniel Sams — 2 Runs"
         },
         {
-          "over": "6.1",
+          "over": "17.2",
+          "runs": 0,
+          "event": "W",
+          "textEn": "17.2: Lance Morris to Chris Green — Catch Out",
+          "textHi": "17.2: Lance Morris से Chris Green — Catch Out"
+        },
+        {
+          "over": "17.1",
+          "runs": 3,
+          "event": "3",
+          "textEn": "17.1: Lance Morris to Sam Billings — 3 Runs",
+          "textHi": "17.1: Lance Morris से Sam Billings — 3 Runs"
+        },
+        {
+          "over": "17.1",
+          "runs": 5,
+          "event": "5",
+          "textEn": "17.1: Lance Morris to Sam Billings — 5 Wides",
+          "textHi": "17.1: Lance Morris से Sam Billings — 5 Wides"
+        },
+        {
+          "over": "16.6",
           "runs": 1,
           "event": "1",
-          "textEn": "6.1: Will Malajczuk to Matthew Gilkes — 1 Run",
-          "textHi": "6.1: Will Malajczuk से Matthew Gilkes — 1 Run"
+          "textEn": "16.6: Mahli Beardman to Sam Billings — 1 Run",
+          "textHi": "16.6: Mahli Beardman से Sam Billings — 1 Run"
         },
         {
-          "over": "5.6",
+          "over": "16.6",
           "runs": 1,
           "event": "1",
-          "textEn": "5.6: Ashton Agar to Matthew Gilkes — 1 Run",
-          "textHi": "5.6: Ashton Agar से Matthew Gilkes — 1 Run"
+          "textEn": "16.6: Mahli Beardman to Sam Billings — 1 Wide",
+          "textHi": "16.6: Mahli Beardman से Sam Billings — 1 Wide"
         },
         {
-          "over": "5.5",
+          "over": "16.5",
+          "runs": 2,
+          "event": "2",
+          "textEn": "16.5: Mahli Beardman to Sam Billings — 2 Runs",
+          "textHi": "16.5: Mahli Beardman से Sam Billings — 2 Runs"
+        },
+        {
+          "over": "16.4",
           "runs": 0,
           "event": "0",
-          "textEn": "5.5: Ashton Agar to Matthew Gilkes — No Run",
-          "textHi": "5.5: Ashton Agar से Matthew Gilkes — No Run"
+          "textEn": "16.4: Mahli Beardman to Sam Billings — No Run",
+          "textHi": "16.4: Mahli Beardman से Sam Billings — No Run"
         },
         {
-          "over": "5.4",
+          "over": "16.3",
           "runs": 1,
           "event": "1",
-          "textEn": "5.4: Ashton Agar to David Warner — 1 Run",
-          "textHi": "5.4: Ashton Agar से David Warner — 1 Run"
+          "textEn": "16.3: Mahli Beardman to Chris Green — 1 Run",
+          "textHi": "16.3: Mahli Beardman से Chris Green — 1 Run"
         },
         {
-          "over": "5.3",
-          "runs": 2,
-          "event": "2",
-          "textEn": "5.3: Ashton Agar to David Warner — 2 Runs",
-          "textHi": "5.3: Ashton Agar से David Warner — 2 Runs"
-        },
-        {
-          "over": "5.2",
-          "runs": 4,
-          "event": "4",
-          "textEn": "5.2: Ashton Agar to David Warner — FOUR",
-          "textHi": "5.2: Ashton Agar से David Warner — FOUR"
-        },
-        {
-          "over": "5.1",
+          "over": "16.2",
           "runs": 1,
           "event": "1",
-          "textEn": "5.1: Ashton Agar to Matthew Gilkes — 1 Run",
-          "textHi": "5.1: Ashton Agar से Matthew Gilkes — 1 Run"
+          "textEn": "16.2: Mahli Beardman to Sam Billings — 1 Run",
+          "textHi": "16.2: Mahli Beardman से Sam Billings — 1 Run"
         },
         {
-          "over": "4.6",
+          "over": "16.1",
+          "runs": 0,
+          "event": "W",
+          "textEn": "16.1: Mahli Beardman to Matthew Gilkes — Catch Out",
+          "textHi": "16.1: Mahli Beardman से Matthew Gilkes — Catch Out"
+        },
+        {
+          "over": "15.6",
+          "runs": 0,
+          "event": "W",
+          "textEn": "15.6: Ashton Agar to Hugo Burdon — Catch Out",
+          "textHi": "15.6: Ashton Agar से Hugo Burdon — Catch Out"
+        },
+        {
+          "over": "15.6",
           "runs": 1,
           "event": "1",
-          "textEn": "4.6: Ashton Turner to Matthew Gilkes — 1 Run",
-          "textHi": "4.6: Ashton Turner से Matthew Gilkes — 1 Run"
+          "textEn": "15.6: Ashton Agar to Hugo Burdon — 1 Wide",
+          "textHi": "15.6: Ashton Agar से Hugo Burdon — 1 Wide"
         },
         {
-          "over": "4.5",
+          "over": "15.5",
           "runs": 1,
           "event": "1",
-          "textEn": "4.5: Ashton Turner to David Warner — 1 Run",
-          "textHi": "4.5: Ashton Turner से David Warner — 1 Run"
-        },
-        {
-          "over": "4.4",
-          "runs": 2,
-          "event": "2",
-          "textEn": "4.4: Ashton Turner to David Warner — 2 Runs",
-          "textHi": "4.4: Ashton Turner से David Warner — 2 Runs"
-        },
-        {
-          "over": "4.3",
-          "runs": 2,
-          "event": "2",
-          "textEn": "4.3: Ashton Turner to David Warner — 2 Runs",
-          "textHi": "4.3: Ashton Turner से David Warner — 2 Runs"
-        },
-        {
-          "over": "4.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "4.2: Ashton Turner to Matthew Gilkes — 1 Run",
-          "textHi": "4.2: Ashton Turner से Matthew Gilkes — 1 Run"
-        },
-        {
-          "over": "4.1",
-          "runs": 4,
-          "event": "4",
-          "textEn": "4.1: Ashton Turner to Matthew Gilkes — FOUR",
-          "textHi": "4.1: Ashton Turner से Matthew Gilkes — FOUR"
-        },
-        {
-          "over": "3.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "3.6: Lance Morris to Matthew Gilkes — 1 Run",
-          "textHi": "3.6: Lance Morris से Matthew Gilkes — 1 Run"
+          "textEn": "15.5: Ashton Agar to Matthew Gilkes — 1 Run",
+          "textHi": "15.5: Ashton Agar से Matthew Gilkes — 1 Run"
         }
       ],
       "poll": {
@@ -295,7 +295,7 @@
       "matchups": [],
       "wormTeam1": [
         0,
-        76
+        180
       ],
       "wormTeam2": [
         0,
@@ -1171,9 +1171,9 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Rain denies thrilling finish to Australia-NZ Test - day five scorecard",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Fri, 25 Dec 2026 00:00:00 GMT"
+      "title": "Rain denies NZ chance of victory against Australia",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 30 Dec 2026 09:34:15 GMT"
     },
     {
       "source": "BBC Sport",
@@ -1195,15 +1195,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "Brazilian Goalkeeper Diogenes Vinicius Missing After Boat Accident, Neymar Jr. Reacts",
-      "link": "https://sports.ndtv.com/football/brazilian-goalkeeper-diogenes-vinicius-missing-after-boat-accident-neymar-jr-reacts-12529733#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 13:39:40 +0530"
+      "title": "50 Wickets In 5 Matches: Virender Sehwag's Son Vedant Stuns With Sensational Show In Cooch Behar Trophy",
+      "link": "https://sports.ndtv.com/cricket/50-wickets-in-5-matches-virender-sehwags-son-vedant-stuns-with-sensational-show-in-cooch-behar-trophy-12529036#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 14:24:41 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Why Milwaukee Bucks' 13-0 Surge Failed After Shai Gilgeous-Alexander Scored 40 In Oklahoma City Thunder Win",
-      "link": "https://sports.ndtv.com/us/nba/why-milwaukee-bucks-13-0-surge-failed-after-shai-gilgeous-alexander-scored-40-in-oklahoma-city-thunder-win-12529315#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 13:13:26 +0530"
+      "title": "Charlotte Flair Gives Shiloh Hill A Special Nickname After His NXT Award Win",
+      "link": "https://sports.ndtv.com/us/wwe/charlotte-flair-gives-shiloh-hill-a-special-nickname-after-his-nxt-award-win-12529903#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 14:20:00 +0530"
     }
   ]
 }
