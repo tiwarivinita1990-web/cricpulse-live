@@ -109,166 +109,166 @@
       "venue": "Perth Stadium",
       "startingAt": "2026-12-30T08:15:00.000000Z",
       "tossEn": "Elected to batting",
-      "statusNoteEn": "1st Innings",
-      "statusNoteHi": "1st Innings",
-      "innings": 1,
-      "target": 0,
-      "crr": 9.94,
-      "rrr": 0.0,
+      "statusNoteEn": "Target 196 runs",
+      "statusNoteHi": "Target 196 runs",
+      "innings": 2,
+      "target": 196,
+      "crr": 5.35,
+      "rrr": 11.16,
       "team1": {
         "code": "SYT",
         "name": "Sydney Thunder",
         "nameHi": "Sydney Thunder",
-        "runs": 180,
-        "wickets": 6,
-        "overs": 18.1,
+        "runs": 195,
+        "wickets": 7,
+        "overs": 20.0,
         "color": "#F59E0B"
       },
       "team2": {
         "code": "PS",
         "name": "Perth Scorchers",
         "nameHi": "Perth Scorchers",
-        "runs": 0,
-        "wickets": 0,
-        "overs": 0.0,
+        "runs": 23,
+        "wickets": 2,
+        "overs": 4.3,
         "color": "#10B981"
       },
       "recentBalls": [
-        "5",
-        "3",
-        "W",
-        "2",
-        "4",
+        "1",
+        "1",
         "0",
         "W",
+        "1",
+        "0",
+        "1",
         "1"
       ],
       "commentary": [
         {
-          "over": "18.1",
+          "over": "4.3",
           "runs": 1,
           "event": "1",
-          "textEn": "18.1: Mahli Beardman to Sam Billings — 1 Run",
-          "textHi": "18.1: Mahli Beardman से Sam Billings — 1 Run"
+          "textEn": "4.3: Daniel Sams to Mitchell Marsh — 1 Run",
+          "textHi": "4.3: Daniel Sams से Mitchell Marsh — 1 Run"
         },
         {
-          "over": "17.6",
-          "runs": 0,
-          "event": "W",
-          "textEn": "17.6: Lance Morris to Daniel Sams — Catch Out",
-          "textHi": "17.6: Lance Morris से Daniel Sams — Catch Out"
+          "over": "4.2",
+          "runs": 1,
+          "event": "1",
+          "textEn": "4.2: Daniel Sams to Zak Crawley — 1 Run",
+          "textHi": "4.2: Daniel Sams से Zak Crawley — 1 Run"
         },
         {
-          "over": "17.5",
+          "over": "4.1",
           "runs": 0,
           "event": "0",
-          "textEn": "17.5: Lance Morris to Daniel Sams — No Run",
-          "textHi": "17.5: Lance Morris से Daniel Sams — No Run"
+          "textEn": "4.1: Daniel Sams to Zak Crawley — No Run",
+          "textHi": "4.1: Daniel Sams से Zak Crawley — No Run"
         },
         {
-          "over": "17.4",
+          "over": "3.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "3.6: Lockie Ferguson to Zak Crawley — 1 Run",
+          "textHi": "3.6: Lockie Ferguson से Zak Crawley — 1 Run"
+        },
+        {
+          "over": "3.5",
+          "runs": 0,
+          "event": "W",
+          "textEn": "3.5: Lockie Ferguson to Cooper Connolly — Catch Out",
+          "textHi": "3.5: Lockie Ferguson से Cooper Connolly — Catch Out"
+        },
+        {
+          "over": "3.4",
+          "runs": 0,
+          "event": "0",
+          "textEn": "3.4: Lockie Ferguson to Cooper Connolly — No Run",
+          "textHi": "3.4: Lockie Ferguson से Cooper Connolly — No Run"
+        },
+        {
+          "over": "3.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "3.3: Lockie Ferguson to Mitchell Marsh — 1 Run",
+          "textHi": "3.3: Lockie Ferguson से Mitchell Marsh — 1 Run"
+        },
+        {
+          "over": "3.2",
+          "runs": 1,
+          "event": "1",
+          "textEn": "3.2: Lockie Ferguson to Cooper Connolly — 1 Run",
+          "textHi": "3.2: Lockie Ferguson से Cooper Connolly — 1 Run"
+        },
+        {
+          "over": "3.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "3.1: Lockie Ferguson to Mitchell Marsh — 1 Run",
+          "textHi": "3.1: Lockie Ferguson से Mitchell Marsh — 1 Run"
+        },
+        {
+          "over": "2.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "2.6: Trent Boult to Mitchell Marsh — 1 Run",
+          "textHi": "2.6: Trent Boult से Mitchell Marsh — 1 Run"
+        },
+        {
+          "over": "2.5",
+          "runs": 0,
+          "event": "0",
+          "textEn": "2.5: Trent Boult to Mitchell Marsh — No Run",
+          "textHi": "2.5: Trent Boult से Mitchell Marsh — No Run"
+        },
+        {
+          "over": "2.4",
+          "runs": 0,
+          "event": "0",
+          "textEn": "2.4: Trent Boult to Mitchell Marsh — No Run",
+          "textHi": "2.4: Trent Boult से Mitchell Marsh — No Run"
+        },
+        {
+          "over": "2.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "2.3: Trent Boult to Cooper Connolly — 1 Run",
+          "textHi": "2.3: Trent Boult से Cooper Connolly — 1 Run"
+        },
+        {
+          "over": "2.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "2.3: Trent Boult to Cooper Connolly — 1 Wide",
+          "textHi": "2.3: Trent Boult से Cooper Connolly — 1 Wide"
+        },
+        {
+          "over": "2.2",
+          "runs": 0,
+          "event": "0",
+          "textEn": "2.2: Trent Boult to Cooper Connolly — No Run",
+          "textHi": "2.2: Trent Boult से Cooper Connolly — No Run"
+        },
+        {
+          "over": "2.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "2.1: Trent Boult to Mitchell Marsh — 1 Run",
+          "textHi": "2.1: Trent Boult से Mitchell Marsh — 1 Run"
+        },
+        {
+          "over": "1.6",
+          "runs": 0,
+          "event": "W",
+          "textEn": "1.6: Lockie Ferguson to Aneurin Donald — Catch Out",
+          "textHi": "1.6: Lockie Ferguson से Aneurin Donald — Catch Out"
+        },
+        {
+          "over": "1.5",
           "runs": 4,
           "event": "4",
-          "textEn": "17.4: Lance Morris to Daniel Sams — FOUR",
-          "textHi": "17.4: Lance Morris से Daniel Sams — FOUR"
-        },
-        {
-          "over": "17.3",
-          "runs": 2,
-          "event": "2",
-          "textEn": "17.3: Lance Morris to Daniel Sams — 2 Runs",
-          "textHi": "17.3: Lance Morris से Daniel Sams — 2 Runs"
-        },
-        {
-          "over": "17.2",
-          "runs": 0,
-          "event": "W",
-          "textEn": "17.2: Lance Morris to Chris Green — Catch Out",
-          "textHi": "17.2: Lance Morris से Chris Green — Catch Out"
-        },
-        {
-          "over": "17.1",
-          "runs": 3,
-          "event": "3",
-          "textEn": "17.1: Lance Morris to Sam Billings — 3 Runs",
-          "textHi": "17.1: Lance Morris से Sam Billings — 3 Runs"
-        },
-        {
-          "over": "17.1",
-          "runs": 5,
-          "event": "5",
-          "textEn": "17.1: Lance Morris to Sam Billings — 5 Wides",
-          "textHi": "17.1: Lance Morris से Sam Billings — 5 Wides"
-        },
-        {
-          "over": "16.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "16.6: Mahli Beardman to Sam Billings — 1 Run",
-          "textHi": "16.6: Mahli Beardman से Sam Billings — 1 Run"
-        },
-        {
-          "over": "16.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "16.6: Mahli Beardman to Sam Billings — 1 Wide",
-          "textHi": "16.6: Mahli Beardman से Sam Billings — 1 Wide"
-        },
-        {
-          "over": "16.5",
-          "runs": 2,
-          "event": "2",
-          "textEn": "16.5: Mahli Beardman to Sam Billings — 2 Runs",
-          "textHi": "16.5: Mahli Beardman से Sam Billings — 2 Runs"
-        },
-        {
-          "over": "16.4",
-          "runs": 0,
-          "event": "0",
-          "textEn": "16.4: Mahli Beardman to Sam Billings — No Run",
-          "textHi": "16.4: Mahli Beardman से Sam Billings — No Run"
-        },
-        {
-          "over": "16.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "16.3: Mahli Beardman to Chris Green — 1 Run",
-          "textHi": "16.3: Mahli Beardman से Chris Green — 1 Run"
-        },
-        {
-          "over": "16.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "16.2: Mahli Beardman to Sam Billings — 1 Run",
-          "textHi": "16.2: Mahli Beardman से Sam Billings — 1 Run"
-        },
-        {
-          "over": "16.1",
-          "runs": 0,
-          "event": "W",
-          "textEn": "16.1: Mahli Beardman to Matthew Gilkes — Catch Out",
-          "textHi": "16.1: Mahli Beardman से Matthew Gilkes — Catch Out"
-        },
-        {
-          "over": "15.6",
-          "runs": 0,
-          "event": "W",
-          "textEn": "15.6: Ashton Agar to Hugo Burdon — Catch Out",
-          "textHi": "15.6: Ashton Agar से Hugo Burdon — Catch Out"
-        },
-        {
-          "over": "15.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "15.6: Ashton Agar to Hugo Burdon — 1 Wide",
-          "textHi": "15.6: Ashton Agar से Hugo Burdon — 1 Wide"
-        },
-        {
-          "over": "15.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "15.5: Ashton Agar to Matthew Gilkes — 1 Run",
-          "textHi": "15.5: Ashton Agar से Matthew Gilkes — 1 Run"
+          "textEn": "1.5: Lockie Ferguson to Aneurin Donald — FOUR",
+          "textHi": "1.5: Lockie Ferguson से Aneurin Donald — FOUR"
         }
       ],
       "poll": {
@@ -276,8 +276,8 @@
         "team2Votes": 0
       },
       "winProb": {
-        "team1": 50,
-        "team2": 50
+        "team1": 99.0,
+        "team2": 1.0
       },
       "chaseOversLimit": 20,
       "venueHi": "Perth Stadium",
@@ -295,14 +295,14 @@
       "matchups": [],
       "wormTeam1": [
         0,
-        180
+        195
       ],
       "wormTeam2": [
         0,
-        0
+        23
       ],
       "manhattanTeam2": [
-        0
+        23
       ],
       "wagonZones": []
     },
@@ -1195,15 +1195,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "50 Wickets In 5 Matches: Virender Sehwag's Son Vedant Stuns With Sensational Show In Cooch Behar Trophy",
-      "link": "https://sports.ndtv.com/cricket/50-wickets-in-5-matches-virender-sehwags-son-vedant-stuns-with-sensational-show-in-cooch-behar-trophy-12529036#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 14:24:41 +0530"
+      "title": "66 Runs In 1 Over: U-14 Batter's Sensational Feat Stuns Everyone - Video",
+      "link": "https://sports.ndtv.com/cricket/66-runs-in-1-over-u-14-batters-sensational-feat-stuns-everyone-video-12530013#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 15:20:05 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Charlotte Flair Gives Shiloh Hill A Special Nickname After His NXT Award Win",
-      "link": "https://sports.ndtv.com/us/wwe/charlotte-flair-gives-shiloh-hill-a-special-nickname-after-his-nxt-award-win-12529903#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 14:20:00 +0530"
+      "title": "IShowSpeed Announces New Year’s Eve IRL Stream In Dubai On December 31",
+      "link": "https://sports.ndtv.com/us/us-streamers/ishowspeed-announces-new-year-s-eve-irl-stream-in-dubai-on-december-31-12529934#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 14:55:27 +0530"
     }
   ]
 }
