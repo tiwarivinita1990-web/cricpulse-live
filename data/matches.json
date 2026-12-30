@@ -258,7 +258,7 @@
       "titleHi": "Perth Scorchers vs Sydney Thunder, 17th Match (BBL) — लाइव स्कोर",
       "venue": "Perth Stadium",
       "startingAt": "2026-12-30T08:15:00.000000Z",
-      "tossEn": "",
+      "tossEn": "Elected to batting",
       "statusNoteEn": "NS",
       "statusNoteHi": "NS",
       "innings": 0,
@@ -297,7 +297,7 @@
       "venueHi": "Perth Stadium",
       "pitchEn": "Big Bash League match center powered by real-time API sync.",
       "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "टॉस अपडेट",
+      "tossHi": "Elected to batting",
       "partnership": {
         "runs": 0,
         "balls": 0,
@@ -1035,6 +1035,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Rain denies thrilling finish to Australia-NZ Test - day five scorecard",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 25 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Fleming 'learning a lot' from 'different' Brook",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
       "pubDate": "Tue, 29 Dec 2026 14:35:57 GMT"
@@ -1052,22 +1058,16 @@
       "pubDate": "Tue, 29 Dec 2026 13:15:53 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "A collective top-order disappointment - SA-England player ratings",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Tue, 29 Dec 2026 13:06:40 GMT"
+      "source": "NDTV Sports",
+      "title": "Mashrafe Mortaza, Ex Bangladesh Captain, Brought To Court In Helmet And Bulletproof Vest. Video",
+      "link": "https://sports.ndtv.com/cricket/mashrafe-mortaza-ex-bangladesh-captain-brought-to-court-in-helmet-and-bulletproof-vest-video-12529357#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 12:30:21 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Can Rishabh Pant Become An All-Time Great In Tests? Yuvraj Singh Delivers Blunt Verdict",
-      "link": "https://sports.ndtv.com/cricket/can-rishabh-pant-become-an-all-time-great-in-tests-yuvraj-singh-delivers-blunt-verdict-12527523#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 11:45:28 +0530"
-    },
-    {
-      "source": "NDTV Sports",
-      "title": "WTC Points Table After Australia vs New Zealand 3rd Test Ends In A Draw And What It Means For India",
-      "link": "https://sports.ndtv.com/cricket/wtc-points-table-after-australia-vs-new-zealand-3rd-test-ends-in-a-draw-and-what-it-means-for-india-12529245#publisher=newsstand",
-      "pubDate": "Wed, 30 Dec 2026 11:44:50 +0530"
+      "title": "Stephen A. Smith Predicts Draymond Green Will Land With The Philadelphia 76ers",
+      "link": "https://sports.ndtv.com/us/nba/stephen-a-smith-predicts-draymond-green-will-land-with-the-philadelphia-76ers-12529269#publisher=newsstand",
+      "pubDate": "Wed, 30 Dec 2026 11:54:47 +0530"
     }
   ]
 }
