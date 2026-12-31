@@ -328,7 +328,7 @@
       "seriesName": "Big Bash League",
       "format": "T20",
       "oversLimit": 20,
-      "status": "UPCOMING",
+      "status": "LIVE",
       "titleEn": "Melbourne Renegades vs Sydney Sixers, 19th Match (BBL)",
       "titleHi": "Melbourne Renegades vs Sydney Sixers, 19th Match (BBL) — लाइव स्कोर",
       "venue": "Melbourne Cricket Ground",
@@ -403,10 +403,10 @@
       "seriesName": "Big Bash League",
       "format": "T20",
       "oversLimit": 20,
-      "status": "UPCOMING",
+      "status": "LIVE",
       "titleEn": "Brisbane Heat vs Hobart Hurricanes, 20th Match (BBL)",
       "titleHi": "Brisbane Heat vs Hobart Hurricanes, 20th Match (BBL) — लाइव स्कोर",
-      "venue": "Brisbane Cricket Ground",
+      "venue": "The Gabba",
       "startingAt": "2027-01-01T08:15:00.000000Z",
       "tossEn": "",
       "statusNoteEn": "NS",
@@ -444,7 +444,7 @@
         "team2": 50
       },
       "chaseOversLimit": 20,
-      "venueHi": "Brisbane Cricket Ground",
+      "venueHi": "The Gabba",
       "pitchEn": "Big Bash League match center powered by real-time API sync.",
       "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
       "tossHi": "टॉस अपडेट",
@@ -1134,15 +1134,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "IPL Franchise Challenges Sunrisers Hyderabad In Race To Acquire Big Bash League Team",
-      "link": "https://sports.ndtv.com/cricket/ipl-franchise-challenges-sunrisers-hyderabad-in-race-to-acquire-big-bash-league-team-12535067#publisher=newsstand",
-      "pubDate": "Thu, 31 Dec 2026 17:41:27 +0530"
+      "title": "George Pickens Fined $100,000 For Media Silence As Fans Slam NFL's Double Standards",
+      "link": "https://sports.ndtv.com/us/nfl/george-pickens-fined-100-000-for-media-silence-as-fans-slam-nfl-s-double-standards-12534925#publisher=newsstand",
+      "pubDate": "Thu, 31 Dec 2026 18:45:29 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Ethan Klein Denies Involvement In Tamara Joseph’s Car Fire And Calls The 'Mistress’ Label Demeaning In New Video",
-      "link": "https://sports.ndtv.com/us/us-streamers/ethan-klein-denies-involvement-in-tamara-joseph-s-car-fire-and-calls-the-mistress-label-demeaning-in-new-video-12534964#publisher=newsstand",
-      "pubDate": "Thu, 31 Dec 2026 17:37:24 +0530"
+      "title": "Ajit Agarkar Reveals The Real Success Of Shubman Gill After Becoming India Captain: \"Head And Shoulders Above Some\"",
+      "link": "https://sports.ndtv.com/cricket/ajit-agarkar-reveals-the-real-success-of-shubman-gill-after-becoming-india-captain-head-and-shoulders-above-some-12535359#publisher=newsstand",
+      "pubDate": "Thu, 31 Dec 2026 18:38:22 +0530"
     }
   ]
 }
