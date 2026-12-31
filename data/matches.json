@@ -258,7 +258,7 @@
       "titleHi": "Adelaide Strikers vs Melbourne Stars, 18th Match (BBL) — लाइव स्कोर",
       "venue": "Adelaide Oval",
       "startingAt": "2026-12-31T08:15:00.000000Z",
-      "tossEn": "",
+      "tossEn": "Elected to bowling",
       "statusNoteEn": "NS",
       "statusNoteHi": "NS",
       "innings": 0,
@@ -297,7 +297,7 @@
       "venueHi": "Adelaide Oval",
       "pitchEn": "Big Bash League match center powered by real-time API sync.",
       "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "टॉस अपडेट",
+      "tossHi": "Elected to bowling",
       "partnership": {
         "runs": 0,
         "balls": 0,
@@ -1134,15 +1134,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "Rishabh Pant, KL Rahul Snubbed, Not A Single Indian Included In Cricket Greats' World Test XI Of 2026",
-      "link": "https://sports.ndtv.com/cricket/rishabh-pant-kl-rahul-snubbed-not-a-single-indian-included-in-cricket-greats-world-test-xi-of-2026-12533244#publisher=newsstand",
-      "pubDate": "Thu, 31 Dec 2026 11:44:13 +0530"
+      "title": "'They're Losing The Series': Ex-India Star's Big Prediction On Australia Ahead Of Border-Gavaskar Trophy",
+      "link": "https://sports.ndtv.com/cricket/theyre-losing-the-series-ex-india-stars-big-prediction-for-test-series-against-australia-12533718#publisher=newsstand",
+      "pubDate": "Thu, 31 Dec 2026 12:27:15 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Kane Williamson Honoured With Knighthood For Services To Cricket",
-      "link": "https://sports.ndtv.com/sports/kane-williamson-honoured-with-knighthood-for-services-to-cricket-12533411#publisher=newsstand",
-      "pubDate": "Thu, 31 Dec 2026 11:41:58 +0530"
+      "title": "Rishabh Pant, KL Rahul Snubbed, Not A Single Indian Included In Cricket Greats' World Test XI Of 2026",
+      "link": "https://sports.ndtv.com/cricket/rishabh-pant-kl-rahul-snubbed-not-a-single-indian-included-in-cricket-greats-world-test-xi-of-2026-12533244#publisher=newsstand",
+      "pubDate": "Thu, 31 Dec 2026 11:44:13 +0530"
     }
   ]
 }
