@@ -96,6 +96,217 @@
   ],
   "matches": [
     {
+      "slug": "as-vs-mls-18th-match-sm70814",
+      "provider": "SPORTMONKS",
+      "providerId": 70814,
+      "seriesSlug": "bbl",
+      "seriesName": "Big Bash League",
+      "format": "T20",
+      "oversLimit": 20,
+      "status": "LIVE",
+      "titleEn": "Adelaide Strikers vs Melbourne Stars, 18th Match (BBL)",
+      "titleHi": "Adelaide Strikers vs Melbourne Stars, 18th Match (BBL) — लाइव स्कोर",
+      "venue": "Adelaide Oval",
+      "startingAt": "2026-12-31T08:15:00.000000Z",
+      "tossEn": "Elected to bowling",
+      "statusNoteEn": "1st Innings",
+      "statusNoteHi": "1st Innings",
+      "innings": 1,
+      "target": 0,
+      "crr": 7.43,
+      "rrr": 0.0,
+      "team1": {
+        "code": "AS",
+        "name": "Adelaide Strikers",
+        "nameHi": "Adelaide Strikers",
+        "runs": 52,
+        "wickets": 1,
+        "overs": 7.0,
+        "color": "#F59E0B"
+      },
+      "team2": {
+        "code": "MLS",
+        "name": "Melbourne Stars",
+        "nameHi": "Melbourne Stars",
+        "runs": 0,
+        "wickets": 0,
+        "overs": 0.0,
+        "color": "#10B981"
+      },
+      "recentBalls": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "W",
+        "0",
+        "0",
+        "0"
+      ],
+      "commentary": [
+        {
+          "over": "6.6",
+          "runs": 0,
+          "event": "0",
+          "textEn": "6.6: Peter Siddle to Mackenzie Harvey — 1 Leg Bye",
+          "textHi": "6.6: Peter Siddle से Mackenzie Harvey — 1 Leg Bye"
+        },
+        {
+          "over": "6.5",
+          "runs": 0,
+          "event": "0",
+          "textEn": "6.5: Peter Siddle to Mackenzie Harvey — No Run",
+          "textHi": "6.5: Peter Siddle से Mackenzie Harvey — No Run"
+        },
+        {
+          "over": "6.4",
+          "runs": 0,
+          "event": "0",
+          "textEn": "6.4: Peter Siddle to Mackenzie Harvey — No Run",
+          "textHi": "6.4: Peter Siddle से Mackenzie Harvey — No Run"
+        },
+        {
+          "over": "6.3",
+          "runs": 0,
+          "event": "W",
+          "textEn": "6.3: Peter Siddle to Matthew Short — Clean Bowled",
+          "textHi": "6.3: Peter Siddle से Matthew Short — Clean Bowled"
+        },
+        {
+          "over": "6.2",
+          "runs": 1,
+          "event": "1",
+          "textEn": "6.2: Peter Siddle to Ben Stokes — 1 Run",
+          "textHi": "6.2: Peter Siddle से Ben Stokes — 1 Run"
+        },
+        {
+          "over": "6.1",
+          "runs": 0,
+          "event": "0",
+          "textEn": "6.1: Peter Siddle to Ben Stokes — No Run",
+          "textHi": "6.1: Peter Siddle से Ben Stokes — No Run"
+        },
+        {
+          "over": "5.6",
+          "runs": 0,
+          "event": "0",
+          "textEn": "5.6: Jamie Overton to Matthew Short — No Run",
+          "textHi": "5.6: Jamie Overton से Matthew Short — No Run"
+        },
+        {
+          "over": "5.5",
+          "runs": 0,
+          "event": "0",
+          "textEn": "5.5: Jamie Overton to Matthew Short — No Run",
+          "textHi": "5.5: Jamie Overton से Matthew Short — No Run"
+        },
+        {
+          "over": "5.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.4: Jamie Overton to Ben Stokes — 1 Run",
+          "textHi": "5.4: Jamie Overton से Ben Stokes — 1 Run"
+        },
+        {
+          "over": "5.3",
+          "runs": 2,
+          "event": "2",
+          "textEn": "5.3: Jamie Overton to Ben Stokes — 2 Runs",
+          "textHi": "5.3: Jamie Overton से Ben Stokes — 2 Runs"
+        },
+        {
+          "over": "5.2",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.2: Jamie Overton to Matthew Short — 1 Run",
+          "textHi": "5.2: Jamie Overton से Matthew Short — 1 Run"
+        },
+        {
+          "over": "5.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.1: Jamie Overton to Ben Stokes — 1 Run",
+          "textHi": "5.1: Jamie Overton से Ben Stokes — 1 Run"
+        },
+        {
+          "over": "4.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "4.6: Glenn Maxwell to Ben Stokes — 1 Run",
+          "textHi": "4.6: Glenn Maxwell से Ben Stokes — 1 Run"
+        },
+        {
+          "over": "4.5",
+          "runs": 1,
+          "event": "1",
+          "textEn": "4.5: Glenn Maxwell to Matthew Short — 1 Run",
+          "textHi": "4.5: Glenn Maxwell से Matthew Short — 1 Run"
+        },
+        {
+          "over": "4.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "4.4: Glenn Maxwell to Ben Stokes — 1 Run",
+          "textHi": "4.4: Glenn Maxwell से Ben Stokes — 1 Run"
+        },
+        {
+          "over": "4.3",
+          "runs": 4,
+          "event": "4",
+          "textEn": "4.3: Glenn Maxwell to Ben Stokes — FOUR",
+          "textHi": "4.3: Glenn Maxwell से Ben Stokes — FOUR"
+        },
+        {
+          "over": "4.2",
+          "runs": 1,
+          "event": "1",
+          "textEn": "4.2: Glenn Maxwell to Matthew Short — 1 Run",
+          "textHi": "4.2: Glenn Maxwell से Matthew Short — 1 Run"
+        },
+        {
+          "over": "4.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "4.1: Glenn Maxwell to Ben Stokes — 1 Run",
+          "textHi": "4.1: Glenn Maxwell से Ben Stokes — 1 Run"
+        }
+      ],
+      "poll": {
+        "team1Votes": 0,
+        "team2Votes": 0
+      },
+      "winProb": {
+        "team1": 50,
+        "team2": 50
+      },
+      "chaseOversLimit": 20,
+      "venueHi": "Adelaide Oval",
+      "pitchEn": "Big Bash League match center powered by real-time API sync.",
+      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
+      "tossHi": "Elected to bowling",
+      "partnership": {
+        "runs": 0,
+        "balls": 0,
+        "batters": "MLS innings"
+      },
+      "batsmen": [],
+      "dismissedBatters": [],
+      "bowlers": [],
+      "matchups": [],
+      "wormTeam1": [
+        0,
+        52
+      ],
+      "wormTeam2": [
+        0,
+        0
+      ],
+      "manhattanTeam2": [
+        0
+      ],
+      "wagonZones": []
+    },
+    {
       "slug": "hh-vs-mls-16th-match-sm70812",
       "provider": "SPORTMONKS",
       "providerId": 70812,
@@ -242,81 +453,6 @@
       ],
       "manhattanTeam2": [
         112
-      ],
-      "wagonZones": []
-    },
-    {
-      "slug": "as-vs-mls-18th-match-sm70814",
-      "provider": "SPORTMONKS",
-      "providerId": 70814,
-      "seriesSlug": "bbl",
-      "seriesName": "Big Bash League",
-      "format": "T20",
-      "oversLimit": 20,
-      "status": "LIVE",
-      "titleEn": "Adelaide Strikers vs Melbourne Stars, 18th Match (BBL)",
-      "titleHi": "Adelaide Strikers vs Melbourne Stars, 18th Match (BBL) — लाइव स्कोर",
-      "venue": "Adelaide Oval",
-      "startingAt": "2026-12-31T08:15:00.000000Z",
-      "tossEn": "Elected to bowling",
-      "statusNoteEn": "NS",
-      "statusNoteHi": "NS",
-      "innings": 0,
-      "target": 0,
-      "crr": 0.0,
-      "rrr": 0.0,
-      "team1": {
-        "code": "AS",
-        "name": "Adelaide Strikers",
-        "nameHi": "Adelaide Strikers",
-        "runs": 0,
-        "wickets": 0,
-        "overs": 0.0,
-        "color": "#F59E0B"
-      },
-      "team2": {
-        "code": "MLS",
-        "name": "Melbourne Stars",
-        "nameHi": "Melbourne Stars",
-        "runs": 0,
-        "wickets": 0,
-        "overs": 0.0,
-        "color": "#10B981"
-      },
-      "recentBalls": [],
-      "commentary": [],
-      "poll": {
-        "team1Votes": 0,
-        "team2Votes": 0
-      },
-      "winProb": {
-        "team1": 50,
-        "team2": 50
-      },
-      "chaseOversLimit": 20,
-      "venueHi": "Adelaide Oval",
-      "pitchEn": "Big Bash League match center powered by real-time API sync.",
-      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "Elected to bowling",
-      "partnership": {
-        "runs": 0,
-        "balls": 0,
-        "batters": "MLS innings"
-      },
-      "batsmen": [],
-      "dismissedBatters": [],
-      "bowlers": [],
-      "matchups": [],
-      "wormTeam1": [
-        0,
-        0
-      ],
-      "wormTeam2": [
-        0,
-        0
-      ],
-      "manhattanTeam2": [
-        0
       ],
       "wagonZones": []
     },
@@ -1134,15 +1270,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "'They're Losing The Series': Ex-India Star's Big Prediction On Australia Ahead Of Border-Gavaskar Trophy",
-      "link": "https://sports.ndtv.com/cricket/theyre-losing-the-series-ex-india-stars-big-prediction-for-test-series-against-australia-12533718#publisher=newsstand",
-      "pubDate": "Thu, 31 Dec 2026 12:27:15 +0530"
+      "title": "'Pitch For Steve Smith To Go To India': Australia Coach Makes Stunning Remark Ahead Of Border-Gavaskar Trophy",
+      "link": "https://sports.ndtv.com/cricket/pitch-for-steve-smith-to-go-to-india-australia-coach-makes-stunning-remark-ahead-of-border-gavaskar-trophy-12533472#publisher=newsstand",
+      "pubDate": "Thu, 31 Dec 2026 13:07:31 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Rishabh Pant, KL Rahul Snubbed, Not A Single Indian Included In Cricket Greats' World Test XI Of 2026",
-      "link": "https://sports.ndtv.com/cricket/rishabh-pant-kl-rahul-snubbed-not-a-single-indian-included-in-cricket-greats-world-test-xi-of-2026-12533244#publisher=newsstand",
-      "pubDate": "Thu, 31 Dec 2026 11:44:13 +0530"
+      "title": "Adelaide Strikers vs Melbourne Stars Live Streaming Big Bash League Live Telecast: When And Where Watch In India",
+      "link": "https://sports.ndtv.com/cricket/adelaide-strikers-vs-melbourne-stars-live-streaming-big-bash-league-live-telecast-when-and-where-watch-in-india-12533921#publisher=newsstand",
+      "pubDate": "Thu, 31 Dec 2026 13:05:09 +0530"
     }
   ]
 }
