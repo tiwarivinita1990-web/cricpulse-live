@@ -1074,6 +1074,12 @@
   "rssNews": [
     {
       "source": "ESPNcricinfo",
+      "title": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
+      "link": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
+      "pubDate": "Thu, 31 Dec 2026 14:39:52 GMT"
+    },
+    {
+      "source": "ESPNcricinfo",
       "title": "Sahibzada Farhan joins Abhishek Sharma as No.1 T20I batter",
       "link": "https://www.cricinfo.com/ci/content/story/1568874.html?ex_cid=OTC-RSS",
       "pubDate": "Wed, 30 Dec 2026 12:57:38 GMT"
@@ -1095,12 +1101,6 @@
       "title": "Sooryavanshi pips Shanaka as India survive sixer shower and whitewash Sri Lanka",
       "link": "https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS",
       "pubDate": "Mon, 28 Dec 2026 03:33:37 GMT"
-    },
-    {
-      "source": "ESPNcricinfo",
-      "title": "'A rollercoaster ride' - Iyer on first year as full-time T20I captain",
-      "link": "https://www.cricinfo.com/ci/content/story/1568575.html?ex_cid=OTC-RSS",
-      "pubDate": "Sun, 27 Dec 2026 18:50:12 GMT"
     },
     {
       "source": "BBC Sport",
@@ -1134,15 +1134,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "George Pickens Fined $100,000 For Media Silence As Fans Slam NFL's Double Standards",
-      "link": "https://sports.ndtv.com/us/nfl/george-pickens-fined-100-000-for-media-silence-as-fans-slam-nfl-s-double-standards-12534925#publisher=newsstand",
-      "pubDate": "Thu, 31 Dec 2026 18:45:29 +0530"
+      "title": "Devin Booker Regrets Foul On VJ Edgecombe As Nick Nurse Questions NBA Officials",
+      "link": "https://sports.ndtv.com/us/nba/devin-booker-regrets-foul-on-vj-edgecombe-as-nick-nurse-questions-nba-officials-12535583#publisher=newsstand",
+      "pubDate": "Thu, 31 Dec 2026 20:19:08 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Ajit Agarkar Reveals The Real Success Of Shubman Gill After Becoming India Captain: \"Head And Shoulders Above Some\"",
-      "link": "https://sports.ndtv.com/cricket/ajit-agarkar-reveals-the-real-success-of-shubman-gill-after-becoming-india-captain-head-and-shoulders-above-some-12535359#publisher=newsstand",
-      "pubDate": "Thu, 31 Dec 2026 18:38:22 +0530"
+      "title": "KKR's Rs 14 Crore Buy Ben Stokes Sends Strong IPL 2027 Warning With Stunning BBL Show",
+      "link": "https://sports.ndtv.com/cricket/kkrs-rs-14-crore-buy-ben-stokes-sends-strong-ipl-2027-warning-with-stunning-bbl-show-12535456#publisher=newsstand",
+      "pubDate": "Thu, 31 Dec 2026 20:02:29 +0530"
     }
   ]
 }
