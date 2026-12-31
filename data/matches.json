@@ -96,217 +96,6 @@
   ],
   "matches": [
     {
-      "slug": "as-vs-mls-18th-match-sm70814",
-      "provider": "SPORTMONKS",
-      "providerId": 70814,
-      "seriesSlug": "bbl",
-      "seriesName": "Big Bash League",
-      "format": "T20",
-      "oversLimit": 20,
-      "status": "LIVE",
-      "titleEn": "Adelaide Strikers vs Melbourne Stars, 18th Match (BBL)",
-      "titleHi": "Adelaide Strikers vs Melbourne Stars, 18th Match (BBL) — लाइव स्कोर",
-      "venue": "Adelaide Oval",
-      "startingAt": "2026-12-31T08:15:00.000000Z",
-      "tossEn": "Elected to bowling",
-      "statusNoteEn": "Target 168 runs",
-      "statusNoteHi": "Target 168 runs",
-      "innings": 2,
-      "target": 168,
-      "crr": 5.73,
-      "rrr": 10.27,
-      "team1": {
-        "code": "AS",
-        "name": "Adelaide Strikers",
-        "nameHi": "Adelaide Strikers",
-        "runs": 167,
-        "wickets": 5,
-        "overs": 20.0,
-        "color": "#F59E0B"
-      },
-      "team2": {
-        "code": "MLS",
-        "name": "Melbourne Stars",
-        "nameHi": "Melbourne Stars",
-        "runs": 43,
-        "wickets": 4,
-        "overs": 7.5,
-        "color": "#10B981"
-      },
-      "recentBalls": [
-        "1",
-        "1",
-        "W",
-        "1",
-        "1",
-        "0",
-        "0",
-        "W"
-      ],
-      "commentary": [
-        {
-          "over": "7.5",
-          "runs": 0,
-          "event": "W",
-          "textEn": "7.5: Lloyd Pope to Macalister Wright — LBW OUT",
-          "textHi": "7.5: Lloyd Pope से Macalister Wright — LBW OUT"
-        },
-        {
-          "over": "7.4",
-          "runs": 0,
-          "event": "0",
-          "textEn": "7.4: Lloyd Pope to Macalister Wright — No Run",
-          "textHi": "7.4: Lloyd Pope से Macalister Wright — No Run"
-        },
-        {
-          "over": "7.3",
-          "runs": 0,
-          "event": "0",
-          "textEn": "7.3: Lloyd Pope to Macalister Wright — No Run",
-          "textHi": "7.3: Lloyd Pope से Macalister Wright — No Run"
-        },
-        {
-          "over": "7.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "7.2: Lloyd Pope to Hilton Cartwright — 1 Run",
-          "textHi": "7.2: Lloyd Pope से Hilton Cartwright — 1 Run"
-        },
-        {
-          "over": "7.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "7.1: Lloyd Pope to Macalister Wright — 1 Run",
-          "textHi": "7.1: Lloyd Pope से Macalister Wright — 1 Run"
-        },
-        {
-          "over": "6.6",
-          "runs": 0,
-          "event": "W",
-          "textEn": "6.6: Matthew Short to Thomas Fraser Rogers — Catch Out",
-          "textHi": "6.6: Matthew Short से Thomas Fraser Rogers — Catch Out"
-        },
-        {
-          "over": "6.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "6.5: Matthew Short to Macalister Wright — 1 Run",
-          "textHi": "6.5: Matthew Short से Macalister Wright — 1 Run"
-        },
-        {
-          "over": "6.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "6.4: Matthew Short to Thomas Fraser Rogers — 1 Run",
-          "textHi": "6.4: Matthew Short से Thomas Fraser Rogers — 1 Run"
-        },
-        {
-          "over": "6.3",
-          "runs": 0,
-          "event": "0",
-          "textEn": "6.3: Matthew Short to Thomas Fraser Rogers — No Run",
-          "textHi": "6.3: Matthew Short से Thomas Fraser Rogers — No Run"
-        },
-        {
-          "over": "6.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "6.2: Matthew Short to Thomas Fraser Rogers — No Run",
-          "textHi": "6.2: Matthew Short से Thomas Fraser Rogers — No Run"
-        },
-        {
-          "over": "6.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "6.1: Matthew Short to Macalister Wright — 1 Run",
-          "textHi": "6.1: Matthew Short से Macalister Wright — 1 Run"
-        },
-        {
-          "over": "5.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "5.6: Lloyd Pope to Macalister Wright — 1 Run",
-          "textHi": "5.6: Lloyd Pope से Macalister Wright — 1 Run"
-        },
-        {
-          "over": "5.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "5.5: Lloyd Pope to Thomas Fraser Rogers — 1 Run",
-          "textHi": "5.5: Lloyd Pope से Thomas Fraser Rogers — 1 Run"
-        },
-        {
-          "over": "5.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "5.4: Lloyd Pope to Macalister Wright — 1 Run",
-          "textHi": "5.4: Lloyd Pope से Macalister Wright — 1 Run"
-        },
-        {
-          "over": "5.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "5.3: Lloyd Pope to Thomas Fraser Rogers — 1 Run",
-          "textHi": "5.3: Lloyd Pope से Thomas Fraser Rogers — 1 Run"
-        },
-        {
-          "over": "5.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "5.2: Lloyd Pope to Macalister Wright — 1 Run",
-          "textHi": "5.2: Lloyd Pope से Macalister Wright — 1 Run"
-        },
-        {
-          "over": "5.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "5.1: Lloyd Pope to Thomas Fraser Rogers — 1 Run",
-          "textHi": "5.1: Lloyd Pope से Thomas Fraser Rogers — 1 Run"
-        },
-        {
-          "over": "4.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "4.6: Ben Stokes to Thomas Fraser Rogers — 1 Run",
-          "textHi": "4.6: Ben Stokes से Thomas Fraser Rogers — 1 Run"
-        }
-      ],
-      "poll": {
-        "team1Votes": 0,
-        "team2Votes": 0
-      },
-      "winProb": {
-        "team1": 98.2,
-        "team2": 1.8
-      },
-      "chaseOversLimit": 20,
-      "venueHi": "Adelaide Oval",
-      "pitchEn": "Big Bash League match center powered by real-time API sync.",
-      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "Elected to bowling",
-      "partnership": {
-        "runs": 0,
-        "balls": 0,
-        "batters": "MLS innings"
-      },
-      "batsmen": [],
-      "dismissedBatters": [],
-      "bowlers": [],
-      "matchups": [],
-      "wormTeam1": [
-        0,
-        167
-      ],
-      "wormTeam2": [
-        0,
-        43
-      ],
-      "manhattanTeam2": [
-        43
-      ],
-      "wagonZones": []
-    },
-    {
       "slug": "hh-vs-mls-16th-match-sm70812",
       "provider": "SPORTMONKS",
       "providerId": 70812,
@@ -453,6 +242,81 @@
       ],
       "manhattanTeam2": [
         112
+      ],
+      "wagonZones": []
+    },
+    {
+      "slug": "as-vs-mls-18th-match-sm70814",
+      "provider": "SPORTMONKS",
+      "providerId": 70814,
+      "seriesSlug": "bbl",
+      "seriesName": "Big Bash League",
+      "format": "T20",
+      "oversLimit": 20,
+      "status": "RESULT",
+      "titleEn": "Adelaide Strikers vs Melbourne Stars, 18th Match (BBL)",
+      "titleHi": "Adelaide Strikers vs Melbourne Stars, 18th Match (BBL) — लाइव स्कोर",
+      "venue": "Adelaide Oval",
+      "startingAt": "2026-12-31T08:15:00.000000Z",
+      "tossEn": "Elected to bowling",
+      "statusNoteEn": "Adelaide Strikers won by 64 runs",
+      "statusNoteHi": "Adelaide Strikers won by 64 runs",
+      "innings": 2,
+      "target": 168,
+      "crr": 5.92,
+      "rrr": 0.0,
+      "team1": {
+        "code": "AS",
+        "name": "Adelaide Strikers",
+        "nameHi": "Adelaide Strikers",
+        "runs": 167,
+        "wickets": 5,
+        "overs": 20.0,
+        "color": "#F59E0B"
+      },
+      "team2": {
+        "code": "MLS",
+        "name": "Melbourne Stars",
+        "nameHi": "Melbourne Stars",
+        "runs": 103,
+        "wickets": 10,
+        "overs": 17.4,
+        "color": "#10B981"
+      },
+      "recentBalls": [],
+      "commentary": [],
+      "poll": {
+        "team1Votes": 0,
+        "team2Votes": 0
+      },
+      "winProb": {
+        "team1": 100,
+        "team2": 0
+      },
+      "chaseOversLimit": 20,
+      "venueHi": "Adelaide Oval",
+      "pitchEn": "Big Bash League match center powered by real-time API sync.",
+      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
+      "tossHi": "Elected to bowling",
+      "partnership": {
+        "runs": 0,
+        "balls": 0,
+        "batters": "MLS innings"
+      },
+      "batsmen": [],
+      "dismissedBatters": [],
+      "bowlers": [],
+      "matchups": [],
+      "wormTeam1": [
+        0,
+        167
+      ],
+      "wormTeam2": [
+        0,
+        103
+      ],
+      "manhattanTeam2": [
+        103
       ],
       "wagonZones": []
     },
@@ -1270,15 +1134,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "2 Indians Feature In Top 10 International Wicket-Takers Of 2026, But Jasprit Bumrah Isn't One Of Them",
-      "link": "https://sports.ndtv.com/cricket/2-indians-feature-in-top-10-international-wicket-takers-of-2026-but-jasprit-bumrah-isnt-one-of-them-arshdeep-singh-axar-patel-12533653#publisher=newsstand",
-      "pubDate": "Thu, 31 Dec 2026 14:47:16 +0530"
+      "title": "Australia-New Zealand Test Hit By 'Sandpapergate 2.0' Speculation, Cricket Board Breaks Silence",
+      "link": "https://sports.ndtv.com/cricket/new-zealand-cricket-breaks-silence-on-viral-sandpapergate-2-0-allegation-against-devon-conway-nathan-smith-12534476#publisher=newsstand",
+      "pubDate": "Thu, 31 Dec 2026 16:02:11 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "59 Years, One Historic Medal in 2026: Is This Indian Squash's 1983 Moment?",
-      "link": "https://sports.ndtv.com/squash/59-years-one-historic-medal-in-2026-is-this-indian-squashs-1983-moment-12534241#publisher=newsstand",
-      "pubDate": "Thu, 31 Dec 2026 14:42:51 +0530"
+      "title": "Sean McVay Calls Stetson Bennett’s Two-Game Suspension An Honest Mistake As Ty Simpson Moves Up For The Los Angeles Rams",
+      "link": "https://sports.ndtv.com/us/nfl/sean-mcvay-calls-stetson-bennett-s-two-game-suspension-an-honest-mistake-as-ty-simpson-moves-up-for-the-los-angeles-rams-12534526#publisher=newsstand",
+      "pubDate": "Thu, 31 Dec 2026 15:58:52 +0530"
     }
   ]
 }
