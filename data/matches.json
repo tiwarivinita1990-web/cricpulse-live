@@ -328,7 +328,7 @@
       "seriesName": "Big Bash League",
       "format": "T20",
       "oversLimit": 20,
-      "status": "UPCOMING",
+      "status": "LIVE",
       "titleEn": "Melbourne Renegades vs Sydney Sixers, 19th Match (BBL)",
       "titleHi": "Melbourne Renegades vs Sydney Sixers, 19th Match (BBL) — लाइव स्कोर",
       "venue": "Melbourne Cricket Ground",
@@ -403,7 +403,7 @@
       "seriesName": "Big Bash League",
       "format": "T20",
       "oversLimit": 20,
-      "status": "UPCOMING",
+      "status": "LIVE",
       "titleEn": "Brisbane Heat vs Hobart Hurricanes, 20th Match (BBL)",
       "titleHi": "Brisbane Heat vs Hobart Hurricanes, 20th Match (BBL) — लाइव स्कोर",
       "venue": "The Gabba",
@@ -1134,15 +1134,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "Kellen Moore Backs Tyler Shough As Saints QB1 After Season-Ending Injured Reserve Move",
-      "link": "https://sports.ndtv.com/us/nfl/kellen-moore-backs-tyler-shough-as-saints-qb1-after-season-ending-injured-reserve-move-12536228#publisher=newsstand",
-      "pubDate": "Thu, 31 Dec 2026 23:36:51 +0530"
+      "title": "Brandon Aiyuk Commanders Debut And Return Update",
+      "link": "https://sports.ndtv.com/us/nfl/brandon-aiyuk-commanders-debut-and-return-update-12536196#publisher=newsstand",
+      "pubDate": "Thu, 31 Dec 2026 23:45:33 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Brandon Aiyuk Commanders Debut And Return Update",
-      "link": "https://sports.ndtv.com/us/nfl/brandon-aiyuk-commanders-debut-and-return-update-12536198#publisher=newsstand",
-      "pubDate": "Thu, 31 Dec 2026 23:07:52 +0530"
+      "title": "Kellen Moore Backs Tyler Shough As Saints QB1 After Season-Ending Injured Reserve Move",
+      "link": "https://sports.ndtv.com/us/nfl/kellen-moore-backs-tyler-shough-as-saints-qb1-after-season-ending-injured-reserve-move-12536228#publisher=newsstand",
+      "pubDate": "Thu, 31 Dec 2026 23:36:51 +0530"
     }
   ]
 }
