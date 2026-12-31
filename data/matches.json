@@ -111,10 +111,10 @@
       "tossEn": "Elected to bowling",
       "statusNoteEn": "Target 168 runs",
       "statusNoteHi": "Target 168 runs",
-      "innings": 1,
-      "target": 0,
-      "crr": 8.35,
-      "rrr": 0.0,
+      "innings": 2,
+      "target": 168,
+      "crr": 5.73,
+      "rrr": 10.27,
       "team1": {
         "code": "AS",
         "name": "Adelaide Strikers",
@@ -128,147 +128,147 @@
         "code": "MLS",
         "name": "Melbourne Stars",
         "nameHi": "Melbourne Stars",
-        "runs": 0,
-        "wickets": 0,
-        "overs": 0.0,
+        "runs": 43,
+        "wickets": 4,
+        "overs": 7.5,
         "color": "#10B981"
       },
       "recentBalls": [
+        "1",
+        "1",
+        "W",
+        "1",
+        "1",
         "0",
-        "1",
-        "6",
-        "1",
-        "1",
-        "1",
-        "1",
+        "0",
         "W"
       ],
       "commentary": [
         {
-          "over": "19.6",
+          "over": "7.5",
           "runs": 0,
           "event": "W",
-          "textEn": "19.6: Craig Overton to Liam Scott — Catch Out",
-          "textHi": "19.6: Craig Overton से Liam Scott — Catch Out"
+          "textEn": "7.5: Lloyd Pope to Macalister Wright — LBW OUT",
+          "textHi": "7.5: Lloyd Pope से Macalister Wright — LBW OUT"
         },
         {
-          "over": "19.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "19.5: Craig Overton to Jerrssis Wadia — 1 Run",
-          "textHi": "19.5: Craig Overton से Jerrssis Wadia — 1 Run"
-        },
-        {
-          "over": "19.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "19.4: Craig Overton to Liam Scott — 1 Run",
-          "textHi": "19.4: Craig Overton से Liam Scott — 1 Run"
-        },
-        {
-          "over": "19.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "19.3: Craig Overton to Jerrssis Wadia — 1 Run",
-          "textHi": "19.3: Craig Overton से Jerrssis Wadia — 1 Run"
-        },
-        {
-          "over": "19.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "19.2: Craig Overton to Liam Scott — 1 Run",
-          "textHi": "19.2: Craig Overton से Liam Scott — 1 Run"
-        },
-        {
-          "over": "19.1",
-          "runs": 6,
-          "event": "6",
-          "textEn": "19.1: Craig Overton to Liam Scott — SIX",
-          "textHi": "19.1: Craig Overton से Liam Scott — SIX"
-        },
-        {
-          "over": "18.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "18.6: Peter Siddle to Liam Scott — 1 Run",
-          "textHi": "18.6: Peter Siddle से Liam Scott — 1 Run"
-        },
-        {
-          "over": "18.5",
+          "over": "7.4",
           "runs": 0,
           "event": "0",
-          "textEn": "18.5: Peter Siddle to Liam Scott — No Run",
-          "textHi": "18.5: Peter Siddle से Liam Scott — No Run"
+          "textEn": "7.4: Lloyd Pope to Macalister Wright — No Run",
+          "textHi": "7.4: Lloyd Pope से Macalister Wright — No Run"
         },
         {
-          "over": "18.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "18.4: Peter Siddle to Jerrssis Wadia — 1 Run",
-          "textHi": "18.4: Peter Siddle से Jerrssis Wadia — 1 Run"
-        },
-        {
-          "over": "18.3",
+          "over": "7.3",
           "runs": 0,
           "event": "0",
-          "textEn": "18.3: Peter Siddle to Liam Scott — 1 Leg Bye",
-          "textHi": "18.3: Peter Siddle से Liam Scott — 1 Leg Bye"
+          "textEn": "7.3: Lloyd Pope to Macalister Wright — No Run",
+          "textHi": "7.3: Lloyd Pope से Macalister Wright — No Run"
         },
         {
-          "over": "18.2",
+          "over": "7.2",
           "runs": 1,
           "event": "1",
-          "textEn": "18.2: Peter Siddle to Jerrssis Wadia — 1 Run",
-          "textHi": "18.2: Peter Siddle से Jerrssis Wadia — 1 Run"
+          "textEn": "7.2: Lloyd Pope to Hilton Cartwright — 1 Run",
+          "textHi": "7.2: Lloyd Pope से Hilton Cartwright — 1 Run"
         },
         {
-          "over": "18.1",
-          "runs": 4,
-          "event": "4",
-          "textEn": "18.1: Peter Siddle to Jerrssis Wadia — FOUR",
-          "textHi": "18.1: Peter Siddle से Jerrssis Wadia — FOUR"
-        },
-        {
-          "over": "17.6",
+          "over": "7.1",
           "runs": 1,
           "event": "1",
-          "textEn": "17.6: Jamie Overton to Jerrssis Wadia — 1 Run",
-          "textHi": "17.6: Jamie Overton से Jerrssis Wadia — 1 Run"
+          "textEn": "7.1: Lloyd Pope to Macalister Wright — 1 Run",
+          "textHi": "7.1: Lloyd Pope से Macalister Wright — 1 Run"
         },
         {
-          "over": "17.5",
+          "over": "6.6",
           "runs": 0,
           "event": "W",
-          "textEn": "17.5: Jamie Overton to Mark Chapman — Catch Out",
-          "textHi": "17.5: Jamie Overton से Mark Chapman — Catch Out"
+          "textEn": "6.6: Matthew Short to Thomas Fraser Rogers — Catch Out",
+          "textHi": "6.6: Matthew Short से Thomas Fraser Rogers — Catch Out"
         },
         {
-          "over": "17.4",
+          "over": "6.5",
           "runs": 1,
           "event": "1",
-          "textEn": "17.4: Jamie Overton to Liam Scott — 1 Run",
-          "textHi": "17.4: Jamie Overton से Liam Scott — 1 Run"
+          "textEn": "6.5: Matthew Short to Macalister Wright — 1 Run",
+          "textHi": "6.5: Matthew Short से Macalister Wright — 1 Run"
         },
         {
-          "over": "17.3",
+          "over": "6.4",
           "runs": 1,
           "event": "1",
-          "textEn": "17.3: Jamie Overton to Mark Chapman — 1 Run",
-          "textHi": "17.3: Jamie Overton से Mark Chapman — 1 Run"
+          "textEn": "6.4: Matthew Short to Thomas Fraser Rogers — 1 Run",
+          "textHi": "6.4: Matthew Short से Thomas Fraser Rogers — 1 Run"
         },
         {
-          "over": "17.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "17.2: Jamie Overton to Liam Scott — 1 Run",
-          "textHi": "17.2: Jamie Overton से Liam Scott — 1 Run"
+          "over": "6.3",
+          "runs": 0,
+          "event": "0",
+          "textEn": "6.3: Matthew Short to Thomas Fraser Rogers — No Run",
+          "textHi": "6.3: Matthew Short से Thomas Fraser Rogers — No Run"
         },
         {
-          "over": "17.2",
+          "over": "6.2",
+          "runs": 0,
+          "event": "0",
+          "textEn": "6.2: Matthew Short to Thomas Fraser Rogers — No Run",
+          "textHi": "6.2: Matthew Short से Thomas Fraser Rogers — No Run"
+        },
+        {
+          "over": "6.1",
           "runs": 1,
           "event": "1",
-          "textEn": "17.2: Jamie Overton to Liam Scott — 1 Wide",
-          "textHi": "17.2: Jamie Overton से Liam Scott — 1 Wide"
+          "textEn": "6.1: Matthew Short to Macalister Wright — 1 Run",
+          "textHi": "6.1: Matthew Short से Macalister Wright — 1 Run"
+        },
+        {
+          "over": "5.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.6: Lloyd Pope to Macalister Wright — 1 Run",
+          "textHi": "5.6: Lloyd Pope से Macalister Wright — 1 Run"
+        },
+        {
+          "over": "5.5",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.5: Lloyd Pope to Thomas Fraser Rogers — 1 Run",
+          "textHi": "5.5: Lloyd Pope से Thomas Fraser Rogers — 1 Run"
+        },
+        {
+          "over": "5.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.4: Lloyd Pope to Macalister Wright — 1 Run",
+          "textHi": "5.4: Lloyd Pope से Macalister Wright — 1 Run"
+        },
+        {
+          "over": "5.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.3: Lloyd Pope to Thomas Fraser Rogers — 1 Run",
+          "textHi": "5.3: Lloyd Pope से Thomas Fraser Rogers — 1 Run"
+        },
+        {
+          "over": "5.2",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.2: Lloyd Pope to Macalister Wright — 1 Run",
+          "textHi": "5.2: Lloyd Pope से Macalister Wright — 1 Run"
+        },
+        {
+          "over": "5.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.1: Lloyd Pope to Thomas Fraser Rogers — 1 Run",
+          "textHi": "5.1: Lloyd Pope से Thomas Fraser Rogers — 1 Run"
+        },
+        {
+          "over": "4.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "4.6: Ben Stokes to Thomas Fraser Rogers — 1 Run",
+          "textHi": "4.6: Ben Stokes से Thomas Fraser Rogers — 1 Run"
         }
       ],
       "poll": {
@@ -276,8 +276,8 @@
         "team2Votes": 0
       },
       "winProb": {
-        "team1": 50,
-        "team2": 50
+        "team1": 98.2,
+        "team2": 1.8
       },
       "chaseOversLimit": 20,
       "venueHi": "Adelaide Oval",
@@ -299,10 +299,10 @@
       ],
       "wormTeam2": [
         0,
-        0
+        43
       ],
       "manhattanTeam2": [
-        0
+        43
       ],
       "wagonZones": []
     },
@@ -1246,6 +1246,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Dropped spinner Lyon in Australia plans for India",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Thu, 31 Dec 2026 10:29:16 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "England to discuss moving Root & Brook up order",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
       "pubDate": "Wed, 30 Dec 2026 12:00:07 GMT"
@@ -1261,12 +1267,6 @@
       "title": "'We'll see if I come back' - Smith casts doubt on MCG return",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
       "pubDate": "Wed, 30 Dec 2026 15:16:28 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Fleming 'learning a lot' from 'different' Brook",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Tue, 29 Dec 2026 14:35:57 GMT"
     },
     {
       "source": "NDTV Sports",
