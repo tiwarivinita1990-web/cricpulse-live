@@ -109,19 +109,19 @@
       "venue": "Melbourne Cricket Ground",
       "startingAt": "2027-01-01T05:00:00.000000Z",
       "tossEn": "Elected to batting",
-      "statusNoteEn": "1st Innings",
-      "statusNoteHi": "1st Innings",
+      "statusNoteEn": "Target 165 runs",
+      "statusNoteHi": "Target 165 runs",
       "innings": 1,
       "target": 0,
-      "crr": 7.86,
+      "crr": 8.2,
       "rrr": 0.0,
       "team1": {
         "code": "SS",
         "name": "Sydney Sixers",
         "nameHi": "Sydney Sixers",
-        "runs": 66,
-        "wickets": 2,
-        "overs": 8.4,
+        "runs": 164,
+        "wickets": 5,
+        "overs": 20.0,
         "color": "#F59E0B"
       },
       "team2": {
@@ -134,141 +134,141 @@
         "color": "#10B981"
       },
       "recentBalls": [
+        "0",
         "1",
         "0",
+        "1",
+        "2",
+        "4",
         "6",
-        "1",
-        "1",
-        "1",
-        "6",
-        "4"
+        "1"
       ],
       "commentary": [
         {
-          "over": "8.4",
+          "over": "19.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "19.6: Mustafizur Rahman to Ben Dwarshuis — 1 Run",
+          "textHi": "19.6: Mustafizur Rahman से Ben Dwarshuis — 1 Run"
+        },
+        {
+          "over": "19.5",
+          "runs": 6,
+          "event": "6",
+          "textEn": "19.5: Mustafizur Rahman to Ben Dwarshuis — SIX",
+          "textHi": "19.5: Mustafizur Rahman से Ben Dwarshuis — SIX"
+        },
+        {
+          "over": "19.4",
           "runs": 4,
           "event": "4",
-          "textEn": "8.4: Michael Bracewell to Lachlan Shaw — FOUR",
-          "textHi": "8.4: Michael Bracewell से Lachlan Shaw — FOUR"
+          "textEn": "19.4: Mustafizur Rahman to Ben Dwarshuis — FOUR",
+          "textHi": "19.4: Mustafizur Rahman से Ben Dwarshuis — FOUR"
         },
         {
-          "over": "8.3",
-          "runs": 6,
-          "event": "6",
-          "textEn": "8.3: Michael Bracewell to Lachlan Shaw — SIX",
-          "textHi": "8.3: Michael Bracewell से Lachlan Shaw — SIX"
-        },
-        {
-          "over": "8.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "8.2: Michael Bracewell to Josh Philippe — 1 Run",
-          "textHi": "8.2: Michael Bracewell से Josh Philippe — 1 Run"
-        },
-        {
-          "over": "8.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "8.1: Michael Bracewell to Lachlan Shaw — 1 Run",
-          "textHi": "8.1: Michael Bracewell से Lachlan Shaw — 1 Run"
-        },
-        {
-          "over": "7.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "7.6: Benjamin Manenti to Lachlan Shaw — 1 Run",
-          "textHi": "7.6: Benjamin Manenti से Lachlan Shaw — 1 Run"
-        },
-        {
-          "over": "7.5",
-          "runs": 6,
-          "event": "6",
-          "textEn": "7.5: Benjamin Manenti to Lachlan Shaw — SIX",
-          "textHi": "7.5: Benjamin Manenti से Lachlan Shaw — SIX"
-        },
-        {
-          "over": "7.4",
-          "runs": 0,
-          "event": "0",
-          "textEn": "7.4: Benjamin Manenti to Lachlan Shaw — No Run",
-          "textHi": "7.4: Benjamin Manenti से Lachlan Shaw — No Run"
-        },
-        {
-          "over": "7.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "7.3: Benjamin Manenti to Josh Philippe — 1 Run",
-          "textHi": "7.3: Benjamin Manenti से Josh Philippe — 1 Run"
-        },
-        {
-          "over": "7.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "7.2: Benjamin Manenti to Lachlan Shaw — 1 Run",
-          "textHi": "7.2: Benjamin Manenti से Lachlan Shaw — 1 Run"
-        },
-        {
-          "over": "7.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "7.1: Benjamin Manenti to Josh Philippe — 1 Run",
-          "textHi": "7.1: Benjamin Manenti से Josh Philippe — 1 Run"
-        },
-        {
-          "over": "6.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "6.6: Matt Hennig to Josh Philippe — 1 Run",
-          "textHi": "6.6: Matt Hennig से Josh Philippe — 1 Run"
-        },
-        {
-          "over": "6.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "6.5: Matt Hennig to Lachlan Shaw — 1 Run",
-          "textHi": "6.5: Matt Hennig से Lachlan Shaw — 1 Run"
-        },
-        {
-          "over": "6.4",
-          "runs": 3,
-          "event": "3",
-          "textEn": "6.4: Matt Hennig to Josh Philippe — 3 Runs",
-          "textHi": "6.4: Matt Hennig से Josh Philippe — 3 Runs"
-        },
-        {
-          "over": "6.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "6.3: Matt Hennig to Lachlan Shaw — 1 Run",
-          "textHi": "6.3: Matt Hennig से Lachlan Shaw — 1 Run"
-        },
-        {
-          "over": "6.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "6.2: Matt Hennig to Lachlan Shaw — No Run",
-          "textHi": "6.2: Matt Hennig से Lachlan Shaw — No Run"
-        },
-        {
-          "over": "6.1",
+          "over": "19.3",
           "runs": 2,
           "event": "2",
-          "textEn": "6.1: Matt Hennig to Lachlan Shaw — 2 Runs",
-          "textHi": "6.1: Matt Hennig से Lachlan Shaw — 2 Runs"
+          "textEn": "19.3: Mustafizur Rahman to Ben Dwarshuis — 2 Runs",
+          "textHi": "19.3: Mustafizur Rahman से Ben Dwarshuis — 2 Runs"
         },
         {
-          "over": "5.6",
+          "over": "19.3",
           "runs": 1,
           "event": "1",
-          "textEn": "5.6: Will Sutherland to Lachlan Shaw — 1 Run",
-          "textHi": "5.6: Will Sutherland से Lachlan Shaw — 1 Run"
+          "textEn": "19.3: Mustafizur Rahman to Ben Dwarshuis — 1 Wide",
+          "textHi": "19.3: Mustafizur Rahman से Ben Dwarshuis — 1 Wide"
         },
         {
-          "over": "5.5",
+          "over": "19.2",
+          "runs": 0,
+          "event": "0",
+          "textEn": "19.2: Mustafizur Rahman to Joel Davies — 1 Leg Bye",
+          "textHi": "19.2: Mustafizur Rahman से Joel Davies — 1 Leg Bye"
+        },
+        {
+          "over": "19.2",
           "runs": 1,
           "event": "1",
-          "textEn": "5.5: Will Sutherland to Josh Philippe — 1 Run",
-          "textHi": "5.5: Will Sutherland से Josh Philippe — 1 Run"
+          "textEn": "19.2: Mustafizur Rahman to Joel Davies — 1 Wide",
+          "textHi": "19.2: Mustafizur Rahman से Joel Davies — 1 Wide"
+        },
+        {
+          "over": "19.1",
+          "runs": 0,
+          "event": "0",
+          "textEn": "19.1: Mustafizur Rahman to Joel Davies — No Run",
+          "textHi": "19.1: Mustafizur Rahman से Joel Davies — No Run"
+        },
+        {
+          "over": "18.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "18.6: Thomas Stewart Rogers to Joel Davies — 1 Run",
+          "textHi": "18.6: Thomas Stewart Rogers से Joel Davies — 1 Run"
+        },
+        {
+          "over": "18.5",
+          "runs": 1,
+          "event": "1",
+          "textEn": "18.5: Thomas Stewart Rogers to Ben Dwarshuis — 1 Run",
+          "textHi": "18.5: Thomas Stewart Rogers से Ben Dwarshuis — 1 Run"
+        },
+        {
+          "over": "18.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "18.4: Thomas Stewart Rogers to Joel Davies — 1 Run",
+          "textHi": "18.4: Thomas Stewart Rogers से Joel Davies — 1 Run"
+        },
+        {
+          "over": "18.3",
+          "runs": 4,
+          "event": "4",
+          "textEn": "18.3: Thomas Stewart Rogers to Joel Davies — FOUR",
+          "textHi": "18.3: Thomas Stewart Rogers से Joel Davies — FOUR"
+        },
+        {
+          "over": "18.2",
+          "runs": 1,
+          "event": "1",
+          "textEn": "18.2: Thomas Stewart Rogers to Ben Dwarshuis — 1 Run",
+          "textHi": "18.2: Thomas Stewart Rogers से Ben Dwarshuis — 1 Run"
+        },
+        {
+          "over": "18.1",
+          "runs": 0,
+          "event": "0",
+          "textEn": "18.1: Thomas Stewart Rogers to Ben Dwarshuis — No Run",
+          "textHi": "18.1: Thomas Stewart Rogers से Ben Dwarshuis — No Run"
+        },
+        {
+          "over": "17.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "17.6: Mustafizur Rahman to Ben Dwarshuis — 1 Run",
+          "textHi": "17.6: Mustafizur Rahman से Ben Dwarshuis — 1 Run"
+        },
+        {
+          "over": "17.5",
+          "runs": 2,
+          "event": "2",
+          "textEn": "17.5: Mustafizur Rahman to Ben Dwarshuis — 2 Runs",
+          "textHi": "17.5: Mustafizur Rahman से Ben Dwarshuis — 2 Runs"
+        },
+        {
+          "over": "17.5",
+          "runs": 1,
+          "event": "1",
+          "textEn": "17.5: Mustafizur Rahman to Ben Dwarshuis — 1 Wide",
+          "textHi": "17.5: Mustafizur Rahman से Ben Dwarshuis — 1 Wide"
+        },
+        {
+          "over": "17.4",
+          "runs": 3,
+          "event": "3",
+          "textEn": "17.4: Mustafizur Rahman to Joel Davies — 3 Runs",
+          "textHi": "17.4: Mustafizur Rahman से Joel Davies — 3 Runs"
         }
       ],
       "poll": {
@@ -295,7 +295,7 @@
       "matchups": [],
       "wormTeam1": [
         0,
-        66
+        164
       ],
       "wormTeam2": [
         0,
@@ -1270,15 +1270,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "Sports Ministry Suspends Boxing Federation Of India Over \"Governance Deficiencies\"",
-      "link": "https://sports.ndtv.com/boxing/sports-ministry-suspends-boxing-federation-of-india-over-governance-deficiencies-12537052#publisher=newsstand",
-      "pubDate": "Fri, 01 Jan 2027 09:38:42 +0530"
+      "title": "Amid Retirement Rumours, Steve Smith Makes Big India Test Tour Wish",
+      "link": "https://sports.ndtv.com/cricket/amid-retirement-rumours-steve-smith-makes-big-india-test-tour-wish-12537332#publisher=newsstand",
+      "pubDate": "Fri, 01 Jan 2027 11:44:49 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Suryakumar Yadav Picks His 'Cricketer Of The Year', One Big Surprise In 50-50 Call",
-      "link": "https://sports.ndtv.com/cricket/suryakumar-yadav-picks-his-cricketer-of-the-year-one-big-surprise-in-50-50-call-12537081#publisher=newsstand",
-      "pubDate": "Fri, 01 Jan 2027 09:30:08 +0530"
+      "title": "Who Are Dennis Schroder's Parents? Inside the Charlotte Hornets Guard's Family and the Home He Wants for His Kids",
+      "link": "https://sports.ndtv.com/us/nba/who-are-dennis-schroders-parents-inside-the-charlotte-hornets-guards-family-and-the-home-he-wants-for-his-kids-12537411#publisher=newsstand",
+      "pubDate": "Fri, 01 Jan 2027 11:42:25 +0530"
     }
   ]
 }
