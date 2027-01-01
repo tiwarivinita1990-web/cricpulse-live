@@ -111,10 +111,10 @@
       "tossEn": "Elected to batting",
       "statusNoteEn": "Target 165 runs",
       "statusNoteHi": "Target 165 runs",
-      "innings": 1,
-      "target": 0,
-      "crr": 8.2,
-      "rrr": 0.0,
+      "innings": 2,
+      "target": 165,
+      "crr": 9.04,
+      "rrr": 6.97,
       "team1": {
         "code": "SS",
         "name": "Sydney Sixers",
@@ -128,147 +128,147 @@
         "code": "MR",
         "name": "Melbourne Renegades",
         "nameHi": "Melbourne Renegades",
-        "runs": 0,
-        "wickets": 0,
-        "overs": 0.0,
+        "runs": 122,
+        "wickets": 5,
+        "overs": 13.5,
         "color": "#10B981"
       },
       "recentBalls": [
         "0",
-        "1",
         "0",
         "1",
+        "0",
+        "0",
+        "0",
         "2",
-        "4",
-        "6",
         "1"
       ],
       "commentary": [
         {
-          "over": "19.6",
+          "over": "13.5",
           "runs": 1,
           "event": "1",
-          "textEn": "19.6: Mustafizur Rahman to Ben Dwarshuis — 1 Run",
-          "textHi": "19.6: Mustafizur Rahman से Ben Dwarshuis — 1 Run"
+          "textEn": "13.5: Sean Abbott to Harry Manenti — 1 Run",
+          "textHi": "13.5: Sean Abbott से Harry Manenti — 1 Run"
         },
         {
-          "over": "19.5",
-          "runs": 6,
-          "event": "6",
-          "textEn": "19.5: Mustafizur Rahman to Ben Dwarshuis — SIX",
-          "textHi": "19.5: Mustafizur Rahman से Ben Dwarshuis — SIX"
-        },
-        {
-          "over": "19.4",
-          "runs": 4,
-          "event": "4",
-          "textEn": "19.4: Mustafizur Rahman to Ben Dwarshuis — FOUR",
-          "textHi": "19.4: Mustafizur Rahman से Ben Dwarshuis — FOUR"
-        },
-        {
-          "over": "19.3",
+          "over": "13.4",
           "runs": 2,
           "event": "2",
-          "textEn": "19.3: Mustafizur Rahman to Ben Dwarshuis — 2 Runs",
-          "textHi": "19.3: Mustafizur Rahman से Ben Dwarshuis — 2 Runs"
+          "textEn": "13.4: Sean Abbott to Harry Manenti — 2 Runs",
+          "textHi": "13.4: Sean Abbott से Harry Manenti — 2 Runs"
         },
         {
-          "over": "19.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "19.3: Mustafizur Rahman to Ben Dwarshuis — 1 Wide",
-          "textHi": "19.3: Mustafizur Rahman से Ben Dwarshuis — 1 Wide"
-        },
-        {
-          "over": "19.2",
+          "over": "13.3",
           "runs": 0,
           "event": "0",
-          "textEn": "19.2: Mustafizur Rahman to Joel Davies — 1 Leg Bye",
-          "textHi": "19.2: Mustafizur Rahman से Joel Davies — 1 Leg Bye"
+          "textEn": "13.3: Sean Abbott to Harry Manenti — No Run",
+          "textHi": "13.3: Sean Abbott से Harry Manenti — No Run"
         },
         {
-          "over": "19.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "19.2: Mustafizur Rahman to Joel Davies — 1 Wide",
-          "textHi": "19.2: Mustafizur Rahman से Joel Davies — 1 Wide"
-        },
-        {
-          "over": "19.1",
+          "over": "13.2",
           "runs": 0,
           "event": "0",
-          "textEn": "19.1: Mustafizur Rahman to Joel Davies — No Run",
-          "textHi": "19.1: Mustafizur Rahman से Joel Davies — No Run"
+          "textEn": "13.2: Sean Abbott to Harry Manenti — No Run",
+          "textHi": "13.2: Sean Abbott से Harry Manenti — No Run"
         },
         {
-          "over": "18.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "18.6: Thomas Stewart Rogers to Joel Davies — 1 Run",
-          "textHi": "18.6: Thomas Stewart Rogers से Joel Davies — 1 Run"
-        },
-        {
-          "over": "18.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "18.5: Thomas Stewart Rogers to Ben Dwarshuis — 1 Run",
-          "textHi": "18.5: Thomas Stewart Rogers से Ben Dwarshuis — 1 Run"
-        },
-        {
-          "over": "18.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "18.4: Thomas Stewart Rogers to Joel Davies — 1 Run",
-          "textHi": "18.4: Thomas Stewart Rogers से Joel Davies — 1 Run"
-        },
-        {
-          "over": "18.3",
-          "runs": 4,
-          "event": "4",
-          "textEn": "18.3: Thomas Stewart Rogers to Joel Davies — FOUR",
-          "textHi": "18.3: Thomas Stewart Rogers से Joel Davies — FOUR"
-        },
-        {
-          "over": "18.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "18.2: Thomas Stewart Rogers to Ben Dwarshuis — 1 Run",
-          "textHi": "18.2: Thomas Stewart Rogers से Ben Dwarshuis — 1 Run"
-        },
-        {
-          "over": "18.1",
+          "over": "13.1",
           "runs": 0,
           "event": "0",
-          "textEn": "18.1: Thomas Stewart Rogers to Ben Dwarshuis — No Run",
-          "textHi": "18.1: Thomas Stewart Rogers से Ben Dwarshuis — No Run"
+          "textEn": "13.1: Sean Abbott to Harry Manenti — No Run",
+          "textHi": "13.1: Sean Abbott से Harry Manenti — No Run"
         },
         {
-          "over": "17.6",
+          "over": "12.6",
           "runs": 1,
           "event": "1",
-          "textEn": "17.6: Mustafizur Rahman to Ben Dwarshuis — 1 Run",
-          "textHi": "17.6: Mustafizur Rahman से Ben Dwarshuis — 1 Run"
+          "textEn": "12.6: Joel Davies to Harry Manenti — 1 Run",
+          "textHi": "12.6: Joel Davies से Harry Manenti — 1 Run"
         },
         {
-          "over": "17.5",
+          "over": "12.5",
+          "runs": 0,
+          "event": "0",
+          "textEn": "12.5: Joel Davies to Harry Manenti — No Run",
+          "textHi": "12.5: Joel Davies से Harry Manenti — No Run"
+        },
+        {
+          "over": "12.4",
+          "runs": 0,
+          "event": "0",
+          "textEn": "12.4: Joel Davies to Harry Manenti — No Run",
+          "textHi": "12.4: Joel Davies से Harry Manenti — No Run"
+        },
+        {
+          "over": "12.3",
+          "runs": 0,
+          "event": "W",
+          "textEn": "12.3: Joel Davies to Michael Bracewell — Catch Out",
+          "textHi": "12.3: Joel Davies से Michael Bracewell — Catch Out"
+        },
+        {
+          "over": "12.2",
+          "runs": 0,
+          "event": "0",
+          "textEn": "12.2: Joel Davies to Michael Bracewell — No Run",
+          "textHi": "12.2: Joel Davies से Michael Bracewell — No Run"
+        },
+        {
+          "over": "12.1",
+          "runs": 0,
+          "event": "0",
+          "textEn": "12.1: Joel Davies to Michael Bracewell — No Run",
+          "textHi": "12.1: Joel Davies से Michael Bracewell — No Run"
+        },
+        {
+          "over": "11.6",
+          "runs": 0,
+          "event": "0",
+          "textEn": "11.6: Chris Jordan to Will Sutherland — No Run",
+          "textHi": "11.6: Chris Jordan से Will Sutherland — No Run"
+        },
+        {
+          "over": "11.5",
+          "runs": 0,
+          "event": "0",
+          "textEn": "11.5: Chris Jordan to Will Sutherland — No Run",
+          "textHi": "11.5: Chris Jordan से Will Sutherland — No Run"
+        },
+        {
+          "over": "11.4",
+          "runs": 0,
+          "event": "W",
+          "textEn": "11.4: Chris Jordan to Harry Dixon — Catch Out",
+          "textHi": "11.4: Chris Jordan से Harry Dixon — Catch Out"
+        },
+        {
+          "over": "11.3",
           "runs": 2,
           "event": "2",
-          "textEn": "17.5: Mustafizur Rahman to Ben Dwarshuis — 2 Runs",
-          "textHi": "17.5: Mustafizur Rahman से Ben Dwarshuis — 2 Runs"
+          "textEn": "11.3: Chris Jordan to Harry Dixon — 2 Runs",
+          "textHi": "11.3: Chris Jordan से Harry Dixon — 2 Runs"
         },
         {
-          "over": "17.5",
+          "over": "11.2",
+          "runs": 4,
+          "event": "4",
+          "textEn": "11.2: Chris Jordan to Harry Dixon — FOUR",
+          "textHi": "11.2: Chris Jordan से Harry Dixon — FOUR"
+        },
+        {
+          "over": "11.1",
           "runs": 1,
           "event": "1",
-          "textEn": "17.5: Mustafizur Rahman to Ben Dwarshuis — 1 Wide",
-          "textHi": "17.5: Mustafizur Rahman से Ben Dwarshuis — 1 Wide"
+          "textEn": "11.1: Chris Jordan to Michael Bracewell — 1 Run",
+          "textHi": "11.1: Chris Jordan से Michael Bracewell — 1 Run"
         },
         {
-          "over": "17.4",
-          "runs": 3,
-          "event": "3",
-          "textEn": "17.4: Mustafizur Rahman to Joel Davies — 3 Runs",
-          "textHi": "17.4: Mustafizur Rahman से Joel Davies — 3 Runs"
+          "over": "10.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "10.6: Ben Dwarshuis to Michael Bracewell — 1 Run",
+          "textHi": "10.6: Ben Dwarshuis से Michael Bracewell — 1 Run"
         }
       ],
       "poll": {
@@ -276,8 +276,8 @@
         "team2Votes": 0
       },
       "winProb": {
-        "team1": 50,
-        "team2": 50
+        "team1": 35.9,
+        "team2": 64.1
       },
       "chaseOversLimit": 20,
       "venueHi": "Melbourne Cricket Ground",
@@ -299,10 +299,10 @@
       ],
       "wormTeam2": [
         0,
-        0
+        122
       ],
       "manhattanTeam2": [
-        0
+        122
       ],
       "wagonZones": []
     },
@@ -469,7 +469,7 @@
       "titleHi": "Brisbane Heat vs Hobart Hurricanes, 20th Match (BBL) — लाइव स्कोर",
       "venue": "The Gabba",
       "startingAt": "2027-01-01T08:15:00.000000Z",
-      "tossEn": "",
+      "tossEn": "Elected to bowling",
       "statusNoteEn": "NS",
       "statusNoteHi": "NS",
       "innings": 0,
@@ -508,7 +508,7 @@
       "venueHi": "The Gabba",
       "pitchEn": "Big Bash League match center powered by real-time API sync.",
       "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "टॉस अपडेट",
+      "tossHi": "Elected to bowling",
       "partnership": {
         "runs": 0,
         "balls": 0,
@@ -1246,6 +1246,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Melbourne Renegades v Sydney Sixers - Big Bash scorecard",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243266?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 00:00:00 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Dropped spinner Lyon in Australia plans for India",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
       "pubDate": "Thu, 31 Dec 2026 10:29:16 GMT"
@@ -1263,22 +1269,16 @@
       "pubDate": "Thu, 31 Dec 2026 00:00:00 GMT"
     },
     {
-      "source": "BBC Sport",
-      "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Tue, 29 Dec 2026 19:13:29 GMT"
+      "source": "NDTV Sports",
+      "title": "Mitchell Starc Makes ODI Retirement Plans Clear, Says This On Tests",
+      "link": "https://sports.ndtv.com/cricket/mitchell-starc-to-retire-from-white-ball-cricket-australia-pacer-makes-clear-plan-12537294#publisher=newsstand",
+      "pubDate": "Fri, 01 Jan 2027 12:10:08 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Amid Retirement Rumours, Steve Smith Makes Big India Test Tour Wish",
-      "link": "https://sports.ndtv.com/cricket/amid-retirement-rumours-steve-smith-makes-big-india-test-tour-wish-12537332#publisher=newsstand",
-      "pubDate": "Fri, 01 Jan 2027 11:44:49 +0530"
-    },
-    {
-      "source": "NDTV Sports",
-      "title": "Who Are Dennis Schroder's Parents? Inside the Charlotte Hornets Guard's Family and the Home He Wants for His Kids",
-      "link": "https://sports.ndtv.com/us/nba/who-are-dennis-schroders-parents-inside-the-charlotte-hornets-guards-family-and-the-home-he-wants-for-his-kids-12537411#publisher=newsstand",
-      "pubDate": "Fri, 01 Jan 2027 11:42:25 +0530"
+      "title": "Rohit Sharma On Verge Of 2 Massive Achievements, Can Accomplish Them In Zimbabwe ODI Series",
+      "link": "https://sports.ndtv.com/cricket/rohit-sharma-on-verge-of-2-massive-achievements-can-accomplish-them-in-zimbabwe-odi-series-12534870#publisher=newsstand",
+      "pubDate": "Fri, 01 Jan 2027 11:57:43 +0530"
     }
   ]
 }
