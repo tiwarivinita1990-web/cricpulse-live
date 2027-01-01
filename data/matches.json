@@ -113,15 +113,15 @@
       "statusNoteHi": "1st Innings",
       "innings": 1,
       "target": 0,
-      "crr": 9.6,
+      "crr": 7.87,
       "rrr": 0.0,
       "team1": {
         "code": "HH",
         "name": "Hobart Hurricanes",
         "nameHi": "Hobart Hurricanes",
-        "runs": 24,
-        "wickets": 1,
-        "overs": 2.5,
+        "runs": 118,
+        "wickets": 5,
+        "overs": 15.0,
         "color": "#F59E0B"
       },
       "team2": {
@@ -135,140 +135,140 @@
       },
       "recentBalls": [
         "0",
+        "1",
+        "2",
+        "1",
         "4",
-        "0",
-        "W",
-        "0",
-        "5",
-        "3",
-        "4"
+        "6",
+        "1",
+        "W"
       ],
       "commentary": [
         {
-          "over": "2.5",
-          "runs": 4,
-          "event": "4",
-          "textEn": "2.5: Callum Vidler to Will Prestwidge — FOUR",
-          "textHi": "2.5: Callum Vidler से Will Prestwidge — FOUR"
-        },
-        {
-          "over": "2.4",
-          "runs": 3,
-          "event": "3",
-          "textEn": "2.4: Callum Vidler to Beau Webster — 3 Runs",
-          "textHi": "2.4: Callum Vidler से Beau Webster — 3 Runs"
-        },
-        {
-          "over": "2.4",
-          "runs": 5,
-          "event": "5",
-          "textEn": "2.4: Callum Vidler to Beau Webster — 5 Wides",
-          "textHi": "2.4: Callum Vidler से Beau Webster — 5 Wides"
-        },
-        {
-          "over": "2.3",
-          "runs": 0,
-          "event": "0",
-          "textEn": "2.3: Callum Vidler to Beau Webster — No Run",
-          "textHi": "2.3: Callum Vidler से Beau Webster — No Run"
-        },
-        {
-          "over": "2.2",
+          "over": "14.6",
           "runs": 0,
           "event": "W",
-          "textEn": "2.2: Callum Vidler to Shai Hope — Catch Out",
-          "textHi": "2.2: Callum Vidler से Shai Hope — Catch Out"
+          "textEn": "14.6: Callum Vidler to Tim David — Catch Out",
+          "textHi": "14.6: Callum Vidler से Tim David — Catch Out"
         },
         {
-          "over": "2.1",
-          "runs": 0,
-          "event": "0",
-          "textEn": "2.1: Callum Vidler to Shai Hope — No Run",
-          "textHi": "2.1: Callum Vidler से Shai Hope — No Run"
+          "over": "14.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "14.6: Callum Vidler to Tim David — 1 Wide",
+          "textHi": "14.6: Callum Vidler से Tim David — 1 Wide"
         },
         {
-          "over": "1.6",
+          "over": "14.5",
+          "runs": 6,
+          "event": "6",
+          "textEn": "14.5: Callum Vidler to Tim David — SIX",
+          "textHi": "14.5: Callum Vidler से Tim David — SIX"
+        },
+        {
+          "over": "14.4",
           "runs": 4,
           "event": "4",
-          "textEn": "1.6: Spencer Johnson to Will Prestwidge — FOUR",
-          "textHi": "1.6: Spencer Johnson से Will Prestwidge — FOUR"
+          "textEn": "14.4: Callum Vidler to Tim David — FOUR",
+          "textHi": "14.4: Callum Vidler से Tim David — FOUR"
         },
         {
-          "over": "1.5",
-          "runs": 0,
-          "event": "0",
-          "textEn": "1.5: Spencer Johnson to Will Prestwidge — No Run",
-          "textHi": "1.5: Spencer Johnson से Will Prestwidge — No Run"
-        },
-        {
-          "over": "1.4",
-          "runs": 0,
-          "event": "0",
-          "textEn": "1.4: Spencer Johnson to Will Prestwidge — No Run",
-          "textHi": "1.4: Spencer Johnson से Will Prestwidge — No Run"
-        },
-        {
-          "over": "1.3",
+          "over": "14.3",
           "runs": 1,
           "event": "1",
-          "textEn": "1.3: Spencer Johnson to Shai Hope — 1 Run",
-          "textHi": "1.3: Spencer Johnson से Shai Hope — 1 Run"
+          "textEn": "14.3: Callum Vidler to Nikhil Chaudhary — 1 Run",
+          "textHi": "14.3: Callum Vidler से Nikhil Chaudhary — 1 Run"
         },
         {
-          "over": "1.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "1.2: Spencer Johnson to Shai Hope — No Run",
-          "textHi": "1.2: Spencer Johnson से Shai Hope — No Run"
+          "over": "14.3",
+          "runs": 2,
+          "event": "2",
+          "textEn": "14.3: Callum Vidler to Tim David — 2 Wides",
+          "textHi": "14.3: Callum Vidler से Tim David — 2 Wides"
         },
         {
-          "over": "1.1",
+          "over": "14.3",
           "runs": 1,
           "event": "1",
-          "textEn": "1.1: Spencer Johnson to Will Prestwidge — 1 Run",
-          "textHi": "1.1: Spencer Johnson से Will Prestwidge — 1 Run"
+          "textEn": "14.3: Callum Vidler to Tim David — 1 Wide",
+          "textHi": "14.3: Callum Vidler से Tim David — 1 Wide"
         },
         {
-          "over": "0.6",
+          "over": "14.2",
+          "runs": 0,
+          "event": "0",
+          "textEn": "14.2: Callum Vidler to Tim David — No Run",
+          "textHi": "14.2: Callum Vidler से Tim David — No Run"
+        },
+        {
+          "over": "14.1",
           "runs": 1,
           "event": "1",
-          "textEn": "0.6: Xavier Bartlett to Will Prestwidge — 1 Run",
-          "textHi": "0.6: Xavier Bartlett से Will Prestwidge — 1 Run"
+          "textEn": "14.1: Callum Vidler to Nikhil Chaudhary — 1 Run",
+          "textHi": "14.1: Callum Vidler से Nikhil Chaudhary — 1 Run"
         },
         {
-          "over": "0.5",
+          "over": "13.6",
+          "runs": 2,
+          "event": "2",
+          "textEn": "13.6: Marnus Labuschagne to Tim David — 2 Runs",
+          "textHi": "13.6: Marnus Labuschagne से Tim David — 2 Runs"
+        },
+        {
+          "over": "13.5",
           "runs": 0,
           "event": "0",
-          "textEn": "0.5: Xavier Bartlett to Will Prestwidge — No Run",
-          "textHi": "0.5: Xavier Bartlett से Will Prestwidge — No Run"
+          "textEn": "13.5: Marnus Labuschagne to Tim David — No Run",
+          "textHi": "13.5: Marnus Labuschagne से Tim David — No Run"
         },
         {
-          "over": "0.4",
+          "over": "13.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "13.4: Marnus Labuschagne to Nikhil Chaudhary — 1 Run",
+          "textHi": "13.4: Marnus Labuschagne से Nikhil Chaudhary — 1 Run"
+        },
+        {
+          "over": "13.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "13.3: Marnus Labuschagne to Tim David — 1 Run",
+          "textHi": "13.3: Marnus Labuschagne से Tim David — 1 Run"
+        },
+        {
+          "over": "13.2",
+          "runs": 1,
+          "event": "1",
+          "textEn": "13.2: Marnus Labuschagne to Nikhil Chaudhary — 1 Run",
+          "textHi": "13.2: Marnus Labuschagne से Nikhil Chaudhary — 1 Run"
+        },
+        {
+          "over": "13.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "13.1: Marnus Labuschagne to Tim David — 1 Run",
+          "textHi": "13.1: Marnus Labuschagne से Tim David — 1 Run"
+        },
+        {
+          "over": "12.6",
           "runs": 0,
           "event": "0",
-          "textEn": "0.4: Xavier Bartlett to Will Prestwidge — No Run",
-          "textHi": "0.4: Xavier Bartlett से Will Prestwidge — No Run"
+          "textEn": "12.6: Callum Vidler to Nikhil Chaudhary — No Run",
+          "textHi": "12.6: Callum Vidler से Nikhil Chaudhary — No Run"
         },
         {
-          "over": "0.3",
+          "over": "12.5",
           "runs": 4,
           "event": "4",
-          "textEn": "0.3: Xavier Bartlett to Will Prestwidge — FOUR",
-          "textHi": "0.3: Xavier Bartlett से Will Prestwidge — FOUR"
+          "textEn": "12.5: Callum Vidler to Nikhil Chaudhary — FOUR",
+          "textHi": "12.5: Callum Vidler से Nikhil Chaudhary — FOUR"
         },
         {
-          "over": "0.2",
+          "over": "12.4",
           "runs": 0,
           "event": "0",
-          "textEn": "0.2: Xavier Bartlett to Will Prestwidge — No Run",
-          "textHi": "0.2: Xavier Bartlett से Will Prestwidge — No Run"
-        },
-        {
-          "over": "0.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "0.1: Xavier Bartlett to Shai Hope — 1 Run",
-          "textHi": "0.1: Xavier Bartlett से Shai Hope — 1 Run"
+          "textEn": "12.4: Callum Vidler to Tim David — 1 Leg Bye",
+          "textHi": "12.4: Callum Vidler से Tim David — 1 Leg Bye"
         }
       ],
       "poll": {
@@ -295,7 +295,7 @@
       "matchups": [],
       "wormTeam1": [
         0,
-        24
+        118
       ],
       "wormTeam2": [
         0,
@@ -1246,7 +1246,7 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Melbourne Renegades v Sydney Sixers - Big Bash scorecard",
+      "title": "Sixers beat Renegades by one run - Big Bash scorecard",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243266?at_medium=RSS&at_campaign=rss",
       "pubDate": "Fri, 01 Jan 2027 00:00:00 GMT"
     },
@@ -1270,15 +1270,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "Dennard Wilson Takes the New York Giants’ Pro Bowl Shutout Personally and Names Three Defenders Who Deserved Better",
-      "link": "https://sports.ndtv.com/us/nfl/dennard-wilson-takes-the-new-york-giants-pro-bowl-shutout-personally-and-names-three-defenders-who-deserved-better-12537791#publisher=newsstand",
-      "pubDate": "Fri, 01 Jan 2027 13:35:55 +0530"
+      "title": "Jeff Hardy And Matt Hardy Celebrate A Career Milestone After TNA Makes A Special Announcement",
+      "link": "https://sports.ndtv.com/us/wwe/jeff-hardy-and-matt-hardy-celebrate-a-career-milestone-after-tna-makes-a-special-announcement-12537885#publisher=newsstand",
+      "pubDate": "Fri, 01 Jan 2027 14:12:57 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Gautam Gambhir's Message For 2027 Is All About \"Dream And Love\"",
-      "link": "https://sports.ndtv.com/cricket/head-coach-gambhir-bcci-extend-new-year-greetings-wish-fans-a-happy-2027-12537347#publisher=newsstand",
-      "pubDate": "Fri, 01 Jan 2027 13:35:45 +0530"
+      "title": "R Ashwin's 'Cricketer Of The Year' Pick For 2026 Has A Gautam Gambhir Factor",
+      "link": "https://sports.ndtv.com/cricket/r-ashwins-cricketer-of-the-year-pick-for-2026-has-a-gautam-gambhir-factor-12537857#publisher=newsstand",
+      "pubDate": "Fri, 01 Jan 2027 14:02:25 +0530"
     }
   ]
 }
