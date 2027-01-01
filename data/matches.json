@@ -1074,6 +1074,12 @@
   "rssNews": [
     {
       "source": "ESPNcricinfo",
+      "title": "Kanitkar has 'total faith' in Iyer's ability against the short ball",
+      "link": "https://www.cricinfo.com/ci/content/story/1570036.html?ex_cid=OTC-RSS",
+      "pubDate": "Fri, 01 Jan 2027 16:33:13 GMT"
+    },
+    {
+      "source": "ESPNcricinfo",
       "title": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
       "link": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
       "pubDate": "Thu, 31 Dec 2026 14:39:52 GMT"
@@ -1095,12 +1101,6 @@
       "title": "BCCI appoints Ben Langley as CoE head of sports science and medicine",
       "link": "https://www.cricinfo.com/ci/content/story/1568687.html?ex_cid=OTC-RSS",
       "pubDate": "Mon, 28 Dec 2026 17:15:52 GMT"
-    },
-    {
-      "source": "ESPNcricinfo",
-      "title": "Sooryavanshi pips Shanaka as India survive sixer shower and whitewash Sri Lanka",
-      "link": "https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS",
-      "pubDate": "Mon, 28 Dec 2026 03:33:37 GMT"
     },
     {
       "source": "BBC Sport",
@@ -1134,15 +1134,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "Mavericks Send Clear Message To Teams Asking About Kyrie Irving",
-      "link": "https://sports.ndtv.com/us/nba/mavericks-send-clear-message-to-teams-asking-about-kyrie-irving-12539529#publisher=newsstand",
-      "pubDate": "Fri, 01 Jan 2027 21:38:48 +0530"
+      "title": "Shai Gilgeous-Alexander Scores 40 Again As Thunder Hold Off Heat",
+      "link": "https://sports.ndtv.com/us/nba/shai-gilgeous-alexander-scores-40-again-as-thunder-hold-off-heat-12539710#publisher=newsstand",
+      "pubDate": "Fri, 01 Jan 2027 22:27:34 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Stephen Curry And Ayesha Curry Reflected On The Secret Behind Their Lasting Love",
-      "link": "https://sports.ndtv.com/us/nba/stephen-curry-and-ayesha-curry-reflected-on-the-secret-behind-their-lasting-love-12539501#publisher=newsstand",
-      "pubDate": "Fri, 01 Jan 2027 21:37:24 +0530"
+      "title": "Pavan Rathnayake Replaces Kusal Mendis As Sri Lanka T20I Captain For New Zealand Tour",
+      "link": "https://sports.ndtv.com/cricket/pavan-rathnayake-replaces-kusal-mendis-as-sri-lanka-t20i-captain-for-new-zealand-tour-12539467#publisher=newsstand",
+      "pubDate": "Fri, 01 Jan 2027 22:01:28 +0530"
     }
   ]
 }
