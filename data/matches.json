@@ -113,8 +113,8 @@
       "statusNoteHi": "Target 156 runs",
       "innings": 2,
       "target": 156,
-      "crr": 9.09,
-      "rrr": 7.7,
+      "crr": 8.54,
+      "rrr": 6.19,
       "team1": {
         "code": "HH",
         "name": "Hobart Hurricanes",
@@ -128,147 +128,147 @@
         "code": "BH",
         "name": "Brisbane Heat",
         "nameHi": "Brisbane Heat",
-        "runs": 20,
-        "wickets": 0,
-        "overs": 2.2,
+        "runs": 123,
+        "wickets": 1,
+        "overs": 14.4,
         "color": "#10B981"
       },
       "recentBalls": [
-        "4",
+        "1",
+        "2",
+        "1",
+        "1",
+        "1",
         "6",
-        "0",
-        "0",
-        "0",
         "1",
-        "1",
-        "2"
+        "1"
       ],
       "commentary": [
         {
-          "over": "2.2",
-          "runs": 2,
-          "event": "2",
-          "textEn": "2.2: Nathan Ellis to Usman Khawaja — 2 Runs",
-          "textHi": "2.2: Nathan Ellis से Usman Khawaja — 2 Runs"
-        },
-        {
-          "over": "2.2",
+          "over": "14.4",
           "runs": 1,
           "event": "1",
-          "textEn": "2.2: Nathan Ellis to Usman Khawaja — 1 Wide",
-          "textHi": "2.2: Nathan Ellis से Usman Khawaja — 1 Wide"
+          "textEn": "14.4: Billy Stanlake to Hugh Weibgen — 1 Run",
+          "textHi": "14.4: Billy Stanlake से Hugh Weibgen — 1 Run"
         },
         {
-          "over": "2.1",
+          "over": "14.3",
           "runs": 1,
           "event": "1",
-          "textEn": "2.1: Nathan Ellis to Hugh Weibgen — 1 Run",
-          "textHi": "2.1: Nathan Ellis से Hugh Weibgen — 1 Run"
+          "textEn": "14.3: Billy Stanlake to Tim Robinson — 1 Run",
+          "textHi": "14.3: Billy Stanlake से Tim Robinson — 1 Run"
         },
         {
-          "over": "1.6",
-          "runs": 0,
-          "event": "0",
-          "textEn": "1.6: Billy Stanlake to Usman Khawaja — No Run",
-          "textHi": "1.6: Billy Stanlake से Usman Khawaja — No Run"
-        },
-        {
-          "over": "1.5",
-          "runs": 0,
-          "event": "0",
-          "textEn": "1.5: Billy Stanlake to Usman Khawaja — No Run",
-          "textHi": "1.5: Billy Stanlake से Usman Khawaja — No Run"
-        },
-        {
-          "over": "1.4",
-          "runs": 0,
-          "event": "0",
-          "textEn": "1.4: Billy Stanlake to Usman Khawaja — No Run",
-          "textHi": "1.4: Billy Stanlake से Usman Khawaja — No Run"
-        },
-        {
-          "over": "1.3",
+          "over": "14.2",
           "runs": 6,
           "event": "6",
-          "textEn": "1.3: Billy Stanlake to Usman Khawaja — SIX",
-          "textHi": "1.3: Billy Stanlake से Usman Khawaja — SIX"
+          "textEn": "14.2: Billy Stanlake to Tim Robinson — SIX",
+          "textHi": "14.2: Billy Stanlake से Tim Robinson — SIX"
         },
         {
-          "over": "1.2",
-          "runs": 4,
-          "event": "4",
-          "textEn": "1.2: Billy Stanlake to Usman Khawaja — FOUR",
-          "textHi": "1.2: Billy Stanlake से Usman Khawaja — FOUR"
-        },
-        {
-          "over": "1.1",
+          "over": "14.1",
           "runs": 1,
           "event": "1",
-          "textEn": "1.1: Billy Stanlake to Hugh Weibgen — 1 Run",
-          "textHi": "1.1: Billy Stanlake से Hugh Weibgen — 1 Run"
+          "textEn": "14.1: Billy Stanlake to Hugh Weibgen — 1 Run",
+          "textHi": "14.1: Billy Stanlake से Hugh Weibgen — 1 Run"
         },
         {
-          "over": "0.6",
-          "runs": 0,
-          "event": "0",
-          "textEn": "0.6: Will Prestwidge to Usman Khawaja — No Run",
-          "textHi": "0.6: Will Prestwidge से Usman Khawaja — No Run"
-        },
-        {
-          "over": "0.5",
-          "runs": 0,
-          "event": "0",
-          "textEn": "0.5: Will Prestwidge to Usman Khawaja — No Run",
-          "textHi": "0.5: Will Prestwidge से Usman Khawaja — No Run"
-        },
-        {
-          "over": "0.4",
-          "runs": 4,
-          "event": "4",
-          "textEn": "0.4: Will Prestwidge to Usman Khawaja — FOUR",
-          "textHi": "0.4: Will Prestwidge से Usman Khawaja — FOUR"
-        },
-        {
-          "over": "0.3",
-          "runs": 0,
-          "event": "0",
-          "textEn": "0.3: Will Prestwidge to Usman Khawaja — No Run",
-          "textHi": "0.3: Will Prestwidge से Usman Khawaja — No Run"
-        },
-        {
-          "over": "0.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "0.2: Will Prestwidge to Usman Khawaja — No Run",
-          "textHi": "0.2: Will Prestwidge से Usman Khawaja — No Run"
-        },
-        {
-          "over": "0.1",
+          "over": "13.6",
           "runs": 1,
           "event": "1",
-          "textEn": "0.1: Will Prestwidge to Hugh Weibgen — 1 Run",
-          "textHi": "0.1: Will Prestwidge से Hugh Weibgen — 1 Run"
+          "textEn": "13.6: Beau Webster to Hugh Weibgen — 1 Run",
+          "textHi": "13.6: Beau Webster से Hugh Weibgen — 1 Run"
         },
         {
-          "over": "19.6",
+          "over": "13.5",
+          "runs": 1,
+          "event": "1",
+          "textEn": "13.5: Beau Webster to Tim Robinson — 1 Run",
+          "textHi": "13.5: Beau Webster से Tim Robinson — 1 Run"
+        },
+        {
+          "over": "13.4",
           "runs": 2,
           "event": "2",
-          "textEn": "19.6: Xavier Bartlett to Rishad Hossain — 2 Runs",
-          "textHi": "19.6: Xavier Bartlett से Rishad Hossain — 2 Runs"
+          "textEn": "13.4: Beau Webster to Tim Robinson — 2 Runs",
+          "textHi": "13.4: Beau Webster से Tim Robinson — 2 Runs"
         },
         {
-          "over": "19.5",
-          "runs": 2,
-          "event": "2",
-          "textEn": "19.5: Xavier Bartlett to Rishad Hossain — 2 Runs",
-          "textHi": "19.5: Xavier Bartlett से Rishad Hossain — 2 Runs"
+          "over": "13.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "13.4: Beau Webster to Tim Robinson — 1 Wide",
+          "textHi": "13.4: Beau Webster से Tim Robinson — 1 Wide"
         },
         {
-          "over": "19.4",
+          "over": "13.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "13.3: Beau Webster to Hugh Weibgen — 1 Run",
+          "textHi": "13.3: Beau Webster से Hugh Weibgen — 1 Run"
+        },
+        {
+          "over": "13.2",
+          "runs": 1,
+          "event": "1",
+          "textEn": "13.2: Beau Webster to Tim Robinson — 1 Run",
+          "textHi": "13.2: Beau Webster से Tim Robinson — 1 Run"
+        },
+        {
+          "over": "13.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "13.1: Beau Webster to Hugh Weibgen — 1 Run",
+          "textHi": "13.1: Beau Webster से Hugh Weibgen — 1 Run"
+        },
+        {
+          "over": "12.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "12.6: Nathan Ellis to Hugh Weibgen — 1 Run",
+          "textHi": "12.6: Nathan Ellis से Hugh Weibgen — 1 Run"
+        },
+        {
+          "over": "12.5",
+          "runs": 4,
+          "event": "4",
+          "textEn": "12.5: Nathan Ellis to Hugh Weibgen — FOUR",
+          "textHi": "12.5: Nathan Ellis से Hugh Weibgen — FOUR"
+        },
+        {
+          "over": "12.4",
+          "runs": 4,
+          "event": "4",
+          "textEn": "12.4: Nathan Ellis to Hugh Weibgen — FOUR",
+          "textHi": "12.4: Nathan Ellis से Hugh Weibgen — FOUR"
+        },
+        {
+          "over": "12.3",
+          "runs": 4,
+          "event": "4",
+          "textEn": "12.3: Nathan Ellis to Hugh Weibgen — FOUR",
+          "textHi": "12.3: Nathan Ellis से Hugh Weibgen — FOUR"
+        },
+        {
+          "over": "12.2",
           "runs": 0,
-          "event": "W",
-          "textEn": "19.4: Xavier Bartlett to Nick Hobson — Catch Out",
-          "textHi": "19.4: Xavier Bartlett से Nick Hobson — Catch Out"
+          "event": "0",
+          "textEn": "12.2: Nathan Ellis to Hugh Weibgen — No Run",
+          "textHi": "12.2: Nathan Ellis से Hugh Weibgen — No Run"
+        },
+        {
+          "over": "12.1",
+          "runs": 4,
+          "event": "4",
+          "textEn": "12.1: Nathan Ellis to Hugh Weibgen — FOUR",
+          "textHi": "12.1: Nathan Ellis से Hugh Weibgen — FOUR"
+        },
+        {
+          "over": "11.6",
+          "runs": 0,
+          "event": "0",
+          "textEn": "11.6: Adam Zampa to Tim Robinson — No Run",
+          "textHi": "11.6: Adam Zampa से Tim Robinson — No Run"
         }
       ],
       "poll": {
@@ -276,8 +276,8 @@
         "team2Votes": 0
       },
       "winProb": {
-        "team1": 30.1,
-        "team2": 69.9
+        "team1": 9.0,
+        "team2": 91.0
       },
       "chaseOversLimit": 20,
       "venueHi": "The Gabba",
@@ -299,10 +299,10 @@
       ],
       "wormTeam2": [
         0,
-        20
+        123
       ],
       "manhattanTeam2": [
-        20
+        123
       ],
       "wagonZones": []
     },
@@ -1270,15 +1270,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "NFL Power Rankings: Can Jameis Winston Turn New York Giants' Unexpected Opportunity Into NFC East Title?",
-      "link": "https://sports.ndtv.com/us/nfl/nfl-power-rankings-can-jameis-winston-turn-new-york-giants-unexpected-opportunity-into-nfc-east-title-12538168#publisher=newsstand",
-      "pubDate": "Fri, 01 Jan 2027 15:32:28 +0530"
+      "title": "\"He’s a Person You Want to Go to War With\": Eric Bieniemy Makes Emotional Confession About Patrick Mahomes",
+      "link": "https://sports.ndtv.com/us/nfl/he-s-a-person-you-want-to-go-to-war-with-eric-bieniemy-makes-emotional-confession-about-patrick-mahomes-12538289#publisher=newsstand",
+      "pubDate": "Fri, 01 Jan 2027 16:13:33 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "WWE Ready To Make \"Very Best Effort\" To Re-Sign Bayley Amid Strong AEW Interest",
-      "link": "https://sports.ndtv.com/us/wwe/wwe-ready-to-make-very-best-effort-to-re-sign-bayley-amid-strong-aew-interest-12538176#publisher=newsstand",
-      "pubDate": "Fri, 01 Jan 2027 15:31:56 +0530"
+      "title": "WWE Reportedly Discussing Bringing Back Two Legends From Rey Mysterio’s Past For His 2027 Retirement Tour",
+      "link": "https://sports.ndtv.com/us/wwe/wwe-reportedly-discussing-bringing-back-two-legends-from-rey-mysterio-s-past-for-his-2027-retirement-tour-12538294#publisher=newsstand",
+      "pubDate": "Fri, 01 Jan 2027 16:12:21 +0530"
     }
   ]
 }
