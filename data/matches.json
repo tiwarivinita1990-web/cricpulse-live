@@ -96,6 +96,217 @@
   ],
   "matches": [
     {
+      "slug": "mr-vs-ss-19th-match-sm70815",
+      "provider": "SPORTMONKS",
+      "providerId": 70815,
+      "seriesSlug": "bbl",
+      "seriesName": "Big Bash League",
+      "format": "T20",
+      "oversLimit": 20,
+      "status": "LIVE",
+      "titleEn": "Melbourne Renegades vs Sydney Sixers, 19th Match (BBL)",
+      "titleHi": "Melbourne Renegades vs Sydney Sixers, 19th Match (BBL) — लाइव स्कोर",
+      "venue": "Melbourne Cricket Ground",
+      "startingAt": "2027-01-01T05:00:00.000000Z",
+      "tossEn": "Elected to batting",
+      "statusNoteEn": "1st Innings",
+      "statusNoteHi": "1st Innings",
+      "innings": 1,
+      "target": 0,
+      "crr": 7.86,
+      "rrr": 0.0,
+      "team1": {
+        "code": "SS",
+        "name": "Sydney Sixers",
+        "nameHi": "Sydney Sixers",
+        "runs": 66,
+        "wickets": 2,
+        "overs": 8.4,
+        "color": "#F59E0B"
+      },
+      "team2": {
+        "code": "MR",
+        "name": "Melbourne Renegades",
+        "nameHi": "Melbourne Renegades",
+        "runs": 0,
+        "wickets": 0,
+        "overs": 0.0,
+        "color": "#10B981"
+      },
+      "recentBalls": [
+        "1",
+        "0",
+        "6",
+        "1",
+        "1",
+        "1",
+        "6",
+        "4"
+      ],
+      "commentary": [
+        {
+          "over": "8.4",
+          "runs": 4,
+          "event": "4",
+          "textEn": "8.4: Michael Bracewell to Lachlan Shaw — FOUR",
+          "textHi": "8.4: Michael Bracewell से Lachlan Shaw — FOUR"
+        },
+        {
+          "over": "8.3",
+          "runs": 6,
+          "event": "6",
+          "textEn": "8.3: Michael Bracewell to Lachlan Shaw — SIX",
+          "textHi": "8.3: Michael Bracewell से Lachlan Shaw — SIX"
+        },
+        {
+          "over": "8.2",
+          "runs": 1,
+          "event": "1",
+          "textEn": "8.2: Michael Bracewell to Josh Philippe — 1 Run",
+          "textHi": "8.2: Michael Bracewell से Josh Philippe — 1 Run"
+        },
+        {
+          "over": "8.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "8.1: Michael Bracewell to Lachlan Shaw — 1 Run",
+          "textHi": "8.1: Michael Bracewell से Lachlan Shaw — 1 Run"
+        },
+        {
+          "over": "7.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "7.6: Benjamin Manenti to Lachlan Shaw — 1 Run",
+          "textHi": "7.6: Benjamin Manenti से Lachlan Shaw — 1 Run"
+        },
+        {
+          "over": "7.5",
+          "runs": 6,
+          "event": "6",
+          "textEn": "7.5: Benjamin Manenti to Lachlan Shaw — SIX",
+          "textHi": "7.5: Benjamin Manenti से Lachlan Shaw — SIX"
+        },
+        {
+          "over": "7.4",
+          "runs": 0,
+          "event": "0",
+          "textEn": "7.4: Benjamin Manenti to Lachlan Shaw — No Run",
+          "textHi": "7.4: Benjamin Manenti से Lachlan Shaw — No Run"
+        },
+        {
+          "over": "7.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "7.3: Benjamin Manenti to Josh Philippe — 1 Run",
+          "textHi": "7.3: Benjamin Manenti से Josh Philippe — 1 Run"
+        },
+        {
+          "over": "7.2",
+          "runs": 1,
+          "event": "1",
+          "textEn": "7.2: Benjamin Manenti to Lachlan Shaw — 1 Run",
+          "textHi": "7.2: Benjamin Manenti से Lachlan Shaw — 1 Run"
+        },
+        {
+          "over": "7.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "7.1: Benjamin Manenti to Josh Philippe — 1 Run",
+          "textHi": "7.1: Benjamin Manenti से Josh Philippe — 1 Run"
+        },
+        {
+          "over": "6.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "6.6: Matt Hennig to Josh Philippe — 1 Run",
+          "textHi": "6.6: Matt Hennig से Josh Philippe — 1 Run"
+        },
+        {
+          "over": "6.5",
+          "runs": 1,
+          "event": "1",
+          "textEn": "6.5: Matt Hennig to Lachlan Shaw — 1 Run",
+          "textHi": "6.5: Matt Hennig से Lachlan Shaw — 1 Run"
+        },
+        {
+          "over": "6.4",
+          "runs": 3,
+          "event": "3",
+          "textEn": "6.4: Matt Hennig to Josh Philippe — 3 Runs",
+          "textHi": "6.4: Matt Hennig से Josh Philippe — 3 Runs"
+        },
+        {
+          "over": "6.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "6.3: Matt Hennig to Lachlan Shaw — 1 Run",
+          "textHi": "6.3: Matt Hennig से Lachlan Shaw — 1 Run"
+        },
+        {
+          "over": "6.2",
+          "runs": 0,
+          "event": "0",
+          "textEn": "6.2: Matt Hennig to Lachlan Shaw — No Run",
+          "textHi": "6.2: Matt Hennig से Lachlan Shaw — No Run"
+        },
+        {
+          "over": "6.1",
+          "runs": 2,
+          "event": "2",
+          "textEn": "6.1: Matt Hennig to Lachlan Shaw — 2 Runs",
+          "textHi": "6.1: Matt Hennig से Lachlan Shaw — 2 Runs"
+        },
+        {
+          "over": "5.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.6: Will Sutherland to Lachlan Shaw — 1 Run",
+          "textHi": "5.6: Will Sutherland से Lachlan Shaw — 1 Run"
+        },
+        {
+          "over": "5.5",
+          "runs": 1,
+          "event": "1",
+          "textEn": "5.5: Will Sutherland to Josh Philippe — 1 Run",
+          "textHi": "5.5: Will Sutherland से Josh Philippe — 1 Run"
+        }
+      ],
+      "poll": {
+        "team1Votes": 0,
+        "team2Votes": 0
+      },
+      "winProb": {
+        "team1": 50,
+        "team2": 50
+      },
+      "chaseOversLimit": 20,
+      "venueHi": "Melbourne Cricket Ground",
+      "pitchEn": "Big Bash League match center powered by real-time API sync.",
+      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
+      "tossHi": "Elected to batting",
+      "partnership": {
+        "runs": 0,
+        "balls": 0,
+        "batters": "MR innings"
+      },
+      "batsmen": [],
+      "dismissedBatters": [],
+      "bowlers": [],
+      "matchups": [],
+      "wormTeam1": [
+        0,
+        66
+      ],
+      "wormTeam2": [
+        0,
+        0
+      ],
+      "manhattanTeam2": [
+        0
+      ],
+      "wagonZones": []
+    },
+    {
       "slug": "ps-vs-syt-17th-match-sm70813",
       "provider": "SPORTMONKS",
       "providerId": 70813,
@@ -242,81 +453,6 @@
       ],
       "manhattanTeam2": [
         103
-      ],
-      "wagonZones": []
-    },
-    {
-      "slug": "mr-vs-ss-19th-match-sm70815",
-      "provider": "SPORTMONKS",
-      "providerId": 70815,
-      "seriesSlug": "bbl",
-      "seriesName": "Big Bash League",
-      "format": "T20",
-      "oversLimit": 20,
-      "status": "LIVE",
-      "titleEn": "Melbourne Renegades vs Sydney Sixers, 19th Match (BBL)",
-      "titleHi": "Melbourne Renegades vs Sydney Sixers, 19th Match (BBL) — लाइव स्कोर",
-      "venue": "Melbourne Cricket Ground",
-      "startingAt": "2027-01-01T05:00:00.000000Z",
-      "tossEn": "Elected to batting",
-      "statusNoteEn": "NS",
-      "statusNoteHi": "NS",
-      "innings": 0,
-      "target": 0,
-      "crr": 0.0,
-      "rrr": 0.0,
-      "team1": {
-        "code": "MR",
-        "name": "Melbourne Renegades",
-        "nameHi": "Melbourne Renegades",
-        "runs": 0,
-        "wickets": 0,
-        "overs": 0.0,
-        "color": "#F59E0B"
-      },
-      "team2": {
-        "code": "SS",
-        "name": "Sydney Sixers",
-        "nameHi": "Sydney Sixers",
-        "runs": 0,
-        "wickets": 0,
-        "overs": 0.0,
-        "color": "#10B981"
-      },
-      "recentBalls": [],
-      "commentary": [],
-      "poll": {
-        "team1Votes": 0,
-        "team2Votes": 0
-      },
-      "winProb": {
-        "team1": 50,
-        "team2": 50
-      },
-      "chaseOversLimit": 20,
-      "venueHi": "Melbourne Cricket Ground",
-      "pitchEn": "Big Bash League match center powered by real-time API sync.",
-      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "Elected to batting",
-      "partnership": {
-        "runs": 0,
-        "balls": 0,
-        "batters": "SS innings"
-      },
-      "batsmen": [],
-      "dismissedBatters": [],
-      "bowlers": [],
-      "matchups": [],
-      "wormTeam1": [
-        0,
-        0
-      ],
-      "wormTeam2": [
-        0,
-        0
-      ],
-      "manhattanTeam2": [
-        0
       ],
       "wagonZones": []
     },
