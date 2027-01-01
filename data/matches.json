@@ -96,217 +96,6 @@
   ],
   "matches": [
     {
-      "slug": "bh-vs-hh-20th-match-sm70816",
-      "provider": "SPORTMONKS",
-      "providerId": 70816,
-      "seriesSlug": "bbl",
-      "seriesName": "Big Bash League",
-      "format": "T20",
-      "oversLimit": 20,
-      "status": "LIVE",
-      "titleEn": "Brisbane Heat vs Hobart Hurricanes, 20th Match (BBL)",
-      "titleHi": "Brisbane Heat vs Hobart Hurricanes, 20th Match (BBL) — लाइव स्कोर",
-      "venue": "The Gabba",
-      "startingAt": "2027-01-01T08:15:00.000000Z",
-      "tossEn": "Elected to bowling",
-      "statusNoteEn": "Target 156 runs",
-      "statusNoteHi": "Target 156 runs",
-      "innings": 2,
-      "target": 156,
-      "crr": 8.54,
-      "rrr": 6.19,
-      "team1": {
-        "code": "HH",
-        "name": "Hobart Hurricanes",
-        "nameHi": "Hobart Hurricanes",
-        "runs": 155,
-        "wickets": 7,
-        "overs": 20.0,
-        "color": "#F59E0B"
-      },
-      "team2": {
-        "code": "BH",
-        "name": "Brisbane Heat",
-        "nameHi": "Brisbane Heat",
-        "runs": 123,
-        "wickets": 1,
-        "overs": 14.4,
-        "color": "#10B981"
-      },
-      "recentBalls": [
-        "1",
-        "2",
-        "1",
-        "1",
-        "1",
-        "6",
-        "1",
-        "1"
-      ],
-      "commentary": [
-        {
-          "over": "14.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "14.4: Billy Stanlake to Hugh Weibgen — 1 Run",
-          "textHi": "14.4: Billy Stanlake से Hugh Weibgen — 1 Run"
-        },
-        {
-          "over": "14.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "14.3: Billy Stanlake to Tim Robinson — 1 Run",
-          "textHi": "14.3: Billy Stanlake से Tim Robinson — 1 Run"
-        },
-        {
-          "over": "14.2",
-          "runs": 6,
-          "event": "6",
-          "textEn": "14.2: Billy Stanlake to Tim Robinson — SIX",
-          "textHi": "14.2: Billy Stanlake से Tim Robinson — SIX"
-        },
-        {
-          "over": "14.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "14.1: Billy Stanlake to Hugh Weibgen — 1 Run",
-          "textHi": "14.1: Billy Stanlake से Hugh Weibgen — 1 Run"
-        },
-        {
-          "over": "13.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "13.6: Beau Webster to Hugh Weibgen — 1 Run",
-          "textHi": "13.6: Beau Webster से Hugh Weibgen — 1 Run"
-        },
-        {
-          "over": "13.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "13.5: Beau Webster to Tim Robinson — 1 Run",
-          "textHi": "13.5: Beau Webster से Tim Robinson — 1 Run"
-        },
-        {
-          "over": "13.4",
-          "runs": 2,
-          "event": "2",
-          "textEn": "13.4: Beau Webster to Tim Robinson — 2 Runs",
-          "textHi": "13.4: Beau Webster से Tim Robinson — 2 Runs"
-        },
-        {
-          "over": "13.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "13.4: Beau Webster to Tim Robinson — 1 Wide",
-          "textHi": "13.4: Beau Webster से Tim Robinson — 1 Wide"
-        },
-        {
-          "over": "13.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "13.3: Beau Webster to Hugh Weibgen — 1 Run",
-          "textHi": "13.3: Beau Webster से Hugh Weibgen — 1 Run"
-        },
-        {
-          "over": "13.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "13.2: Beau Webster to Tim Robinson — 1 Run",
-          "textHi": "13.2: Beau Webster से Tim Robinson — 1 Run"
-        },
-        {
-          "over": "13.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "13.1: Beau Webster to Hugh Weibgen — 1 Run",
-          "textHi": "13.1: Beau Webster से Hugh Weibgen — 1 Run"
-        },
-        {
-          "over": "12.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "12.6: Nathan Ellis to Hugh Weibgen — 1 Run",
-          "textHi": "12.6: Nathan Ellis से Hugh Weibgen — 1 Run"
-        },
-        {
-          "over": "12.5",
-          "runs": 4,
-          "event": "4",
-          "textEn": "12.5: Nathan Ellis to Hugh Weibgen — FOUR",
-          "textHi": "12.5: Nathan Ellis से Hugh Weibgen — FOUR"
-        },
-        {
-          "over": "12.4",
-          "runs": 4,
-          "event": "4",
-          "textEn": "12.4: Nathan Ellis to Hugh Weibgen — FOUR",
-          "textHi": "12.4: Nathan Ellis से Hugh Weibgen — FOUR"
-        },
-        {
-          "over": "12.3",
-          "runs": 4,
-          "event": "4",
-          "textEn": "12.3: Nathan Ellis to Hugh Weibgen — FOUR",
-          "textHi": "12.3: Nathan Ellis से Hugh Weibgen — FOUR"
-        },
-        {
-          "over": "12.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "12.2: Nathan Ellis to Hugh Weibgen — No Run",
-          "textHi": "12.2: Nathan Ellis से Hugh Weibgen — No Run"
-        },
-        {
-          "over": "12.1",
-          "runs": 4,
-          "event": "4",
-          "textEn": "12.1: Nathan Ellis to Hugh Weibgen — FOUR",
-          "textHi": "12.1: Nathan Ellis से Hugh Weibgen — FOUR"
-        },
-        {
-          "over": "11.6",
-          "runs": 0,
-          "event": "0",
-          "textEn": "11.6: Adam Zampa to Tim Robinson — No Run",
-          "textHi": "11.6: Adam Zampa से Tim Robinson — No Run"
-        }
-      ],
-      "poll": {
-        "team1Votes": 0,
-        "team2Votes": 0
-      },
-      "winProb": {
-        "team1": 9.0,
-        "team2": 91.0
-      },
-      "chaseOversLimit": 20,
-      "venueHi": "The Gabba",
-      "pitchEn": "Big Bash League match center powered by real-time API sync.",
-      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "Elected to bowling",
-      "partnership": {
-        "runs": 0,
-        "balls": 0,
-        "batters": "BH innings"
-      },
-      "batsmen": [],
-      "dismissedBatters": [],
-      "bowlers": [],
-      "matchups": [],
-      "wormTeam1": [
-        0,
-        155
-      ],
-      "wormTeam2": [
-        0,
-        123
-      ],
-      "manhattanTeam2": [
-        123
-      ],
-      "wagonZones": []
-    },
-    {
       "slug": "ps-vs-syt-17th-match-sm70813",
       "provider": "SPORTMONKS",
       "providerId": 70813,
@@ -528,6 +317,81 @@
       ],
       "manhattanTeam2": [
         163
+      ],
+      "wagonZones": []
+    },
+    {
+      "slug": "bh-vs-hh-20th-match-sm70816",
+      "provider": "SPORTMONKS",
+      "providerId": 70816,
+      "seriesSlug": "bbl",
+      "seriesName": "Big Bash League",
+      "format": "T20",
+      "oversLimit": 20,
+      "status": "RESULT",
+      "titleEn": "Brisbane Heat vs Hobart Hurricanes, 20th Match (BBL)",
+      "titleHi": "Brisbane Heat vs Hobart Hurricanes, 20th Match (BBL) — लाइव स्कोर",
+      "venue": "The Gabba",
+      "startingAt": "2027-01-01T08:15:00.000000Z",
+      "tossEn": "Elected to bowling",
+      "statusNoteEn": "Brisbane Heat won by 8 wickets (with 14 balls remaining)",
+      "statusNoteHi": "Brisbane Heat won by 8 wickets (with 14 balls remaining)",
+      "innings": 2,
+      "target": 156,
+      "crr": 9.14,
+      "rrr": 0.0,
+      "team1": {
+        "code": "HH",
+        "name": "Hobart Hurricanes",
+        "nameHi": "Hobart Hurricanes",
+        "runs": 155,
+        "wickets": 7,
+        "overs": 20.0,
+        "color": "#F59E0B"
+      },
+      "team2": {
+        "code": "BH",
+        "name": "Brisbane Heat",
+        "nameHi": "Brisbane Heat",
+        "runs": 159,
+        "wickets": 2,
+        "overs": 17.4,
+        "color": "#10B981"
+      },
+      "recentBalls": [],
+      "commentary": [],
+      "poll": {
+        "team1Votes": 0,
+        "team2Votes": 0
+      },
+      "winProb": {
+        "team1": 0,
+        "team2": 100
+      },
+      "chaseOversLimit": 20,
+      "venueHi": "The Gabba",
+      "pitchEn": "Big Bash League match center powered by real-time API sync.",
+      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
+      "tossHi": "Elected to bowling",
+      "partnership": {
+        "runs": 0,
+        "balls": 0,
+        "batters": "BH innings"
+      },
+      "batsmen": [],
+      "dismissedBatters": [],
+      "bowlers": [],
+      "matchups": [],
+      "wormTeam1": [
+        0,
+        155
+      ],
+      "wormTeam2": [
+        0,
+        159
+      ],
+      "manhattanTeam2": [
+        159
       ],
       "wagonZones": []
     },
@@ -1270,15 +1134,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "\"He’s a Person You Want to Go to War With\": Eric Bieniemy Makes Emotional Confession About Patrick Mahomes",
-      "link": "https://sports.ndtv.com/us/nfl/he-s-a-person-you-want-to-go-to-war-with-eric-bieniemy-makes-emotional-confession-about-patrick-mahomes-12538289#publisher=newsstand",
-      "pubDate": "Fri, 01 Jan 2027 16:13:33 +0530"
+      "title": "Devon Witherspoon Backs Jaxon Smith-Njigba Over San Francisco 49ers' Brock Purdy For NFL MVP",
+      "link": "https://sports.ndtv.com/us/nfl/devon-witherspoon-backs-jaxon-smith-njigba-over-san-francisco-49ers-brock-purdy-for-nfl-mvp-12538560#publisher=newsstand",
+      "pubDate": "Fri, 01 Jan 2027 17:01:24 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "WWE Reportedly Discussing Bringing Back Two Legends From Rey Mysterio’s Past For His 2027 Retirement Tour",
-      "link": "https://sports.ndtv.com/us/wwe/wwe-reportedly-discussing-bringing-back-two-legends-from-rey-mysterio-s-past-for-his-2027-retirement-tour-12538294#publisher=newsstand",
-      "pubDate": "Fri, 01 Jan 2027 16:12:21 +0530"
+      "title": "IShowSpeed Gets Shocked To His Face Lit Up On Burj Khalifa As Dubai Welcomes 2027 New Year",
+      "link": "https://sports.ndtv.com/us/us-streamers/ishowspeed-gets-shocked-to-his-face-lit-up-on-burj-khalifa-as-dubai-welcomes-2027-new-year-12538532#publisher=newsstand",
+      "pubDate": "Fri, 01 Jan 2027 16:59:03 +0530"
     }
   ]
 }
