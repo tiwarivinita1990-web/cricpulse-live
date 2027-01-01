@@ -96,81 +96,6 @@
   ],
   "matches": [
     {
-      "slug": "hh-vs-mls-16th-match-sm70812",
-      "provider": "SPORTMONKS",
-      "providerId": 70812,
-      "seriesSlug": "bbl",
-      "seriesName": "Big Bash League",
-      "format": "T20",
-      "oversLimit": 20,
-      "status": "RESULT",
-      "titleEn": "Hobart Hurricanes vs Melbourne Stars, 16th Match (BBL)",
-      "titleHi": "Hobart Hurricanes vs Melbourne Stars, 16th Match (BBL) — लाइव स्कोर",
-      "venue": "Bellerive Oval",
-      "startingAt": "2026-12-29T08:15:00.000000Z",
-      "tossEn": "Elected to bowling",
-      "statusNoteEn": "Melbourne Stars won by 62 runs",
-      "statusNoteHi": "Melbourne Stars won by 62 runs",
-      "innings": 2,
-      "target": 205,
-      "crr": 7.8,
-      "rrr": 0.0,
-      "team1": {
-        "code": "MLS",
-        "name": "Melbourne Stars",
-        "nameHi": "Melbourne Stars",
-        "runs": 204,
-        "wickets": 4,
-        "overs": 20.0,
-        "color": "#F59E0B"
-      },
-      "team2": {
-        "code": "HH",
-        "name": "Hobart Hurricanes",
-        "nameHi": "Hobart Hurricanes",
-        "runs": 142,
-        "wickets": 10,
-        "overs": 18.2,
-        "color": "#10B981"
-      },
-      "recentBalls": [],
-      "commentary": [],
-      "poll": {
-        "team1Votes": 0,
-        "team2Votes": 0
-      },
-      "winProb": {
-        "team1": 100,
-        "team2": 0
-      },
-      "chaseOversLimit": 20,
-      "venueHi": "Bellerive Oval",
-      "pitchEn": "Big Bash League match center powered by real-time API sync.",
-      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "Elected to bowling",
-      "partnership": {
-        "runs": 0,
-        "balls": 0,
-        "batters": "HH innings"
-      },
-      "batsmen": [],
-      "dismissedBatters": [],
-      "bowlers": [],
-      "matchups": [],
-      "wormTeam1": [
-        0,
-        204
-      ],
-      "wormTeam2": [
-        0,
-        142
-      ],
-      "manhattanTeam2": [
-        142
-      ],
-      "wagonZones": []
-    },
-    {
       "slug": "ps-vs-syt-17th-match-sm70813",
       "provider": "SPORTMONKS",
       "providerId": 70813,
@@ -752,6 +677,81 @@
         "runs": 0,
         "balls": 0,
         "batters": "BH innings"
+      },
+      "batsmen": [],
+      "dismissedBatters": [],
+      "bowlers": [],
+      "matchups": [],
+      "wormTeam1": [
+        0,
+        0
+      ],
+      "wormTeam2": [
+        0,
+        0
+      ],
+      "manhattanTeam2": [
+        0
+      ],
+      "wagonZones": []
+    },
+    {
+      "slug": "hh-vs-syt-25th-match-sm70821",
+      "provider": "SPORTMONKS",
+      "providerId": 70821,
+      "seriesSlug": "bbl",
+      "seriesName": "Big Bash League",
+      "format": "T20",
+      "oversLimit": 20,
+      "status": "UPCOMING",
+      "titleEn": "Hobart Hurricanes vs Sydney Thunder, 25th Match (BBL)",
+      "titleHi": "Hobart Hurricanes vs Sydney Thunder, 25th Match (BBL) — लाइव स्कोर",
+      "venue": "Bellerive Oval",
+      "startingAt": "2027-01-05T08:15:00.000000Z",
+      "tossEn": "",
+      "statusNoteEn": "NS",
+      "statusNoteHi": "NS",
+      "innings": 0,
+      "target": 0,
+      "crr": 0.0,
+      "rrr": 0.0,
+      "team1": {
+        "code": "HH",
+        "name": "Hobart Hurricanes",
+        "nameHi": "Hobart Hurricanes",
+        "runs": 0,
+        "wickets": 0,
+        "overs": 0.0,
+        "color": "#F59E0B"
+      },
+      "team2": {
+        "code": "SYT",
+        "name": "Sydney Thunder",
+        "nameHi": "Sydney Thunder",
+        "runs": 0,
+        "wickets": 0,
+        "overs": 0.0,
+        "color": "#10B981"
+      },
+      "recentBalls": [],
+      "commentary": [],
+      "poll": {
+        "team1Votes": 0,
+        "team2Votes": 0
+      },
+      "winProb": {
+        "team1": 50,
+        "team2": 50
+      },
+      "chaseOversLimit": 20,
+      "venueHi": "Bellerive Oval",
+      "pitchEn": "Big Bash League match center powered by real-time API sync.",
+      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
+      "tossHi": "टॉस अपडेट",
+      "partnership": {
+        "runs": 0,
+        "balls": 0,
+        "batters": "SYT innings"
       },
       "batsmen": [],
       "dismissedBatters": [],
