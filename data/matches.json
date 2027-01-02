@@ -333,7 +333,7 @@
       "titleHi": "Sydney Thunder vs Perth Scorchers, 21st Match (BBL) — लाइव स्कोर",
       "venue": "Sydney Showground Stadium",
       "startingAt": "2027-01-02T08:15:00.000000Z",
-      "tossEn": "",
+      "tossEn": "Elected to batting",
       "statusNoteEn": "NS",
       "statusNoteHi": "NS",
       "innings": 0,
@@ -372,7 +372,7 @@
       "venueHi": "Sydney Showground Stadium",
       "pitchEn": "Big Bash League match center powered by real-time API sync.",
       "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "टॉस अपडेट",
+      "tossHi": "Elected to batting",
       "partnership": {
         "runs": 0,
         "balls": 0,
@@ -1104,6 +1104,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "The sidearm men - meet England's secret weapons",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Sat, 02 Jan 2027 06:41:20 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Patterson-White can handle decider - Atkinson",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
       "pubDate": "Fri, 01 Jan 2027 12:36:19 GMT"
@@ -1122,27 +1128,21 @@
     },
     {
       "source": "BBC Sport",
-      "title": "Sixers beat Renegades by one run - Big Bash scorecard",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243266?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Fri, 01 Jan 2027 00:00:00 GMT"
-    },
-    {
-      "source": "BBC Sport",
       "title": "Dropped spinner Lyon in Australia plans for India",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
       "pubDate": "Thu, 31 Dec 2026 10:29:16 GMT"
     },
     {
       "source": "NDTV Sports",
-      "title": "Not Just Batters: BCCI Wants Leadership Role For Rohit Sharma, Virat Kohli In Shubman Gill-Led India As World Cup Looms - Report",
-      "link": "https://sports.ndtv.com/icc-cricket-world-cup-2027/not-just-batters-bcci-wants-leadership-role-for-rohit-sharma-virat-kohli-in-shubman-gill-led-india-as-world-cup-looms-report-12540897#publisher=newsstand",
-      "pubDate": "Sat, 02 Jan 2027 11:17:58 +0530"
+      "title": "'Will Not Let This Setback To Impact Indian Boxing': BFI President Ajay Singh",
+      "link": "https://sports.ndtv.com/boxing/we-will-not-allow-this-setback-to-impact-progress-of-indian-boxing-ajay-singh-12541032#publisher=newsstand",
+      "pubDate": "Sat, 02 Jan 2027 12:24:35 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Travis Head Reacts On Rs 138 Crore Pakistan Super League Offer After Opting Out Of IPL 2027",
-      "link": "https://sports.ndtv.com/cricket/travis-head-reacts-on-rs-138-crore-pakistan-super-league-offer-after-opting-out-of-ipl-2027-12540715#publisher=newsstand",
-      "pubDate": "Sat, 02 Jan 2027 11:16:22 +0530"
+      "title": "Greg Chappell Makes Bold Vaibhav Sooryavanshi Demand Ahead Of Border-Gavaskar Trophy",
+      "link": "https://sports.ndtv.com/india-vs-australia-2027/greg-chappell-makes-bold-vaibhav-sooryavanshi-demand-ahead-of-border-gavaskar-trophy-12541073#publisher=newsstand",
+      "pubDate": "Sat, 02 Jan 2027 12:15:08 +0530"
     }
   ]
 }
