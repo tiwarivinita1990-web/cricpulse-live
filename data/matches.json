@@ -111,10 +111,10 @@
       "tossEn": "Elected to batting",
       "statusNoteEn": "Target 161 runs",
       "statusNoteHi": "Target 161 runs",
-      "innings": 1,
-      "target": 0,
-      "crr": 8.0,
-      "rrr": 0.0,
+      "innings": 2,
+      "target": 161,
+      "crr": 3.4,
+      "rrr": 9.6,
       "team1": {
         "code": "SYT",
         "name": "Sydney Thunder",
@@ -128,147 +128,147 @@
         "code": "PS",
         "name": "Perth Scorchers",
         "nameHi": "Perth Scorchers",
-        "runs": 0,
-        "wickets": 0,
-        "overs": 0.0,
+        "runs": 17,
+        "wickets": 3,
+        "overs": 5.0,
         "color": "#10B981"
       },
       "recentBalls": [
-        "6",
-        "W",
+        "1",
         "W",
         "0",
-        "1",
         "0",
-        "1",
-        "2"
+        "0",
+        "0",
+        "0",
+        "1"
       ],
       "commentary": [
         {
-          "over": "19.6",
-          "runs": 2,
-          "event": "2",
-          "textEn": "19.6: Joel Paris to Lockie Ferguson — 2 Runs",
-          "textHi": "19.6: Joel Paris से Lockie Ferguson — 2 Runs"
-        },
-        {
-          "over": "19.5",
+          "over": "5.1",
           "runs": 1,
           "event": "1",
-          "textEn": "19.5: Joel Paris to Trent Boult — 1 Run",
-          "textHi": "19.5: Joel Paris से Trent Boult — 1 Run"
+          "textEn": "5.1: Chris Green to Zak Crawley — 1 Run",
+          "textHi": "5.1: Chris Green से Zak Crawley — 1 Run"
         },
         {
-          "over": "19.4",
+          "over": "4.6",
           "runs": 0,
           "event": "0",
-          "textEn": "19.4: Joel Paris to Trent Boult — No Run",
-          "textHi": "19.4: Joel Paris से Trent Boult — No Run"
+          "textEn": "4.6: Daniel Sams to Cooper Connolly — No Run",
+          "textHi": "4.6: Daniel Sams से Cooper Connolly — No Run"
         },
         {
-          "over": "19.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "19.3: Joel Paris to Lockie Ferguson — 1 Run",
-          "textHi": "19.3: Joel Paris से Lockie Ferguson — 1 Run"
-        },
-        {
-          "over": "19.2",
+          "over": "4.5",
           "runs": 0,
           "event": "0",
-          "textEn": "19.2: Joel Paris to Lockie Ferguson — No Run",
-          "textHi": "19.2: Joel Paris से Lockie Ferguson — No Run"
+          "textEn": "4.5: Daniel Sams to Cooper Connolly — No Run",
+          "textHi": "4.5: Daniel Sams से Cooper Connolly — No Run"
         },
         {
-          "over": "19.1",
+          "over": "4.4",
+          "runs": 0,
+          "event": "0",
+          "textEn": "4.4: Daniel Sams to Cooper Connolly — No Run",
+          "textHi": "4.4: Daniel Sams से Cooper Connolly — No Run"
+        },
+        {
+          "over": "4.3",
+          "runs": 0,
+          "event": "0",
+          "textEn": "4.3: Daniel Sams to Cooper Connolly — No Run",
+          "textHi": "4.3: Daniel Sams से Cooper Connolly — No Run"
+        },
+        {
+          "over": "4.2",
+          "runs": 0,
+          "event": "0",
+          "textEn": "4.2: Daniel Sams to Cooper Connolly — No Run",
+          "textHi": "4.2: Daniel Sams से Cooper Connolly — No Run"
+        },
+        {
+          "over": "4.1",
           "runs": 0,
           "event": "W",
-          "textEn": "19.1: Joel Paris to Tom Andrews — Catch Out",
-          "textHi": "19.1: Joel Paris से Tom Andrews — Catch Out"
+          "textEn": "4.1: Daniel Sams to Aaron Hardie — Clean Bowled",
+          "textHi": "4.1: Daniel Sams से Aaron Hardie — Clean Bowled"
         },
         {
-          "over": "18.6",
-          "runs": 0,
-          "event": "W",
-          "textEn": "18.6: Mahli Beardman to Daniel Sams — Clean Bowled",
-          "textHi": "18.6: Mahli Beardman से Daniel Sams — Clean Bowled"
+          "over": "3.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "3.6: Lockie Ferguson to Aaron Hardie — 1 Run",
+          "textHi": "3.6: Lockie Ferguson से Aaron Hardie — 1 Run"
         },
         {
-          "over": "18.5",
-          "runs": 6,
-          "event": "6",
-          "textEn": "18.5: Mahli Beardman to Daniel Sams — SIX",
-          "textHi": "18.5: Mahli Beardman से Daniel Sams — SIX"
-        },
-        {
-          "over": "18.4",
+          "over": "3.5",
           "runs": 0,
           "event": "0",
-          "textEn": "18.4: Mahli Beardman to Daniel Sams — No Run",
-          "textHi": "18.4: Mahli Beardman से Daniel Sams — No Run"
+          "textEn": "3.5: Lockie Ferguson to Aaron Hardie — No Run",
+          "textHi": "3.5: Lockie Ferguson से Aaron Hardie — No Run"
         },
         {
-          "over": "18.3",
-          "runs": 2,
-          "event": "2",
-          "textEn": "18.3: Mahli Beardman to Daniel Sams — 2 Runs",
-          "textHi": "18.3: Mahli Beardman से Daniel Sams — 2 Runs"
-        },
-        {
-          "over": "18.2",
-          "runs": 1,
-          "event": "1",
-          "textEn": "18.2: Mahli Beardman to Tom Andrews — 1 Run",
-          "textHi": "18.2: Mahli Beardman से Tom Andrews — 1 Run"
-        },
-        {
-          "over": "18.1",
-          "runs": 1,
-          "event": "1",
-          "textEn": "18.1: Mahli Beardman to Daniel Sams — 1 Run",
-          "textHi": "18.1: Mahli Beardman से Daniel Sams — 1 Run"
-        },
-        {
-          "over": "17.6",
+          "over": "3.4",
           "runs": 0,
           "event": "0",
-          "textEn": "17.6: Ashton Agar to Tom Andrews — No Run",
-          "textHi": "17.6: Ashton Agar से Tom Andrews — No Run"
+          "textEn": "3.4: Lockie Ferguson to Zak Crawley — 1 Leg Bye",
+          "textHi": "3.4: Lockie Ferguson से Zak Crawley — 1 Leg Bye"
         },
         {
-          "over": "17.5",
+          "over": "3.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "3.3: Lockie Ferguson to Aaron Hardie — 1 Run",
+          "textHi": "3.3: Lockie Ferguson से Aaron Hardie — 1 Run"
+        },
+        {
+          "over": "3.2",
+          "runs": 0,
+          "event": "0",
+          "textEn": "3.2: Lockie Ferguson to Aaron Hardie — No Run",
+          "textHi": "3.2: Lockie Ferguson से Aaron Hardie — No Run"
+        },
+        {
+          "over": "3.1",
           "runs": 0,
           "event": "W",
-          "textEn": "17.5: Ashton Agar to Chris Green — Clean Bowled",
-          "textHi": "17.5: Ashton Agar से Chris Green — Clean Bowled"
+          "textEn": "3.1: Lockie Ferguson to Aneurin Donald — Catch Out",
+          "textHi": "3.1: Lockie Ferguson से Aneurin Donald — Catch Out"
         },
         {
-          "over": "17.4",
+          "over": "2.6",
           "runs": 1,
           "event": "1",
-          "textEn": "17.4: Ashton Agar to Daniel Sams — 1 Run",
-          "textHi": "17.4: Ashton Agar से Daniel Sams — 1 Run"
+          "textEn": "2.6: Trent Boult to Aneurin Donald — 1 Run",
+          "textHi": "2.6: Trent Boult से Aneurin Donald — 1 Run"
         },
         {
-          "over": "17.3",
+          "over": "2.5",
           "runs": 1,
           "event": "1",
-          "textEn": "17.3: Ashton Agar to Chris Green — 1 Run",
-          "textHi": "17.3: Ashton Agar से Chris Green — 1 Run"
+          "textEn": "2.5: Trent Boult to Zak Crawley — 1 Run",
+          "textHi": "2.5: Trent Boult से Zak Crawley — 1 Run"
         },
         {
-          "over": "17.2",
-          "runs": 2,
-          "event": "2",
-          "textEn": "17.2: Ashton Agar to Chris Green — 2 Runs",
-          "textHi": "17.2: Ashton Agar से Chris Green — 2 Runs"
+          "over": "2.4",
+          "runs": 0,
+          "event": "0",
+          "textEn": "2.4: Trent Boult to Zak Crawley — No Run",
+          "textHi": "2.4: Trent Boult से Zak Crawley — No Run"
         },
         {
-          "over": "17.1",
-          "runs": 4,
-          "event": "4",
-          "textEn": "17.1: Ashton Agar to Chris Green — FOUR",
-          "textHi": "17.1: Ashton Agar से Chris Green — FOUR"
+          "over": "2.3",
+          "runs": 0,
+          "event": "W",
+          "textEn": "2.3: Trent Boult to Mitchell Marsh — Catch Out",
+          "textHi": "2.3: Trent Boult से Mitchell Marsh — Catch Out"
+        },
+        {
+          "over": "2.2",
+          "runs": 0,
+          "event": "0",
+          "textEn": "2.2: Trent Boult to Mitchell Marsh — No Run",
+          "textHi": "2.2: Trent Boult से Mitchell Marsh — No Run"
         }
       ],
       "poll": {
@@ -276,8 +276,8 @@
         "team2Votes": 0
       },
       "winProb": {
-        "team1": 50,
-        "team2": 50
+        "team1": 98.7,
+        "team2": 1.3
       },
       "chaseOversLimit": 20,
       "venueHi": "Sydney Showground Stadium",
@@ -299,10 +299,10 @@
       ],
       "wormTeam2": [
         0,
-        0
+        17
       ],
       "manhattanTeam2": [
-        0
+        17
       ],
       "wagonZones": []
     },
@@ -1270,15 +1270,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "Sami Zayn's WWE Title Reign Faces A New Threat After Unexpected SmackDown Warning",
-      "link": "https://sports.ndtv.com/us/wwe/sami-zayns-wwe-title-reign-faces-a-new-threat-after-unexpected-smackdown-warning-12541526#publisher=newsstand",
-      "pubDate": "Sat, 02 Jan 2027 14:37:00 +0530"
+      "title": "4, 6, 6, 6, 4 : Ignored Yashasvi Jaiswal Lights Up Vijay Hazare Trophy Before Record 5th Century In 6 List A Matches",
+      "link": "https://sports.ndtv.com/cricket/4-6-6-6-4-ignored-yashasvi-jaiswal-lights-up-vijay-hazare-trophy-before-record-5th-century-in-6-list-a-matches-12541688#publisher=newsstand",
+      "pubDate": "Sat, 02 Jan 2027 15:17:05 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Victor Wembanyama's Message To Young Athletes Sparks A Different Debate: Why Loving Your Work Matters Most",
-      "link": "https://sports.ndtv.com/us/nba/victor-wembanyamas-message-to-young-athletes-sparks-a-different-debate-why-loving-your-work-matters-most-12541492#publisher=newsstand",
-      "pubDate": "Sat, 02 Jan 2027 14:23:49 +0530"
+      "title": "Sami Zayn's WWE Title Reign Faces A New Threat After Unexpected SmackDown Warning",
+      "link": "https://sports.ndtv.com/us/wwe/sami-zayns-wwe-title-reign-faces-a-new-threat-after-unexpected-smackdown-warning-12541526#publisher=newsstand",
+      "pubDate": "Sat, 02 Jan 2027 14:37:00 +0530"
     }
   ]
 }
