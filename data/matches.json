@@ -113,15 +113,15 @@
       "statusNoteHi": "1st Innings",
       "innings": 1,
       "target": 0,
-      "crr": 8.57,
+      "crr": 7.8,
       "rrr": 0.0,
       "team1": {
         "code": "SYT",
         "name": "Sydney Thunder",
         "nameHi": "Sydney Thunder",
-        "runs": 18,
-        "wickets": 1,
-        "overs": 2.1,
+        "runs": 96,
+        "wickets": 4,
+        "overs": 12.3,
         "color": "#F59E0B"
       },
       "team2": {
@@ -135,112 +135,140 @@
       },
       "recentBalls": [
         "0",
-        "4",
-        "4",
+        "0",
+        "2",
         "0",
         "0",
+        "3",
         "4",
-        "4",
-        "0"
+        "4"
       ],
       "commentary": [
         {
-          "over": "2.1",
-          "runs": 0,
-          "event": "0",
-          "textEn": "2.1: Mahli Beardman to Cameron Bancroft — No Run",
-          "textHi": "2.1: Mahli Beardman से Cameron Bancroft — No Run"
-        },
-        {
-          "over": "1.6",
+          "over": "12.3",
           "runs": 4,
           "event": "4",
-          "textEn": "1.6: Joel Paris to Matthew Gilkes — FOUR",
-          "textHi": "1.6: Joel Paris से Matthew Gilkes — FOUR"
+          "textEn": "12.3: Lance Morris to Chris Green — FOUR",
+          "textHi": "12.3: Lance Morris से Chris Green — FOUR"
         },
         {
-          "over": "1.5",
+          "over": "12.2",
           "runs": 4,
           "event": "4",
-          "textEn": "1.5: Joel Paris to Matthew Gilkes — FOUR",
-          "textHi": "1.5: Joel Paris से Matthew Gilkes — FOUR"
+          "textEn": "12.2: Lance Morris to Chris Green — FOUR",
+          "textHi": "12.2: Lance Morris से Chris Green — FOUR"
         },
         {
-          "over": "1.4",
+          "over": "12.1",
+          "runs": 3,
+          "event": "3",
+          "textEn": "12.1: Lance Morris to Hugo Burdon — 3 Runs",
+          "textHi": "12.1: Lance Morris से Hugo Burdon — 3 Runs"
+        },
+        {
+          "over": "11.6",
           "runs": 0,
           "event": "0",
-          "textEn": "1.4: Joel Paris to Matthew Gilkes — No Run",
-          "textHi": "1.4: Joel Paris से Matthew Gilkes — No Run"
+          "textEn": "11.6: Ashton Agar to Chris Green — No Run",
+          "textHi": "11.6: Ashton Agar से Chris Green — No Run"
         },
         {
-          "over": "1.3",
+          "over": "11.5",
           "runs": 0,
           "event": "0",
-          "textEn": "1.3: Joel Paris to Matthew Gilkes — No Run",
-          "textHi": "1.3: Joel Paris से Matthew Gilkes — No Run"
+          "textEn": "11.5: Ashton Agar to Hugo Burdon — 1 Leg Bye",
+          "textHi": "11.5: Ashton Agar से Hugo Burdon — 1 Leg Bye"
         },
         {
-          "over": "1.2",
-          "runs": 4,
-          "event": "4",
-          "textEn": "1.2: Joel Paris to Matthew Gilkes — FOUR",
-          "textHi": "1.2: Joel Paris से Matthew Gilkes — FOUR"
+          "over": "11.4",
+          "runs": 2,
+          "event": "2",
+          "textEn": "11.4: Ashton Agar to Hugo Burdon — 2 Runs",
+          "textHi": "11.4: Ashton Agar से Hugo Burdon — 2 Runs"
         },
         {
-          "over": "1.1",
-          "runs": 4,
-          "event": "4",
-          "textEn": "1.1: Joel Paris to Matthew Gilkes — FOUR",
-          "textHi": "1.1: Joel Paris से Matthew Gilkes — FOUR"
-        },
-        {
-          "over": "0.6",
+          "over": "11.3",
           "runs": 0,
           "event": "0",
-          "textEn": "0.6: Mahli Beardman to Cameron Bancroft — No Run",
-          "textHi": "0.6: Mahli Beardman से Cameron Bancroft — No Run"
+          "textEn": "11.3: Ashton Agar to Hugo Burdon — No Run",
+          "textHi": "11.3: Ashton Agar से Hugo Burdon — No Run"
         },
         {
-          "over": "0.5",
+          "over": "11.2",
+          "runs": 0,
+          "event": "0",
+          "textEn": "11.2: Ashton Agar to Hugo Burdon — No Run",
+          "textHi": "11.2: Ashton Agar से Hugo Burdon — No Run"
+        },
+        {
+          "over": "11.1",
+          "runs": 1,
+          "event": "1",
+          "textEn": "11.1: Ashton Agar to Chris Green — 1 Run",
+          "textHi": "11.1: Ashton Agar से Chris Green — 1 Run"
+        },
+        {
+          "over": "10.6",
+          "runs": 0,
+          "event": "0",
+          "textEn": "10.6: Lance Morris to Hugo Burdon — No Run",
+          "textHi": "10.6: Lance Morris से Hugo Burdon — No Run"
+        },
+        {
+          "over": "10.5",
+          "runs": 0,
+          "event": "0",
+          "textEn": "10.5: Lance Morris to Hugo Burdon — No Run",
+          "textHi": "10.5: Lance Morris से Hugo Burdon — No Run"
+        },
+        {
+          "over": "10.4",
           "runs": 0,
           "event": "W",
-          "textEn": "0.5: Mahli Beardman to David Warner — Catch Out",
-          "textHi": "0.5: Mahli Beardman से David Warner — Catch Out"
+          "textEn": "10.4: Lance Morris to Sam Billings — Run Out",
+          "textHi": "10.4: Lance Morris से Sam Billings — Run Out"
         },
         {
-          "over": "0.4",
+          "over": "10.3",
           "runs": 0,
           "event": "0",
-          "textEn": "0.4: Mahli Beardman to David Warner — No Run",
-          "textHi": "0.4: Mahli Beardman से David Warner — No Run"
+          "textEn": "10.3: Lance Morris to Sam Billings — No Run",
+          "textHi": "10.3: Lance Morris से Sam Billings — No Run"
         },
         {
-          "over": "0.3",
+          "over": "10.2",
           "runs": 0,
           "event": "0",
-          "textEn": "0.3: Mahli Beardman to David Warner — No Run",
-          "textHi": "0.3: Mahli Beardman से David Warner — No Run"
+          "textEn": "10.2: Lance Morris to Sam Billings — No Run",
+          "textHi": "10.2: Lance Morris से Sam Billings — No Run"
         },
         {
-          "over": "0.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "0.2: Mahli Beardman to David Warner — No Run",
-          "textHi": "0.2: Mahli Beardman से David Warner — No Run"
-        },
-        {
-          "over": "0.2",
+          "over": "10.1",
           "runs": 1,
           "event": "1",
-          "textEn": "0.2: Mahli Beardman to David Warner — 1 Wide",
-          "textHi": "0.2: Mahli Beardman से David Warner — 1 Wide"
+          "textEn": "10.1: Lance Morris to Hugo Burdon — 1 Run",
+          "textHi": "10.1: Lance Morris से Hugo Burdon — 1 Run"
         },
         {
-          "over": "0.1",
+          "over": "9.6",
+          "runs": 0,
+          "event": "0",
+          "textEn": "9.6: Cooper Connolly to Sam Billings — No Run",
+          "textHi": "9.6: Cooper Connolly से Sam Billings — No Run"
+        },
+        {
+          "over": "9.5",
           "runs": 1,
           "event": "1",
-          "textEn": "0.1: Mahli Beardman to Matthew Gilkes — 1 Run",
-          "textHi": "0.1: Mahli Beardman से Matthew Gilkes — 1 Run"
+          "textEn": "9.5: Cooper Connolly to Hugo Burdon — 1 Run",
+          "textHi": "9.5: Cooper Connolly से Hugo Burdon — 1 Run"
+        },
+        {
+          "over": "9.4",
+          "runs": 0,
+          "event": "0",
+          "textEn": "9.4: Cooper Connolly to Hugo Burdon — No Run",
+          "textHi": "9.4: Cooper Connolly से Hugo Burdon — No Run"
         }
       ],
       "poll": {
@@ -267,7 +295,7 @@
       "matchups": [],
       "wormTeam1": [
         0,
-        18
+        96
       ],
       "wormTeam2": [
         0,
@@ -1242,15 +1270,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "'Australia Captain Will Be Tearing Up HIs Fields': Gregg Chappell's Bold Vaibhav Sooryavanshi Selection Call For Border-Gavaskar Trophy",
-      "link": "https://sports.ndtv.com/india-vs-australia-2027/greg-chappell-makes-bold-vaibhav-sooryavanshi-demand-ahead-of-border-gavaskar-trophy-12541073#publisher=newsstand",
-      "pubDate": "Sat, 02 Jan 2027 13:16:45 +0530"
+      "title": "John Cena Shares The Spotlight With Japanese Wrestling Star Following Her AEW Appearance",
+      "link": "https://sports.ndtv.com/us/wwe/john-cena-shares-the-spotlight-with-japanese-wrestling-star-following-her-aew-appearance-12541370#publisher=newsstand",
+      "pubDate": "Sat, 02 Jan 2027 13:56:50 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Australia's Squad For Border Gavaskar Trophy: Selectors May Leave Out Pacer With 310-Plus Wickets vs India",
-      "link": "https://sports.ndtv.com/india-vs-australia-2027/australias-squad-for-border-gavaskar-trophy-selectors-may-leave-out-josh-hazlwood-pacer-with-310-plus-wickets-vs-india-12541257#publisher=newsstand",
-      "pubDate": "Sat, 02 Jan 2027 13:15:50 +0530"
+      "title": "Roman Reigns’ New Year Instagram Post Raises A Big Question About His WWE Return Plans",
+      "link": "https://sports.ndtv.com/us/wwe/roman-reigns-new-year-instagram-post-raises-a-big-question-about-his-wwe-return-plans-12541314#publisher=newsstand",
+      "pubDate": "Sat, 02 Jan 2027 13:56:37 +0530"
     }
   ]
 }
