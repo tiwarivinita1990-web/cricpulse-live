@@ -96,217 +96,6 @@
   ],
   "matches": [
     {
-      "slug": "syt-vs-ps-21st-match-sm70817",
-      "provider": "SPORTMONKS",
-      "providerId": 70817,
-      "seriesSlug": "bbl",
-      "seriesName": "Big Bash League",
-      "format": "T20",
-      "oversLimit": 20,
-      "status": "LIVE",
-      "titleEn": "Sydney Thunder vs Perth Scorchers, 21st Match (BBL)",
-      "titleHi": "Sydney Thunder vs Perth Scorchers, 21st Match (BBL) — लाइव स्कोर",
-      "venue": "Sydney Showground Stadium",
-      "startingAt": "2027-01-02T08:15:00.000000Z",
-      "tossEn": "Elected to batting",
-      "statusNoteEn": "Target 161 runs",
-      "statusNoteHi": "Target 161 runs",
-      "innings": 2,
-      "target": 161,
-      "crr": 5.85,
-      "rrr": 11.87,
-      "team1": {
-        "code": "SYT",
-        "name": "Sydney Thunder",
-        "nameHi": "Sydney Thunder",
-        "runs": 160,
-        "wickets": 8,
-        "overs": 20.0,
-        "color": "#F59E0B"
-      },
-      "team2": {
-        "code": "PS",
-        "name": "Perth Scorchers",
-        "nameHi": "Perth Scorchers",
-        "runs": 72,
-        "wickets": 9,
-        "overs": 12.3,
-        "color": "#10B981"
-      },
-      "recentBalls": [
-        "3",
-        "1",
-        "0",
-        "W",
-        "0",
-        "6",
-        "W",
-        "1"
-      ],
-      "commentary": [
-        {
-          "over": "12.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "12.3: Tanveer Sangha to Mahli Beardman — 1 Run",
-          "textHi": "12.3: Tanveer Sangha से Mahli Beardman — 1 Run"
-        },
-        {
-          "over": "12.2",
-          "runs": 0,
-          "event": "W",
-          "textEn": "12.2: Tanveer Sangha to Zak Crawley — Stump Out",
-          "textHi": "12.2: Tanveer Sangha से Zak Crawley — Stump Out"
-        },
-        {
-          "over": "12.1",
-          "runs": 6,
-          "event": "6",
-          "textEn": "12.1: Tanveer Sangha to Zak Crawley — SIX",
-          "textHi": "12.1: Tanveer Sangha से Zak Crawley — SIX"
-        },
-        {
-          "over": "11.6",
-          "runs": 0,
-          "event": "0",
-          "textEn": "11.6: Lockie Ferguson to Lance Morris — No Run",
-          "textHi": "11.6: Lockie Ferguson से Lance Morris — No Run"
-        },
-        {
-          "over": "11.5",
-          "runs": 0,
-          "event": "W",
-          "textEn": "11.5: Lockie Ferguson to Joel Paris — Clean Bowled",
-          "textHi": "11.5: Lockie Ferguson से Joel Paris — Clean Bowled"
-        },
-        {
-          "over": "11.4",
-          "runs": 0,
-          "event": "0",
-          "textEn": "11.4: Lockie Ferguson to Joel Paris — No Run",
-          "textHi": "11.4: Lockie Ferguson से Joel Paris — No Run"
-        },
-        {
-          "over": "11.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "11.3: Lockie Ferguson to Zak Crawley — 1 Run",
-          "textHi": "11.3: Lockie Ferguson से Zak Crawley — 1 Run"
-        },
-        {
-          "over": "11.2",
-          "runs": 3,
-          "event": "3",
-          "textEn": "11.2: Lockie Ferguson to Joel Paris — 3 Runs",
-          "textHi": "11.2: Lockie Ferguson से Joel Paris — 3 Runs"
-        },
-        {
-          "over": "11.1",
-          "runs": 0,
-          "event": "W",
-          "textEn": "11.1: Lockie Ferguson to Ashton Agar — Catch Out",
-          "textHi": "11.1: Lockie Ferguson से Ashton Agar — Catch Out"
-        },
-        {
-          "over": "10.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "10.6: Trent Boult to Ashton Agar — 1 Run",
-          "textHi": "10.6: Trent Boult से Ashton Agar — 1 Run"
-        },
-        {
-          "over": "10.5",
-          "runs": 2,
-          "event": "2",
-          "textEn": "10.5: Trent Boult to Ashton Agar — 2 Runs",
-          "textHi": "10.5: Trent Boult से Ashton Agar — 2 Runs"
-        },
-        {
-          "over": "10.4",
-          "runs": 1,
-          "event": "1",
-          "textEn": "10.4: Trent Boult to Zak Crawley — 1 Run",
-          "textHi": "10.4: Trent Boult से Zak Crawley — 1 Run"
-        },
-        {
-          "over": "10.3",
-          "runs": 2,
-          "event": "2",
-          "textEn": "10.3: Trent Boult to Zak Crawley — 2 Runs",
-          "textHi": "10.3: Trent Boult से Zak Crawley — 2 Runs"
-        },
-        {
-          "over": "10.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "10.2: Trent Boult to Zak Crawley — No Run",
-          "textHi": "10.2: Trent Boult से Zak Crawley — No Run"
-        },
-        {
-          "over": "10.1",
-          "runs": 6,
-          "event": "6",
-          "textEn": "10.1: Trent Boult to Zak Crawley — SIX",
-          "textHi": "10.1: Trent Boult से Zak Crawley — SIX"
-        },
-        {
-          "over": "9.6",
-          "runs": 0,
-          "event": "0",
-          "textEn": "9.6: Chris Green to Ashton Agar — No Run",
-          "textHi": "9.6: Chris Green से Ashton Agar — No Run"
-        },
-        {
-          "over": "9.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "9.5: Chris Green to Zak Crawley — 1 Run",
-          "textHi": "9.5: Chris Green से Zak Crawley — 1 Run"
-        },
-        {
-          "over": "9.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "9.5: Chris Green to Zak Crawley — 1 Wide",
-          "textHi": "9.5: Chris Green से Zak Crawley — 1 Wide"
-        }
-      ],
-      "poll": {
-        "team1Votes": 0,
-        "team2Votes": 0
-      },
-      "winProb": {
-        "team1": 99.0,
-        "team2": 1.0
-      },
-      "chaseOversLimit": 20,
-      "venueHi": "Sydney Showground Stadium",
-      "pitchEn": "Big Bash League match center powered by real-time API sync.",
-      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
-      "tossHi": "Elected to batting",
-      "partnership": {
-        "runs": 0,
-        "balls": 0,
-        "batters": "PS innings"
-      },
-      "batsmen": [],
-      "dismissedBatters": [],
-      "bowlers": [],
-      "matchups": [],
-      "wormTeam1": [
-        0,
-        160
-      ],
-      "wormTeam2": [
-        0,
-        72
-      ],
-      "manhattanTeam2": [
-        72
-      ],
-      "wagonZones": []
-    },
-    {
       "slug": "as-vs-mls-18th-match-sm70814",
       "provider": "SPORTMONKS",
       "providerId": 70814,
@@ -528,6 +317,81 @@
       ],
       "manhattanTeam2": [
         159
+      ],
+      "wagonZones": []
+    },
+    {
+      "slug": "syt-vs-ps-21st-match-sm70817",
+      "provider": "SPORTMONKS",
+      "providerId": 70817,
+      "seriesSlug": "bbl",
+      "seriesName": "Big Bash League",
+      "format": "T20",
+      "oversLimit": 20,
+      "status": "RESULT",
+      "titleEn": "Sydney Thunder vs Perth Scorchers, 21st Match (BBL)",
+      "titleHi": "Sydney Thunder vs Perth Scorchers, 21st Match (BBL) — लाइव स्कोर",
+      "venue": "Sydney Showground Stadium",
+      "startingAt": "2027-01-02T08:15:00.000000Z",
+      "tossEn": "Elected to batting",
+      "statusNoteEn": "Sydney Thunder won by 88 runs",
+      "statusNoteHi": "Sydney Thunder won by 88 runs",
+      "innings": 2,
+      "target": 161,
+      "crr": 5.54,
+      "rrr": 0.0,
+      "team1": {
+        "code": "SYT",
+        "name": "Sydney Thunder",
+        "nameHi": "Sydney Thunder",
+        "runs": 160,
+        "wickets": 8,
+        "overs": 20.0,
+        "color": "#F59E0B"
+      },
+      "team2": {
+        "code": "PS",
+        "name": "Perth Scorchers",
+        "nameHi": "Perth Scorchers",
+        "runs": 72,
+        "wickets": 10,
+        "overs": 13.0,
+        "color": "#10B981"
+      },
+      "recentBalls": [],
+      "commentary": [],
+      "poll": {
+        "team1Votes": 0,
+        "team2Votes": 0
+      },
+      "winProb": {
+        "team1": 100,
+        "team2": 0
+      },
+      "chaseOversLimit": 20,
+      "venueHi": "Sydney Showground Stadium",
+      "pitchEn": "Big Bash League match center powered by real-time API sync.",
+      "pitchHi": "Big Bash League — रियल-टाइम API अपडेटेड स्कोरकार्ड।",
+      "tossHi": "Elected to batting",
+      "partnership": {
+        "runs": 0,
+        "balls": 0,
+        "batters": "PS innings"
+      },
+      "batsmen": [],
+      "dismissedBatters": [],
+      "bowlers": [],
+      "matchups": [],
+      "wormTeam1": [
+        0,
+        160
+      ],
+      "wormTeam2": [
+        0,
+        72
+      ],
+      "manhattanTeam2": [
+        72
       ],
       "wagonZones": []
     },
@@ -1246,6 +1110,12 @@
     },
     {
       "source": "BBC Sport",
+      "title": "Scorchers skittled for 72 in thrashing by Thunder - Big Bash scorecard",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243268?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Sat, 02 Jan 2027 00:00:00 GMT"
+    },
+    {
+      "source": "BBC Sport",
       "title": "Patterson-White can handle decider - Atkinson",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
       "pubDate": "Fri, 01 Jan 2027 12:36:19 GMT"
@@ -1261,12 +1131,6 @@
       "title": "Heat thrash Hurricanes by eight wickets - Big Bash scorecard",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243267?at_medium=RSS&at_campaign=rss",
       "pubDate": "Fri, 01 Jan 2027 00:00:00 GMT"
-    },
-    {
-      "source": "BBC Sport",
-      "title": "Dropped spinner Lyon in Australia plans for India",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 10:29:16 GMT"
     },
     {
       "source": "NDTV Sports",
