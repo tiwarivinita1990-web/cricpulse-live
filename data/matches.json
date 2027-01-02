@@ -328,7 +328,7 @@
       "seriesName": "Big Bash League",
       "format": "T20",
       "oversLimit": 20,
-      "status": "UPCOMING",
+      "status": "LIVE",
       "titleEn": "Sydney Thunder vs Perth Scorchers, 21st Match (BBL)",
       "titleHi": "Sydney Thunder vs Perth Scorchers, 21st Match (BBL) — लाइव स्कोर",
       "venue": "Sydney Showground Stadium",
@@ -1134,15 +1134,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "Aaron Rodgers' $22 Million Pittsburgh Steelers Deal Leaves $8.56 Million Unpaid",
-      "link": "https://sports.ndtv.com/us/nfl/aaron-rodgers-22-million-pittsburgh-steelers-deal-leaves-8-56-million-unpaid-12540235#publisher=newsstand",
-      "pubDate": "Sat, 02 Jan 2027 06:32:48 +0530"
+      "title": "'Team Is Being Compromised': Mohammed Shami's Explosive Allegation Amid India Snub",
+      "link": "https://sports.ndtv.com/cricket/mohammed-shamis-strong-message-to-gautam-gambhir-be-a-friend-to-players-not-a-hitler-12539780#publisher=newsstand",
+      "pubDate": "Sat, 02 Jan 2027 08:04:23 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Virat Kohli Fan Allegedly Bites Police Officer After Being Stopped From Meeting India Star",
-      "link": "https://sports.ndtv.com/cricket/virat-kohli-fan-allegedly-bites-police-officer-after-being-stopped-from-meeting-india-star-12539736#publisher=newsstand",
-      "pubDate": "Sat, 02 Jan 2027 06:32:36 +0530"
+      "title": "Will India Take Part In Asia Cup 2027? Report Reveals Mohsin Naqvi's Concerns",
+      "link": "https://sports.ndtv.com/cricket/will-india-take-part-in-asia-cup-2027-report-reveals-mohsin-naqvis-concerns-12538733#publisher=newsstand",
+      "pubDate": "Sat, 02 Jan 2027 07:58:53 +0530"
     }
   ]
 }
