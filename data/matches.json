@@ -109,19 +109,19 @@
       "venue": "Sydney Showground Stadium",
       "startingAt": "2027-01-02T08:15:00.000000Z",
       "tossEn": "Elected to batting",
-      "statusNoteEn": "1st Innings",
-      "statusNoteHi": "1st Innings",
+      "statusNoteEn": "Target 161 runs",
+      "statusNoteHi": "Target 161 runs",
       "innings": 1,
       "target": 0,
-      "crr": 7.8,
+      "crr": 8.0,
       "rrr": 0.0,
       "team1": {
         "code": "SYT",
         "name": "Sydney Thunder",
         "nameHi": "Sydney Thunder",
-        "runs": 96,
-        "wickets": 4,
-        "overs": 12.3,
+        "runs": 160,
+        "wickets": 8,
+        "overs": 20.0,
         "color": "#F59E0B"
       },
       "team2": {
@@ -134,141 +134,141 @@
         "color": "#10B981"
       },
       "recentBalls": [
+        "6",
+        "W",
+        "W",
         "0",
+        "1",
         "0",
-        "2",
-        "0",
-        "0",
-        "3",
-        "4",
-        "4"
+        "1",
+        "2"
       ],
       "commentary": [
         {
-          "over": "12.3",
-          "runs": 4,
-          "event": "4",
-          "textEn": "12.3: Lance Morris to Chris Green — FOUR",
-          "textHi": "12.3: Lance Morris से Chris Green — FOUR"
-        },
-        {
-          "over": "12.2",
-          "runs": 4,
-          "event": "4",
-          "textEn": "12.2: Lance Morris to Chris Green — FOUR",
-          "textHi": "12.2: Lance Morris से Chris Green — FOUR"
-        },
-        {
-          "over": "12.1",
-          "runs": 3,
-          "event": "3",
-          "textEn": "12.1: Lance Morris to Hugo Burdon — 3 Runs",
-          "textHi": "12.1: Lance Morris से Hugo Burdon — 3 Runs"
-        },
-        {
-          "over": "11.6",
-          "runs": 0,
-          "event": "0",
-          "textEn": "11.6: Ashton Agar to Chris Green — No Run",
-          "textHi": "11.6: Ashton Agar से Chris Green — No Run"
-        },
-        {
-          "over": "11.5",
-          "runs": 0,
-          "event": "0",
-          "textEn": "11.5: Ashton Agar to Hugo Burdon — 1 Leg Bye",
-          "textHi": "11.5: Ashton Agar से Hugo Burdon — 1 Leg Bye"
-        },
-        {
-          "over": "11.4",
+          "over": "19.6",
           "runs": 2,
           "event": "2",
-          "textEn": "11.4: Ashton Agar to Hugo Burdon — 2 Runs",
-          "textHi": "11.4: Ashton Agar से Hugo Burdon — 2 Runs"
+          "textEn": "19.6: Joel Paris to Lockie Ferguson — 2 Runs",
+          "textHi": "19.6: Joel Paris से Lockie Ferguson — 2 Runs"
         },
         {
-          "over": "11.3",
-          "runs": 0,
-          "event": "0",
-          "textEn": "11.3: Ashton Agar to Hugo Burdon — No Run",
-          "textHi": "11.3: Ashton Agar से Hugo Burdon — No Run"
-        },
-        {
-          "over": "11.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "11.2: Ashton Agar to Hugo Burdon — No Run",
-          "textHi": "11.2: Ashton Agar से Hugo Burdon — No Run"
-        },
-        {
-          "over": "11.1",
+          "over": "19.5",
           "runs": 1,
           "event": "1",
-          "textEn": "11.1: Ashton Agar to Chris Green — 1 Run",
-          "textHi": "11.1: Ashton Agar से Chris Green — 1 Run"
+          "textEn": "19.5: Joel Paris to Trent Boult — 1 Run",
+          "textHi": "19.5: Joel Paris से Trent Boult — 1 Run"
         },
         {
-          "over": "10.6",
+          "over": "19.4",
           "runs": 0,
           "event": "0",
-          "textEn": "10.6: Lance Morris to Hugo Burdon — No Run",
-          "textHi": "10.6: Lance Morris से Hugo Burdon — No Run"
+          "textEn": "19.4: Joel Paris to Trent Boult — No Run",
+          "textHi": "19.4: Joel Paris से Trent Boult — No Run"
         },
         {
-          "over": "10.5",
+          "over": "19.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "19.3: Joel Paris to Lockie Ferguson — 1 Run",
+          "textHi": "19.3: Joel Paris से Lockie Ferguson — 1 Run"
+        },
+        {
+          "over": "19.2",
           "runs": 0,
           "event": "0",
-          "textEn": "10.5: Lance Morris to Hugo Burdon — No Run",
-          "textHi": "10.5: Lance Morris से Hugo Burdon — No Run"
+          "textEn": "19.2: Joel Paris to Lockie Ferguson — No Run",
+          "textHi": "19.2: Joel Paris से Lockie Ferguson — No Run"
         },
         {
-          "over": "10.4",
+          "over": "19.1",
           "runs": 0,
           "event": "W",
-          "textEn": "10.4: Lance Morris to Sam Billings — Run Out",
-          "textHi": "10.4: Lance Morris से Sam Billings — Run Out"
+          "textEn": "19.1: Joel Paris to Tom Andrews — Catch Out",
+          "textHi": "19.1: Joel Paris से Tom Andrews — Catch Out"
         },
         {
-          "over": "10.3",
+          "over": "18.6",
+          "runs": 0,
+          "event": "W",
+          "textEn": "18.6: Mahli Beardman to Daniel Sams — Clean Bowled",
+          "textHi": "18.6: Mahli Beardman से Daniel Sams — Clean Bowled"
+        },
+        {
+          "over": "18.5",
+          "runs": 6,
+          "event": "6",
+          "textEn": "18.5: Mahli Beardman to Daniel Sams — SIX",
+          "textHi": "18.5: Mahli Beardman से Daniel Sams — SIX"
+        },
+        {
+          "over": "18.4",
           "runs": 0,
           "event": "0",
-          "textEn": "10.3: Lance Morris to Sam Billings — No Run",
-          "textHi": "10.3: Lance Morris से Sam Billings — No Run"
+          "textEn": "18.4: Mahli Beardman to Daniel Sams — No Run",
+          "textHi": "18.4: Mahli Beardman से Daniel Sams — No Run"
         },
         {
-          "over": "10.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "10.2: Lance Morris to Sam Billings — No Run",
-          "textHi": "10.2: Lance Morris से Sam Billings — No Run"
+          "over": "18.3",
+          "runs": 2,
+          "event": "2",
+          "textEn": "18.3: Mahli Beardman to Daniel Sams — 2 Runs",
+          "textHi": "18.3: Mahli Beardman से Daniel Sams — 2 Runs"
         },
         {
-          "over": "10.1",
+          "over": "18.2",
           "runs": 1,
           "event": "1",
-          "textEn": "10.1: Lance Morris to Hugo Burdon — 1 Run",
-          "textHi": "10.1: Lance Morris से Hugo Burdon — 1 Run"
+          "textEn": "18.2: Mahli Beardman to Tom Andrews — 1 Run",
+          "textHi": "18.2: Mahli Beardman से Tom Andrews — 1 Run"
         },
         {
-          "over": "9.6",
-          "runs": 0,
-          "event": "0",
-          "textEn": "9.6: Cooper Connolly to Sam Billings — No Run",
-          "textHi": "9.6: Cooper Connolly से Sam Billings — No Run"
-        },
-        {
-          "over": "9.5",
+          "over": "18.1",
           "runs": 1,
           "event": "1",
-          "textEn": "9.5: Cooper Connolly to Hugo Burdon — 1 Run",
-          "textHi": "9.5: Cooper Connolly से Hugo Burdon — 1 Run"
+          "textEn": "18.1: Mahli Beardman to Daniel Sams — 1 Run",
+          "textHi": "18.1: Mahli Beardman से Daniel Sams — 1 Run"
         },
         {
-          "over": "9.4",
+          "over": "17.6",
           "runs": 0,
           "event": "0",
-          "textEn": "9.4: Cooper Connolly to Hugo Burdon — No Run",
-          "textHi": "9.4: Cooper Connolly से Hugo Burdon — No Run"
+          "textEn": "17.6: Ashton Agar to Tom Andrews — No Run",
+          "textHi": "17.6: Ashton Agar से Tom Andrews — No Run"
+        },
+        {
+          "over": "17.5",
+          "runs": 0,
+          "event": "W",
+          "textEn": "17.5: Ashton Agar to Chris Green — Clean Bowled",
+          "textHi": "17.5: Ashton Agar से Chris Green — Clean Bowled"
+        },
+        {
+          "over": "17.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "17.4: Ashton Agar to Daniel Sams — 1 Run",
+          "textHi": "17.4: Ashton Agar से Daniel Sams — 1 Run"
+        },
+        {
+          "over": "17.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "17.3: Ashton Agar to Chris Green — 1 Run",
+          "textHi": "17.3: Ashton Agar से Chris Green — 1 Run"
+        },
+        {
+          "over": "17.2",
+          "runs": 2,
+          "event": "2",
+          "textEn": "17.2: Ashton Agar to Chris Green — 2 Runs",
+          "textHi": "17.2: Ashton Agar से Chris Green — 2 Runs"
+        },
+        {
+          "over": "17.1",
+          "runs": 4,
+          "event": "4",
+          "textEn": "17.1: Ashton Agar to Chris Green — FOUR",
+          "textHi": "17.1: Ashton Agar से Chris Green — FOUR"
         }
       ],
       "poll": {
@@ -295,7 +295,7 @@
       "matchups": [],
       "wormTeam1": [
         0,
-        96
+        160
       ],
       "wormTeam2": [
         0,
@@ -1210,6 +1210,12 @@
   "rssNews": [
     {
       "source": "ESPNcricinfo",
+      "title": "Rohit's 300th ODI to kick off Zimbabwe's historic tour of India",
+      "link": "https://www.cricinfo.com/ci/content/story/1570064.html?ex_cid=OTC-RSS",
+      "pubDate": "Sat, 02 Jan 2027 09:12:32 GMT"
+    },
+    {
+      "source": "ESPNcricinfo",
       "title": "Kanitkar has 'total faith' in Iyer's ability against the short ball",
       "link": "https://www.cricinfo.com/ci/content/story/1570036.html?ex_cid=OTC-RSS",
       "pubDate": "Fri, 01 Jan 2027 16:33:13 GMT"
@@ -1231,12 +1237,6 @@
       "title": "Umpire SK Bansal dies aged 86",
       "link": "https://www.cricinfo.com/ci/content/story/1568838.html?ex_cid=OTC-RSS",
       "pubDate": "Wed, 30 Dec 2026 04:25:34 GMT"
-    },
-    {
-      "source": "ESPNcricinfo",
-      "title": "BCCI appoints Ben Langley as CoE head of sports science and medicine",
-      "link": "https://www.cricinfo.com/ci/content/story/1568687.html?ex_cid=OTC-RSS",
-      "pubDate": "Mon, 28 Dec 2026 17:15:52 GMT"
     },
     {
       "source": "BBC Sport",
@@ -1270,15 +1270,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "John Cena Shares The Spotlight With Japanese Wrestling Star Following Her AEW Appearance",
-      "link": "https://sports.ndtv.com/us/wwe/john-cena-shares-the-spotlight-with-japanese-wrestling-star-following-her-aew-appearance-12541370#publisher=newsstand",
-      "pubDate": "Sat, 02 Jan 2027 13:56:50 +0530"
+      "title": "Sami Zayn's WWE Title Reign Faces A New Threat After Unexpected SmackDown Warning",
+      "link": "https://sports.ndtv.com/us/wwe/sami-zayns-wwe-title-reign-faces-a-new-threat-after-unexpected-smackdown-warning-12541526#publisher=newsstand",
+      "pubDate": "Sat, 02 Jan 2027 14:37:00 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Roman Reigns’ New Year Instagram Post Raises A Big Question About His WWE Return Plans",
-      "link": "https://sports.ndtv.com/us/wwe/roman-reigns-new-year-instagram-post-raises-a-big-question-about-his-wwe-return-plans-12541314#publisher=newsstand",
-      "pubDate": "Sat, 02 Jan 2027 13:56:37 +0530"
+      "title": "Victor Wembanyama's Message To Young Athletes Sparks A Different Debate: Why Loving Your Work Matters Most",
+      "link": "https://sports.ndtv.com/us/nba/victor-wembanyamas-message-to-young-athletes-sparks-a-different-debate-why-loving-your-work-matters-most-12541492#publisher=newsstand",
+      "pubDate": "Sat, 02 Jan 2027 14:23:49 +0530"
     }
   ]
 }
