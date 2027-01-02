@@ -113,8 +113,8 @@
       "statusNoteHi": "Target 161 runs",
       "innings": 2,
       "target": 161,
-      "crr": 3.4,
-      "rrr": 9.6,
+      "crr": 5.85,
+      "rrr": 11.87,
       "team1": {
         "code": "SYT",
         "name": "Sydney Thunder",
@@ -128,147 +128,147 @@
         "code": "PS",
         "name": "Perth Scorchers",
         "nameHi": "Perth Scorchers",
-        "runs": 17,
-        "wickets": 3,
-        "overs": 5.0,
+        "runs": 72,
+        "wickets": 9,
+        "overs": 12.3,
         "color": "#10B981"
       },
       "recentBalls": [
+        "3",
         "1",
+        "0",
         "W",
         "0",
-        "0",
-        "0",
-        "0",
-        "0",
+        "6",
+        "W",
         "1"
       ],
       "commentary": [
         {
-          "over": "5.1",
+          "over": "12.3",
           "runs": 1,
           "event": "1",
-          "textEn": "5.1: Chris Green to Zak Crawley — 1 Run",
-          "textHi": "5.1: Chris Green से Zak Crawley — 1 Run"
+          "textEn": "12.3: Tanveer Sangha to Mahli Beardman — 1 Run",
+          "textHi": "12.3: Tanveer Sangha से Mahli Beardman — 1 Run"
         },
         {
-          "over": "4.6",
-          "runs": 0,
-          "event": "0",
-          "textEn": "4.6: Daniel Sams to Cooper Connolly — No Run",
-          "textHi": "4.6: Daniel Sams से Cooper Connolly — No Run"
-        },
-        {
-          "over": "4.5",
-          "runs": 0,
-          "event": "0",
-          "textEn": "4.5: Daniel Sams to Cooper Connolly — No Run",
-          "textHi": "4.5: Daniel Sams से Cooper Connolly — No Run"
-        },
-        {
-          "over": "4.4",
-          "runs": 0,
-          "event": "0",
-          "textEn": "4.4: Daniel Sams to Cooper Connolly — No Run",
-          "textHi": "4.4: Daniel Sams से Cooper Connolly — No Run"
-        },
-        {
-          "over": "4.3",
-          "runs": 0,
-          "event": "0",
-          "textEn": "4.3: Daniel Sams to Cooper Connolly — No Run",
-          "textHi": "4.3: Daniel Sams से Cooper Connolly — No Run"
-        },
-        {
-          "over": "4.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "4.2: Daniel Sams to Cooper Connolly — No Run",
-          "textHi": "4.2: Daniel Sams से Cooper Connolly — No Run"
-        },
-        {
-          "over": "4.1",
+          "over": "12.2",
           "runs": 0,
           "event": "W",
-          "textEn": "4.1: Daniel Sams to Aaron Hardie — Clean Bowled",
-          "textHi": "4.1: Daniel Sams से Aaron Hardie — Clean Bowled"
+          "textEn": "12.2: Tanveer Sangha to Zak Crawley — Stump Out",
+          "textHi": "12.2: Tanveer Sangha से Zak Crawley — Stump Out"
         },
         {
-          "over": "3.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "3.6: Lockie Ferguson to Aaron Hardie — 1 Run",
-          "textHi": "3.6: Lockie Ferguson से Aaron Hardie — 1 Run"
+          "over": "12.1",
+          "runs": 6,
+          "event": "6",
+          "textEn": "12.1: Tanveer Sangha to Zak Crawley — SIX",
+          "textHi": "12.1: Tanveer Sangha से Zak Crawley — SIX"
         },
         {
-          "over": "3.5",
+          "over": "11.6",
           "runs": 0,
           "event": "0",
-          "textEn": "3.5: Lockie Ferguson to Aaron Hardie — No Run",
-          "textHi": "3.5: Lockie Ferguson से Aaron Hardie — No Run"
+          "textEn": "11.6: Lockie Ferguson to Lance Morris — No Run",
+          "textHi": "11.6: Lockie Ferguson से Lance Morris — No Run"
         },
         {
-          "over": "3.4",
-          "runs": 0,
-          "event": "0",
-          "textEn": "3.4: Lockie Ferguson to Zak Crawley — 1 Leg Bye",
-          "textHi": "3.4: Lockie Ferguson से Zak Crawley — 1 Leg Bye"
-        },
-        {
-          "over": "3.3",
-          "runs": 1,
-          "event": "1",
-          "textEn": "3.3: Lockie Ferguson to Aaron Hardie — 1 Run",
-          "textHi": "3.3: Lockie Ferguson से Aaron Hardie — 1 Run"
-        },
-        {
-          "over": "3.2",
-          "runs": 0,
-          "event": "0",
-          "textEn": "3.2: Lockie Ferguson to Aaron Hardie — No Run",
-          "textHi": "3.2: Lockie Ferguson से Aaron Hardie — No Run"
-        },
-        {
-          "over": "3.1",
+          "over": "11.5",
           "runs": 0,
           "event": "W",
-          "textEn": "3.1: Lockie Ferguson to Aneurin Donald — Catch Out",
-          "textHi": "3.1: Lockie Ferguson से Aneurin Donald — Catch Out"
+          "textEn": "11.5: Lockie Ferguson to Joel Paris — Clean Bowled",
+          "textHi": "11.5: Lockie Ferguson से Joel Paris — Clean Bowled"
         },
         {
-          "over": "2.6",
-          "runs": 1,
-          "event": "1",
-          "textEn": "2.6: Trent Boult to Aneurin Donald — 1 Run",
-          "textHi": "2.6: Trent Boult से Aneurin Donald — 1 Run"
-        },
-        {
-          "over": "2.5",
-          "runs": 1,
-          "event": "1",
-          "textEn": "2.5: Trent Boult to Zak Crawley — 1 Run",
-          "textHi": "2.5: Trent Boult से Zak Crawley — 1 Run"
-        },
-        {
-          "over": "2.4",
+          "over": "11.4",
           "runs": 0,
           "event": "0",
-          "textEn": "2.4: Trent Boult to Zak Crawley — No Run",
-          "textHi": "2.4: Trent Boult से Zak Crawley — No Run"
+          "textEn": "11.4: Lockie Ferguson to Joel Paris — No Run",
+          "textHi": "11.4: Lockie Ferguson से Joel Paris — No Run"
         },
         {
-          "over": "2.3",
+          "over": "11.3",
+          "runs": 1,
+          "event": "1",
+          "textEn": "11.3: Lockie Ferguson to Zak Crawley — 1 Run",
+          "textHi": "11.3: Lockie Ferguson से Zak Crawley — 1 Run"
+        },
+        {
+          "over": "11.2",
+          "runs": 3,
+          "event": "3",
+          "textEn": "11.2: Lockie Ferguson to Joel Paris — 3 Runs",
+          "textHi": "11.2: Lockie Ferguson से Joel Paris — 3 Runs"
+        },
+        {
+          "over": "11.1",
           "runs": 0,
           "event": "W",
-          "textEn": "2.3: Trent Boult to Mitchell Marsh — Catch Out",
-          "textHi": "2.3: Trent Boult से Mitchell Marsh — Catch Out"
+          "textEn": "11.1: Lockie Ferguson to Ashton Agar — Catch Out",
+          "textHi": "11.1: Lockie Ferguson से Ashton Agar — Catch Out"
         },
         {
-          "over": "2.2",
+          "over": "10.6",
+          "runs": 1,
+          "event": "1",
+          "textEn": "10.6: Trent Boult to Ashton Agar — 1 Run",
+          "textHi": "10.6: Trent Boult से Ashton Agar — 1 Run"
+        },
+        {
+          "over": "10.5",
+          "runs": 2,
+          "event": "2",
+          "textEn": "10.5: Trent Boult to Ashton Agar — 2 Runs",
+          "textHi": "10.5: Trent Boult से Ashton Agar — 2 Runs"
+        },
+        {
+          "over": "10.4",
+          "runs": 1,
+          "event": "1",
+          "textEn": "10.4: Trent Boult to Zak Crawley — 1 Run",
+          "textHi": "10.4: Trent Boult से Zak Crawley — 1 Run"
+        },
+        {
+          "over": "10.3",
+          "runs": 2,
+          "event": "2",
+          "textEn": "10.3: Trent Boult to Zak Crawley — 2 Runs",
+          "textHi": "10.3: Trent Boult से Zak Crawley — 2 Runs"
+        },
+        {
+          "over": "10.2",
           "runs": 0,
           "event": "0",
-          "textEn": "2.2: Trent Boult to Mitchell Marsh — No Run",
-          "textHi": "2.2: Trent Boult से Mitchell Marsh — No Run"
+          "textEn": "10.2: Trent Boult to Zak Crawley — No Run",
+          "textHi": "10.2: Trent Boult से Zak Crawley — No Run"
+        },
+        {
+          "over": "10.1",
+          "runs": 6,
+          "event": "6",
+          "textEn": "10.1: Trent Boult to Zak Crawley — SIX",
+          "textHi": "10.1: Trent Boult से Zak Crawley — SIX"
+        },
+        {
+          "over": "9.6",
+          "runs": 0,
+          "event": "0",
+          "textEn": "9.6: Chris Green to Ashton Agar — No Run",
+          "textHi": "9.6: Chris Green से Ashton Agar — No Run"
+        },
+        {
+          "over": "9.5",
+          "runs": 1,
+          "event": "1",
+          "textEn": "9.5: Chris Green to Zak Crawley — 1 Run",
+          "textHi": "9.5: Chris Green से Zak Crawley — 1 Run"
+        },
+        {
+          "over": "9.5",
+          "runs": 1,
+          "event": "1",
+          "textEn": "9.5: Chris Green to Zak Crawley — 1 Wide",
+          "textHi": "9.5: Chris Green से Zak Crawley — 1 Wide"
         }
       ],
       "poll": {
@@ -276,8 +276,8 @@
         "team2Votes": 0
       },
       "winProb": {
-        "team1": 98.7,
-        "team2": 1.3
+        "team1": 99.0,
+        "team2": 1.0
       },
       "chaseOversLimit": 20,
       "venueHi": "Sydney Showground Stadium",
@@ -299,10 +299,10 @@
       ],
       "wormTeam2": [
         0,
-        17
+        72
       ],
       "manhattanTeam2": [
-        17
+        72
       ],
       "wagonZones": []
     },
@@ -1212,7 +1212,7 @@
       "source": "ESPNcricinfo",
       "title": "Rohit's 300th ODI to kick off Zimbabwe's historic tour of India",
       "link": "https://www.cricinfo.com/ci/content/story/1570064.html?ex_cid=OTC-RSS",
-      "pubDate": "Sat, 02 Jan 2027 09:12:32 GMT"
+      "pubDate": "Sat, 02 Jan 2027 10:55:23 GMT"
     },
     {
       "source": "ESPNcricinfo",
@@ -1270,15 +1270,15 @@
     },
     {
       "source": "NDTV Sports",
-      "title": "4, 6, 6, 6, 4 : Ignored Yashasvi Jaiswal Lights Up Vijay Hazare Trophy Before Record 5th Century In 6 List A Matches",
-      "link": "https://sports.ndtv.com/cricket/4-6-6-6-4-ignored-yashasvi-jaiswal-lights-up-vijay-hazare-trophy-before-record-5th-century-in-6-list-a-matches-12541688#publisher=newsstand",
-      "pubDate": "Sat, 02 Jan 2027 15:17:05 +0530"
+      "title": "Punjab To Host Men's Junior Hockey World Cup In November 2027",
+      "link": "https://sports.ndtv.com/hockey/punjab-to-host-mens-junior-hockey-world-cup-in-november-2027-12541545#publisher=newsstand",
+      "pubDate": "Sat, 02 Jan 2027 16:27:07 +0530"
     },
     {
       "source": "NDTV Sports",
-      "title": "Sami Zayn's WWE Title Reign Faces A New Threat After Unexpected SmackDown Warning",
-      "link": "https://sports.ndtv.com/us/wwe/sami-zayns-wwe-title-reign-faces-a-new-threat-after-unexpected-smackdown-warning-12541526#publisher=newsstand",
-      "pubDate": "Sat, 02 Jan 2027 14:37:00 +0530"
+      "title": "IShowSpeed’s Balun Takes Over Two Major Tokyo Train Stations As Japan Goes Crazy For His Brand After His Tour",
+      "link": "https://sports.ndtv.com/us/us-streamers/ishowspeed-s-balun-takes-over-two-major-tokyo-train-stations-as-japan-goes-crazy-for-his-brand-after-his-tour-12541861#publisher=newsstand",
+      "pubDate": "Sat, 02 Jan 2027 16:05:13 +0530"
     }
   ]
 }
